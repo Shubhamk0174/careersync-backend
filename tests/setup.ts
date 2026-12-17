@@ -1,0 +1,12 @@
+process.env.NODE_ENV = 'test';
+process.env.PORT = '5000';
+process.env.DATABASE_URL = 'postgresql://postgres:postgres@localhost:5432/careersync_test';
+process.env.JWT_SECRET = 'test-jwt-secret-key-at-least-32-characters-long';
+process.env.JWT_ACCESS_EXPIRES_IN = '15m';
+process.env.JWT_REFRESH_EXPIRES_IN = '7d';
+process.env.CLIENT_URL = 'http://localhost:3000';
+process.env.GOOGLE_CLIENT_ID = 'test-google-client-id.apps.googleusercontent.com';
+process.env.OTP_EXPIRES_IN_SECONDS = '300';
+process.env.OTP_RESEND_COOLDOWN_SECONDS = '60';
+process.env.OTP_MAX_REQUESTS_PER_WINDOW = '5';
+process.env.OTP_RATE_LIMIT_WINDOW_SECONDS = '900';

@@ -1,0 +1,6 @@
+node_modules/
+dist/
+.vercel/
+src/generated/
+coverage/
+prompt.md

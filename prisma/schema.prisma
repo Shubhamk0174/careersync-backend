@@ -1,0 +1,112 @@
+generator client {
+  provider = "prisma-client"
+  output   = "../src/generated/prisma"
+}
+
+datasource db {
+  provider = "postgresql"
+  schemas  = ["careersync_auth", "careersync"]
+}
+
+enum UserRole {
+  STUDENT
+
+  @@map("user_role")
+  @@schema("careersync_auth")
+}
+
+enum OtpChannel {
+  EMAIL
+  PHONE
+
+  @@map("otp_channel")
+  @@schema("careersync_auth")
+}
+
+model User {
+  id            String   @id @default(uuid()) @db.Uuid
+  email         String?  @unique @db.VarChar(254)
+  phone         String?  @unique @db.VarChar(20)
+  googleId      String?  @unique @map("google_id") @db.VarChar(255)
+  role          UserRole @default(STUDENT)
+  isActive      Boolean  @default(true) @map("is_active")
+  emailVerified Boolean  @default(false) @map("email_verified")
+  phoneVerified Boolean  @default(false) @map("phone_verified")
+  createdAt     DateTime @default(now()) @map("created_at")
+  updatedAt     DateTime @updatedAt @map("updated_at")
+
+  otpVerifications OtpVerification[]
+  refreshTokens    RefreshToken[]
+  studentProfile   StudentProfile?
+
+  @@map("users")
+  @@schema("careersync_auth")
+}
+
+model OtpVerification {
+  id            String     @id @default(uuid()) @db.Uuid
+  userId        String?    @map("user_id") @db.Uuid
+  channel       OtpChannel
+  target        String     @db.VarChar(254)
+  codeHash      String     @map("code_hash") @db.VarChar(128)
+  salt          String     @db.VarChar(64)
+  attempts      Int        @default(0)
+  maxAttempts   Int        @default(5) @map("max_attempts")
+  expiresAt     DateTime   @map("expires_at")
+  usedAt        DateTime?  @map("used_at")
+  invalidatedAt DateTime?  @map("invalidated_at")
+  createdAt     DateTime   @default(now()) @map("created_at")
+
+  user User? @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([channel, target, createdAt])
+  @@index([expiresAt])
+  @@index([userId])
+  @@map("otp_verifications")
+  @@schema("careersync_auth")
+}
+
+model RefreshToken {
+  id           String    @id @default(uuid()) @db.Uuid
+  userId       String    @map("user_id") @db.Uuid
+  tokenHash    String    @unique @map("token_hash") @db.VarChar(128)
+  familyId     String    @map("family_id") @db.Uuid
+  replacedById String?   @map("replaced_by_id") @db.Uuid
+  expiresAt    DateTime  @map("expires_at")
+  revokedAt    DateTime? @map("revoked_at")
+  userAgent    String?   @map("user_agent") @db.VarChar(512)
+  ipAddress    String?   @map("ip_address") @db.VarChar(64)
+  createdAt    DateTime  @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@index([familyId])
+  @@index([expiresAt])
+  @@map("refresh_tokens")
+  @@schema("careersync_auth")
+}
+
+model StudentProfile {
+  id                  String   @id @default(uuid()) @db.Uuid
+  userId              String   @unique @map("user_id") @db.Uuid
+  fullName            String   @map("full_name") @db.VarChar(150)
+  dateOfBirth         DateTime @map("date_of_birth") @db.Date
+  classLevel          Int      @map("class_level")
+  schoolName          String   @map("school_name") @db.VarChar(200)
+  board               String?  @db.VarChar(100)
+  schoolCity          String?  @map("school_city") @db.VarChar(100)
+  schoolState         String?  @map("school_state") @db.VarChar(100)
+  preferredLanguage   String?  @map("preferred_language") @db.VarChar(50)
+  profileImageUrl     String?  @map("profile_image_url") @db.VarChar(500)
+  academicInterests   String[] @default([]) @map("academic_interests")
+  careerInterests     String[] @default([]) @map("career_interests")
+  onboardingCompleted Boolean  @default(false) @map("onboarding_completed")
+  createdAt           DateTime @default(now()) @map("created_at")
+  updatedAt           DateTime @updatedAt @map("updated_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@map("student_profiles")
+  @@schema("careersync")
+}
