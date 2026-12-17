@@ -1,6 +1,6 @@
 import cors from 'cors';
 import express, { type Express, type RequestHandler } from 'express';
-import helmet from 'helmet';
+import helmetPkg from 'helmet';
 import { getEnv } from './config/env.js';
 import {
   authenticate as defaultAuthenticate,
@@ -8,7 +8,7 @@ import {
 } from './middlewares/auth.middleware.js';
 import { errorHandler } from './middlewares/error.middleware.js';
 import { notFoundHandler } from './middlewares/notFound.middleware.js';
-import { attachRequestId } from './middlewares/requestContext.middleware.js';
+import { attachRequestId } from './middlewares/requestId.middleware.js';
 import { createAuthRouter } from './modules/auth/auth.routes.js';
 import { authService, type AuthService } from './modules/auth/auth.service.js';
 import { createHealthRouter } from './modules/health/health.routes.js';
@@ -31,7 +31,13 @@ export function createApp(deps: AppDependencies = {}): Express {
   app.disable('x-powered-by');
   app.set('trust proxy', 1);
 
-  app.use(helmet());
+  const helmetMiddleware = (
+    typeof helmetPkg === 'function'
+      ? helmetPkg
+      : (helmetPkg as unknown as { default: () => RequestHandler }).default
+  ) as () => RequestHandler;
+
+  app.use(helmetMiddleware());
   app.use(
     cors({
       origin: (origin, callback) => {
