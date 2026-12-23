@@ -1,0 +1,59 @@
+{
+  "regionsCount": 36,
+  "districtsCount": 790,
+  "programsCount": 40,
+  "careerNodesCount": 61,
+  "careerRolesCount": 135,
+  "careerNodeRoleLinksCount": 168,
+  "competitiveExamsCount": 15,
+  "careerRoleExamLinksCount": 29,
+  "institutionsTotal": 15261,
+  "institutionsDuplicateExternalIdsDropped": 0,
+  "institutionsDistrictMatched": 15222,
+  "institutionsDistrictUnmatched": 39,
+  "institutionsByLevel": {
+    "SENIOR_SECONDARY": 11277,
+    "SECONDARY": 3915,
+    "MIDDLE": 69
+  },
+  "sourceFiles": [
+    {
+      "file": "CBSE Schools list (A-B).xlsx",
+      "sha256": "0f354cf3214a734699b0f011ce84060100c14bb13eff394b13ae0ae6b670b27a",
+      "totalRecords": 3840,
+      "missingSchoolCode": 7,
+      "missingWebsite": 29,
+      "missingPrincipal": 0,
+      "malformedWebsites": 2,
+      "unmatchedDistricts": {},
+      "warningsCount": 0,
+      "warningsSample": []
+    },
+    {
+      "file": "CBSE Schools list (C-G).xlsx",
+      "sha256": "de2d451ad4f51c07280e2b9792fd6a1fffd50f255f46087d95901d09c2982677",
+      "totalRecords": 3928,
+      "missingSchoolCode": 80,
+      "missingWebsite": 147,
+      "missingPrincipal": 4,
+      "malformedWebsites": 10,
+      "unmatchedDistricts": {
+        "delhi::SHAHDARA": 39
+      },
+      "warningsCount": 0,
+      "warningsSample": []
+    },
+    {
+      "file": "CBSE Schools list (H-K).xlsx",
+      "sha256": "e384b51cd6fe53bd69dd20ea9a4ea8bd3a021755774f0c09b0b725fa769f2dbb",
+      "totalRecords": 7493,
+      "missingSchoolCode": 14,
+      "missingWebsite": 127,
+      "missingPrincipal": 2,
+      "malformedWebsites": 4,
+      "unmatchedDistricts": {},
+      "warningsCount": 0,
+      "warningsSample": []
+    }
+  ]
+}

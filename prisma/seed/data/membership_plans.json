@@ -1,0 +1,210 @@
+[
+  {
+    "tier": "FREE",
+    "name": "Free",
+    "tagline": "Start exploring higher education and career paths at no cost.",
+    "priceInrPaise": 0,
+    "currency": "INR",
+    "billingInterval": "NONE",
+    "applicableStageCodes": [],
+    "unlocksPersonalRoadmap": false,
+    "isRecommended": false,
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "pricingFinalized": true
+    },
+    "features": [
+      {
+        "featureKey": "higher_ed_explorer",
+        "label": "Higher Education stepwise explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 1
+      },
+      {
+        "featureKey": "career_explorer",
+        "label": "Career Options tree & exam explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 2
+      },
+      {
+        "featureKey": "bookmarks",
+        "label": "Save courses, schools, and careers",
+        "isIncluded": true,
+        "limitValue": 20,
+        "sortOrder": 3
+      },
+      {
+        "featureKey": "personal_roadmap",
+        "label": "Personalized Road Map",
+        "isIncluded": false,
+        "limitValue": null,
+        "sortOrder": 4
+      }
+    ]
+  },
+  {
+    "tier": "SILVER",
+    "name": "Silver Membership",
+    "tagline": "Unlock your core Personal Road Map and extended shortlisting.",
+    "priceInrPaise": 49900,
+    "currency": "INR",
+    "billingInterval": "YEARLY",
+    "applicableStageCodes": [],
+    "unlocksPersonalRoadmap": true,
+    "isRecommended": false,
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "pricingFinalized": false,
+      "note": "Draft placeholder pricing; update before enabling checkout"
+    },
+    "features": [
+      {
+        "featureKey": "higher_ed_explorer",
+        "label": "Higher Education stepwise explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 1
+      },
+      {
+        "featureKey": "career_explorer",
+        "label": "Career Options tree & exam explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 2
+      },
+      {
+        "featureKey": "bookmarks",
+        "label": "Unlimited bookmarks & shortlists",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 3
+      },
+      {
+        "featureKey": "personal_roadmap",
+        "label": "Personalized Road Map",
+        "isIncluded": true,
+        "limitValue": 1,
+        "sortOrder": 4
+      }
+    ]
+  },
+  {
+    "tier": "GOLD",
+    "name": "Gold Membership",
+    "tagline": "Deep comparison tools, exam timelines, and multiple roadmaps.",
+    "priceInrPaise": 99900,
+    "currency": "INR",
+    "billingInterval": "YEARLY",
+    "applicableStageCodes": [],
+    "unlocksPersonalRoadmap": true,
+    "isRecommended": true,
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "pricingFinalized": false,
+      "note": "Draft placeholder pricing; update before enabling checkout"
+    },
+    "features": [
+      {
+        "featureKey": "higher_ed_explorer",
+        "label": "Higher Education stepwise explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 1
+      },
+      {
+        "featureKey": "career_explorer",
+        "label": "Career Options tree & exam explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 2
+      },
+      {
+        "featureKey": "bookmarks",
+        "label": "Unlimited bookmarks & shortlists",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 3
+      },
+      {
+        "featureKey": "personal_roadmap",
+        "label": "Multiple Personalized Road Maps",
+        "isIncluded": true,
+        "limitValue": 3,
+        "sortOrder": 4
+      },
+      {
+        "featureKey": "exam_reminders",
+        "label": "Exam & admission timeline alerts",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 5
+      }
+    ]
+  },
+  {
+    "tier": "DIAMOND",
+    "name": "Diamond Membership",
+    "tagline": "Complete guidance suite with priority mentorship support.",
+    "priceInrPaise": 199900,
+    "currency": "INR",
+    "billingInterval": "YEARLY",
+    "applicableStageCodes": [],
+    "unlocksPersonalRoadmap": true,
+    "isRecommended": false,
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "pricingFinalized": false,
+      "note": "Draft placeholder pricing; update before enabling checkout"
+    },
+    "features": [
+      {
+        "featureKey": "higher_ed_explorer",
+        "label": "Higher Education stepwise explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 1
+      },
+      {
+        "featureKey": "career_explorer",
+        "label": "Career Options tree & exam explorer",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 2
+      },
+      {
+        "featureKey": "bookmarks",
+        "label": "Unlimited bookmarks & shortlists",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 3
+      },
+      {
+        "featureKey": "personal_roadmap",
+        "label": "Unlimited Personalized Road Maps",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 4
+      },
+      {
+        "featureKey": "exam_reminders",
+        "label": "Exam & admission timeline alerts",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 5
+      },
+      {
+        "featureKey": "mentorship",
+        "label": "Priority 1:1 guidance sessions",
+        "isIncluded": true,
+        "limitValue": null,
+        "sortOrder": 6
+      }
+    ]
+  }
+]

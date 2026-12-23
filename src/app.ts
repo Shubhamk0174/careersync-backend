@@ -11,8 +11,30 @@ import { notFoundHandler } from './middlewares/notFound.middleware.js';
 import { attachRequestId } from './middlewares/requestId.middleware.js';
 import { createAuthRouter } from './modules/auth/auth.routes.js';
 import { authService, type AuthService } from './modules/auth/auth.service.js';
+import { createCareersRouter } from './modules/careers/careers.routes.js';
+import { careersService, type CareersService } from './modules/careers/careers.service.js';
+import {
+  createExploreRouter,
+  createStudentJourneyRouter,
+} from './modules/explore/explore.routes.js';
+import { exploreService, type ExploreService } from './modules/explore/explore.service.js';
+import { createGeoRouter } from './modules/geo/geo.routes.js';
+import { geoService, type GeoService } from './modules/geo/geo.service.js';
 import { createHealthRouter } from './modules/health/health.routes.js';
 import { healthService, type HealthService } from './modules/health/health.service.js';
+import { createHigherEdRouter } from './modules/higher-education/higherEd.routes.js';
+import {
+  higherEdService,
+  type HigherEdService,
+} from './modules/higher-education/higherEd.service.js';
+import {
+  createMembershipsRouter,
+  createRoadmapsRouter,
+} from './modules/memberships/memberships.routes.js';
+import {
+  membershipsService,
+  type MembershipsService,
+} from './modules/memberships/memberships.service.js';
 import { createStudentsRouter } from './modules/students/students.routes.js';
 import { studentsService, type StudentsService } from './modules/students/students.service.js';
 
@@ -20,6 +42,11 @@ export interface AppDependencies {
   healthService?: HealthService;
   authService?: AuthService;
   studentsService?: StudentsService;
+  geoService?: GeoService;
+  higherEdService?: HigherEdService;
+  careersService?: CareersService;
+  membershipsService?: MembershipsService;
+  exploreService?: ExploreService;
   authenticateMiddleware?: RequestHandler;
   optionalAuthenticateMiddleware?: RequestHandler;
 }
@@ -64,6 +91,9 @@ export function createApp(deps: AppDependencies = {}): Express {
   app.use(express.json({ limit: '100kb' }));
   app.use(express.urlencoded({ extended: true, limit: '100kb' }));
 
+  const authenticate = deps.authenticateMiddleware ?? defaultAuthenticate;
+  const optionalAuthenticate = deps.optionalAuthenticateMiddleware ?? defaultOptionalAuthenticate;
+
   app.use('/api/v1/health', createHealthRouter(deps.healthService ?? healthService));
 
   // Detached for Vercel serverless compatibility: in-memory express-rate-limit does not share state across lambdas.
@@ -72,15 +102,64 @@ export function createApp(deps: AppDependencies = {}): Express {
     '/api/v1/auth',
     createAuthRouter({
       service: deps.authService ?? authService,
-      optionalAuthenticateMiddleware:
-        deps.optionalAuthenticateMiddleware ?? defaultOptionalAuthenticate,
+      optionalAuthenticateMiddleware: optionalAuthenticate,
     }),
   );
   app.use(
     '/api/v1/students',
     createStudentsRouter({
       service: deps.studentsService ?? studentsService,
-      authenticateMiddleware: deps.authenticateMiddleware ?? defaultAuthenticate,
+      authenticateMiddleware: authenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/students',
+    createStudentJourneyRouter({
+      service: deps.exploreService ?? exploreService,
+      authenticateMiddleware: authenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/geo',
+    createGeoRouter({
+      service: deps.geoService ?? geoService,
+      optionalAuthenticateMiddleware: optionalAuthenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/explore',
+    createExploreRouter({
+      service: deps.exploreService ?? exploreService,
+      authenticateMiddleware: authenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/higher-education',
+    createHigherEdRouter({
+      service: deps.higherEdService ?? higherEdService,
+      authenticateMiddleware: authenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/careers',
+    createCareersRouter({
+      service: deps.careersService ?? careersService,
+      authenticateMiddleware: authenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/memberships',
+    createMembershipsRouter({
+      service: deps.membershipsService ?? membershipsService,
+      authenticateMiddleware: authenticate,
+      optionalAuthenticateMiddleware: optionalAuthenticate,
+    }),
+  );
+  app.use(
+    '/api/v1/roadmaps',
+    createRoadmapsRouter({
+      service: deps.membershipsService ?? membershipsService,
+      authenticateMiddleware: authenticate,
     }),
   );
 

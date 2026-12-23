@@ -1,0 +1,4504 @@
+{
+  "nodes": [
+    {
+      "slug": "administrative-service",
+      "parentSlug": null,
+      "name": "Administrative Service",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "administrative-service-central-government-through-upsc",
+      "parentSlug": "administrative-service",
+      "name": "Central Government (Through UPSC)",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "administrative-service-state-government-through-state-psc",
+      "parentSlug": "administrative-service",
+      "name": "State Government (Through State PSC)",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "administrative-service-state-government-through-state-psc-tehsildar-bdo",
+      "parentSlug": "administrative-service-state-government-through-state-psc",
+      "name": "Tehsildar / BDO",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research",
+      "parentSlug": null,
+      "name": "Research",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-medical-field",
+      "parentSlug": "research",
+      "name": "Medical Field",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-engineering-field",
+      "parentSlug": "research",
+      "name": "Engineering Field",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching",
+      "parentSlug": null,
+      "name": "Teaching",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-professor",
+      "parentSlug": "teaching",
+      "name": "Professor",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-professor-engineering",
+      "parentSlug": "teaching-professor",
+      "name": "Engineering",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-professor-medical",
+      "parentSlug": "teaching-professor",
+      "name": "Medical",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-professor-management",
+      "parentSlug": "teaching-professor",
+      "name": "Management",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-professor-law",
+      "parentSlug": "teaching-professor",
+      "name": "LAW",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 4,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-lecturer",
+      "parentSlug": "teaching",
+      "name": "Lecturer",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-lecturer-science",
+      "parentSlug": "teaching-lecturer",
+      "name": "Science",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-lecturer-commerce",
+      "parentSlug": "teaching-lecturer",
+      "name": "Commerce",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-lecturer-arts",
+      "parentSlug": "teaching-lecturer",
+      "name": "Arts",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-teacher",
+      "parentSlug": "teaching",
+      "name": "Teacher",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-teacher-high-school",
+      "parentSlug": "teaching-teacher",
+      "name": "High School",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "teaching-teacher-upper-primary-up-school",
+      "parentSlug": "teaching-teacher",
+      "name": "Upper Primary (UP) School",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "engineering",
+      "parentSlug": null,
+      "name": "Engineering",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 4,
+      "isActive": true,
+      "metadata": {
+        "branchGuides": [
+          {
+            "type": "government_orgs",
+            "branch": "Computer Science / IT",
+            "items": "NIC Scientist, DRDO Scientist, ISRO Scientist, C-DAC Project Engineer, Bank IT Officer"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Electronics / ECE",
+            "items": "ISRO, DRDO, BEL, ECIL, BARC, BSNL"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Electrical / EEE",
+            "items": "NTPC, POWERGRID, BHEL, PGCIL, Railways, State Electricity Boards"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Mechanical",
+            "items": "DRDO, ISRO, BHEL, HAL, ONGC, Railways"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Civil",
+            "items": "CPWD, NHAI, MES, Railways, State PWD, Irrigation Department"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Chemical",
+            "items": "IOCL, ONGC, BPCL, HPCL, GAIL, BARC"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Biotechnology",
+            "items": "DBT, ICMR, CSIR, government biotechnology laboratories"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Biomedical",
+            "items": "Government hospitals, medical technology institutions, research laboratories"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Metallurgy",
+            "items": "SAIL, RINL, BARC, DRDO, NMDC"
+          },
+          {
+            "type": "government_orgs",
+            "branch": "Aerospace",
+            "items": "ISRO, DRDO, HAL, NAL"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Computer Science (CSE)",
+            "items": "Software Engineer, AI Engineer, Data Scientist, Cybersecurity Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Information Technology",
+            "items": "IT Engineer, Cloud Engineer, Network Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Electronics (ECE)",
+            "items": "Embedded Engineer, VLSI Engineer, Communication Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Electrical (EEE)",
+            "items": "Electrical Design Engineer, Power Systems Engineer, Control Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Mechanical",
+            "items": "Design Engineer, Production Engineer, R&D Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Civil",
+            "items": "Structural Engineer, Site Engineer, Planning Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Chemical",
+            "items": "Process Engineer, Production Engineer, R&D Scientist"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Biomedical",
+            "items": "Biomedical Engineer, Medical Device Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Biotechnology",
+            "items": "Bioprocess Engineer, Bioinformatics Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Automobile",
+            "items": "Automotive Engineer, EV Engineer, Battery Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Aerospace",
+            "items": "Aerospace Engineer, Propulsion Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Instrumentation",
+            "items": "Instrumentation Engineer, Automation Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Metallurgy",
+            "items": "Materials Engineer, Metallurgical Research Engineer"
+          },
+          {
+            "type": "major_roles",
+            "branch": "Environmental",
+            "items": "Environmental Engineer, Water Treatment Engineer"
+          }
+        ]
+      }
+    },
+    {
+      "slug": "architecture-jobs",
+      "parentSlug": null,
+      "name": "Architecture Jobs",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 5,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-jobs",
+      "parentSlug": null,
+      "name": "Medical Jobs",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 6,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "management",
+      "parentSlug": null,
+      "name": "Management",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 7,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "management-marketing",
+      "parentSlug": "management",
+      "name": "Marketing",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "management-finance",
+      "parentSlug": "management",
+      "name": "Finance",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "management-human-resource",
+      "parentSlug": "management",
+      "name": "Human Resource",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "law",
+      "parentSlug": null,
+      "name": "LAW",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 8,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "law-judge",
+      "parentSlug": "law",
+      "name": "Judge",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "law-advocate",
+      "parentSlug": "law",
+      "name": "Advocate",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "technician",
+      "parentSlug": null,
+      "name": "Technician",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 9,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "government-jobs",
+      "parentSlug": null,
+      "name": "Government Jobs",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 10,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "government-jobs-police",
+      "parentSlug": "government-jobs",
+      "name": "Police",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "government-jobs-fire-service",
+      "parentSlug": "government-jobs",
+      "name": "Fire service",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "government-jobs-excise",
+      "parentSlug": "government-jobs",
+      "name": "Excise",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "military-service",
+      "parentSlug": null,
+      "name": "Military Service",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 11,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "railway",
+      "parentSlug": null,
+      "name": "Railway",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 12,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "banking",
+      "parentSlug": null,
+      "name": "Banking",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 13,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "banking-po",
+      "parentSlug": "banking",
+      "name": "PO",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "banking-clerk",
+      "parentSlug": "banking",
+      "name": "Clerk",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "private-sector",
+      "parentSlug": null,
+      "name": "Private Sector",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 14,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "public-sector",
+      "parentSlug": null,
+      "name": "Public Sector",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 15,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "general-service",
+      "parentSlug": null,
+      "name": "General Service",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 16,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "contracting",
+      "parentSlug": null,
+      "name": "Contracting",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 17,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "self-employment",
+      "parentSlug": null,
+      "name": "Self-Employment",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 18,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "start-up",
+      "parentSlug": null,
+      "name": "Start Up",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 19,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "business",
+      "parentSlug": null,
+      "name": "Business",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 20,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts",
+      "parentSlug": null,
+      "name": "Fine Arts",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 21,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-art",
+      "parentSlug": "fine-arts",
+      "name": "Art",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-dance",
+      "parentSlug": "fine-arts",
+      "name": "Dance",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-sculpture",
+      "parentSlug": "fine-arts",
+      "name": "Sculpture",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-painting",
+      "parentSlug": "fine-arts",
+      "name": "Painting",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 4,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-singing",
+      "parentSlug": "fine-arts",
+      "name": "Singing",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 5,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "fine-arts-script-writing",
+      "parentSlug": "fine-arts",
+      "name": "Script writing",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 6,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games",
+      "parentSlug": null,
+      "name": "Sports and Games",
+      "depth": 0,
+      "nodeType": "SECTOR",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 22,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-sports",
+      "parentSlug": "sports-and-games",
+      "name": "Sports",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-sports-athletics",
+      "parentSlug": "sports-and-games-sports",
+      "name": "Athletics",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-games",
+      "parentSlug": "sports-and-games",
+      "name": "Games",
+      "depth": 1,
+      "nodeType": "TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-games-cricket",
+      "parentSlug": "sports-and-games-games",
+      "name": "Cricket",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-games-hockey",
+      "parentSlug": "sports-and-games-games",
+      "name": "Hockey",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sports-and-games-games-football",
+      "parentSlug": "sports-and-games-games",
+      "name": "Football",
+      "depth": 2,
+      "nodeType": "SUB_TRACK",
+      "visibleStageCodes": [],
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    }
+  ],
+  "roles": [
+    {
+      "slug": "ai-ml-research-scientist",
+      "title": "AI/ML Research Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Disease prediction and diagnosis",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "architectural-consultant",
+      "title": "Architectural Consultant",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Design and project consultancy",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "architectural-faculty",
+      "title": "Architectural Faculty",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Teaching and academic research",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "architectural-researcher",
+      "title": "Architectural Researcher",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Research in building technology",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "armed-forces-headquarters-civil-service-afhq-cs",
+      "title": "Armed Forces Headquarters Civil Service (AFHQ CS)",
+      "shortCode": "AFHQ CS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group B Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Section Officer's grade and defense HQ administration.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "assistant-architect",
+      "title": "Assistant Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Architectural planning and execution",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "assistant-director-technical",
+      "title": "Assistant Director (Technical)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government technical departments",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "assistant-engineer-ae",
+      "title": "Assistant Engineer (AE)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State PSC / Engineering Departments",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "assistant-executive-engineer",
+      "title": "Assistant Executive Engineer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State government departments",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "assistant-manager-technical",
+      "title": "Assistant Manager (Technical)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government financial institutions",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "bim-architect",
+      "title": "BIM Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Digital building modelling",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "bioinformatics-scientist",
+      "title": "Bioinformatics Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Biological and genomic data analysis",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "biomedical-engineer",
+      "title": "Biomedical Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Medical equipment development",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "biomedical-signal-processing-engineer",
+      "title": "Biomedical Signal Processing Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "ECG, EEG and EMG",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "biostatistician",
+      "title": "Biostatistician",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Statistical analysis of medical data",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "building-design-researcher",
+      "title": "Building Design Researcher",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "New construction methods and materials",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "casualty-medical-officer",
+      "title": "Casualty Medical Officer",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Accident and emergency department",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "central-armed-police-forces-capf-ac",
+      "title": "Central Armed Police Forces (CAPF – AC)",
+      "shortCode": "CAPF – AC",
+      "sectorType": "DEFENCE",
+      "serviceGroup": "Other Major UPSC Exam Streams",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Assistant Commandant roles in forces like BSF, CRPF, CISF, ITBP, and SSB.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "clinical-data-manager",
+      "title": "Clinical Data Manager",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Manage clinical research data",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "clinical-research-associate",
+      "title": "Clinical Research Associate",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Monitor clinical trials",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "clinical-research-coordinator",
+      "title": "Clinical Research Coordinator",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Coordinate clinical studies",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "combined-defence-services-cds-and-nda-na",
+      "title": "Combined Defence Services (CDS) & NDA/NA",
+      "shortCode": null,
+      "sectorType": "DEFENCE",
+      "serviceGroup": "Other Major UPSC Exam Streams",
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Officer entry in the Army, Navy, and Air Force.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "combined-geo-scientist-and-combined-medical-services-cms",
+      "title": "Combined Geo-Scientist & Combined Medical Services (CMS)",
+      "shortCode": "CMS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Other Major UPSC Exam Streams",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Geologists, hydrologists, and central government medical officers",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "computational-biology-researcher",
+      "title": "Computational Biology Researcher",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Genomics and molecular research",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "conservation-architect",
+      "title": "Conservation Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Heritage building restoration",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "danics-danips",
+      "title": "DANICS / DANIPS",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group B Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Civil and police services for Union Territories.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "design-and-development-engineer",
+      "title": "Design and Development Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "New product development",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "digital-health-research-scientist",
+      "title": "Digital Health Research Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Telemedicine and remote healthcare",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "drugs-inspectors",
+      "title": "Drugs Inspectors",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Direct Recruitment & Specialized Posts",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "duty-doctor",
+      "title": "Duty Doctor",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Inpatient and outpatient care",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "embedded-systems-engineer",
+      "title": "Embedded Systems Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Medical electronic equipment",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "emergency-medical-officer",
+      "title": "Emergency Medical Officer",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Emergency and trauma care",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "engineer-trainee",
+      "title": "Engineer Trainee",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "BHEL",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "engineering-executive-trainee",
+      "title": "Engineering Executive Trainee",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "NPCIL",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "engineering-manager",
+      "title": "Engineering Manager",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government infrastructure organisations",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "engineering-services-examination-ese-ies",
+      "title": "Engineering Services Examination (ESE / IES)",
+      "shortCode": "ESE / IES",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Other Major UPSC Exam Streams",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Civil, mechanical, electrical, and electronics/telecom engineers in central ministries and railways.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "epfo-enforcement-accounts-officers",
+      "title": "EPFO Enforcement/Accounts Officers",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Direct Recruitment & Specialized Posts",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "examiners-of-trade-marks",
+      "title": "Examiners of Trade Marks",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Direct Recruitment & Specialized Posts",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "executive-trainee",
+      "title": "Executive Trainee",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "NTPC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "general-duty-medical-officer-gdmo",
+      "title": "General Duty Medical Officer (GDMO)",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "General patient treatment",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "government-doctor-state-health-department",
+      "title": "Government Doctor (State Health Department)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State Health Department",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "graduate-apprentice",
+      "title": "Graduate Apprentice",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government departments and PSUs",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "graduate-engineer-trainee",
+      "title": "Graduate Engineer Trainee",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "POWERGRID",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "healthcare-data-scientist",
+      "title": "Healthcare Data Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Patient data analytics",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "home-healthcare-doctor",
+      "title": "Home Healthcare Doctor",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Home-based patient care",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "icu-medical-officer",
+      "title": "ICU Medical Officer",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Intensive care management",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-administrative-service-ias",
+      "title": "Indian Administrative Service (IAS)",
+      "shortCode": "IAS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "All India Services",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Policy formulation, district/state administration, and central secretariat leadership.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-audit-and-accounts-service-ia-and-as",
+      "title": "Indian Audit and Accounts Service (IA&AS)",
+      "shortCode": "IA&AS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Financial auditing under the Comptroller and Auditor General (CAG).",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-civil-accounts-service-icas",
+      "title": "Indian Civil Accounts Service (ICAS)",
+      "shortCode": "ICAS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Union government accounting and financial management.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-corporate-law-service-icls",
+      "title": "Indian Corporate Law Service (ICLS)",
+      "shortCode": "ICLS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Corporate regulation under the Ministry of Corporate Affairs.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-defence-accounts-service-idas",
+      "title": "Indian Defence Accounts Service (IDAS)",
+      "shortCode": "IDAS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Defence budgeting, audit, and accounts.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-defence-estates-service-ides",
+      "title": "Indian Defence Estates Service (IDES)",
+      "shortCode": "IDES",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Management of cantonments and defence land.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+      "title": "Indian Economic Service (IES) & Indian Statistical Service (ISS)",
+      "shortCode": "ISS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Other Major UPSC Exam Streams",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Policy economics and official statistics roles.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-engineering-services-officer",
+      "title": "Indian Engineering Services Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC ESE",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-foreign-service-ifs",
+      "title": "Indian Foreign Service (IFS)",
+      "shortCode": "IFS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Diplomacy, embassies, and international relations.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-forest-service-ifos",
+      "title": "Indian Forest Service (IFoS)",
+      "shortCode": "IFoS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "All India Services",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Forest management, wildlife conservation, and environmental governance",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-information-service-iis",
+      "title": "Indian Information Service (IIS)",
+      "shortCode": "IIS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Government media, public communication, and broadcasting.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-ordnance-factories-service-iofs",
+      "title": "Indian Ordnance Factories Service (IOFS)",
+      "shortCode": "IOFS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Defence production and administration (where applicable per cadre rules).",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-p-and-t-accounts-and-finance-service-ip-and-tafs",
+      "title": "Indian P&T Accounts and Finance Service (IP&TAFS)",
+      "shortCode": "IP&TAFS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Telecom and postal finance.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-police-service-ips",
+      "title": "Indian Police Service (IPS)",
+      "shortCode": "IPS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "All India Services",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Law enforcement, internal security, and leadership in central police/intelligence agencies.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-postal-service-ipos",
+      "title": "Indian Postal Service (IPoS)",
+      "shortCode": "IPoS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Postal operations and administration.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-revenue-service-irs",
+      "title": "Indian Revenue Service (IRS)",
+      "shortCode": "IRS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Income Tax (IT) and Customs & Indirect Taxes (C&IT).",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-trade-service-its",
+      "title": "Indian Trade Service (ITS)",
+      "shortCode": "ITS",
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Foreign trade policy and commerce.",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "insurance-medical-officer-esic",
+      "title": "Insurance Medical Officer (ESIC)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ESIC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "interior-architect",
+      "title": "Interior Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Interior space planning",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "it-officer",
+      "title": "IT Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Public-sector banks",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "junior-architect",
+      "title": "Junior Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Building design and drawings",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "junior-engineer-je",
+      "title": "Junior Engineer (JE)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "SSC JE / RRB JE",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "junior-research-fellow-jrf",
+      "title": "Junior Research Fellow (JRF)",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Conduct research and experiments",
+      "typicalQualification": "B.Tech/M.Tech, often with GATE/NET",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "junior-resident-medical-officer-aiims",
+      "title": "Junior Resident / Medical Officer (AIIMS)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "AIIMS",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "landscape-architect",
+      "title": "Landscape Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Parks, gardens and open spaces",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-ai-research-scientist",
+      "title": "Medical AI Research Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Develop AI-based diagnostic systems",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-cybersecurity-researcher",
+      "title": "Medical Cybersecurity Researcher",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Hospital and medical device security",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-device-innovation-engineer",
+      "title": "Medical Device Innovation Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Diagnostic and therapeutic devices",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-device-r-and-d-engineer",
+      "title": "Medical Device R&D Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Develop medical instruments",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-image-processing-engineer",
+      "title": "Medical Image Processing Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "CT, MRI and X-ray analysis",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-imaging-scientist",
+      "title": "Medical Imaging Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "MRI, CT and X-ray research",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-iot-research-engineer",
+      "title": "Medical IoT Research Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Smart patient monitoring",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-armed-forces-medical-services",
+      "title": "Medical Officer (Armed Forces Medical Services)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Armed Forces Medical Services",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-border-security-force-bsf",
+      "title": "Medical Officer (Border Security Force (BSF))",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Border Security Force (BSF)",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-central-government-health-scheme-cghs",
+      "title": "Medical Officer (Central Government Health Scheme (CGHS))",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Central Government Health Scheme (CGHS)",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-chc",
+      "title": "Medical Officer – CHC",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Community healthcare",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-indian-railways",
+      "title": "Medical Officer (Indian Railways)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Railways",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-itbp",
+      "title": "Medical Officer (ITBP)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ITBP",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-mo",
+      "title": "Medical Officer (MO)",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Hospital and healthcare services",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-municipal-corporation",
+      "title": "Medical Officer (Municipal Corporation)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Municipal Corporation",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-national-health-mission-nhm",
+      "title": "Medical Officer (National Health Mission (NHM))",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "National Health Mission (NHM)",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-phc",
+      "title": "Medical Officer – PHC",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Primary healthcare",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-state-public-service-commission",
+      "title": "Medical Officer (State Public Service Commission)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State Public Service Commission",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-officer-upsc-combined-medical-services-cms",
+      "title": "Medical Officer (UPSC / Combined Medical Services (CMS))",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC / Combined Medical Services (CMS)",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "medical-software-research-engineer",
+      "title": "Medical Software Research Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Healthcare applications",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "occupational-health-physician",
+      "title": "Occupational Health Physician",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Employee health and industrial medicine",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "pondics-pondips",
+      "title": "PONDICS / PONDIPS",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group B Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Civil and police services for Puducherry",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "postdoctoral-fellow",
+      "title": "Postdoctoral Fellow",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "PhD",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "postdoctoral-research-fellow",
+      "title": "Postdoctoral Research Fellow",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Advanced research after PhD",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "postdoctoral-researcher",
+      "title": "Postdoctoral Researcher",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "Advanced academic research",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "principal-architect",
+      "title": "Principal Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Leading design practices",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "principal-scientist",
+      "title": "Principal Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "Lead research programmes",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-architect",
+      "title": "Project Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Managing building projects",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-associate-i",
+      "title": "Project Associate-I",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Research and technical assistance",
+      "typicalQualification": "B.Tech/M.Sc/MCA/M.Tech",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-associate-ii",
+      "title": "Project Associate-II",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Advanced technical research",
+      "typicalQualification": "Relevant degree plus experience",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-research-scientist-i",
+      "title": "Project Research Scientist-I",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Independent research and project work",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-research-scientist-ii",
+      "title": "Project Research Scientist-II",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Advanced research and development",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-research-scientist-iii",
+      "title": "Project Research Scientist-III",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Senior-level research",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-scientist",
+      "title": "Project Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "M.Tech/PhD and relevant experience",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government research institutes",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-technical-support-i",
+      "title": "Project Technical Support-I",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Laboratory and technical support",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-technical-support-ii",
+      "title": "Project Technical Support-II",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Specialized technical assistance",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "project-technical-support-iii",
+      "title": "Project Technical Support-III",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Advanced technical support",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "prosecutors-legal-officers",
+      "title": "Prosecutors/Legal Officers",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Direct Recruitment & Specialized Posts",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "r-and-d-manager",
+      "title": "R&D Manager",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "Manage industrial research",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "railway-linked-group-a-cadres-varies-by-notification-cadre-restructuring",
+      "title": "Railway-linked Group A cadres (varies by notification/cadre restructuring)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": "Group A Central Civil Services (via CSE)",
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Traffic, accounts, personnel, and protection force services",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "UPSC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-assistant",
+      "title": "Research Assistant",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Data collection and experimentation",
+      "typicalQualification": "B.Tech/M.Tech/PhD, depending on project",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-associate",
+      "title": "Research Associate",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Research analysis and publications",
+      "typicalQualification": "Usually PhD",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-engineer",
+      "title": "Research Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Design medical technologies",
+      "typicalQualification": "B.Tech/M.Tech/PhD",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-fellow",
+      "title": "Research Fellow",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "IITs, NITs and government institutions",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-professor-scientist",
+      "title": "Research Professor / Scientist",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Lead research programmes",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-programme-manager",
+      "title": "Research Programme Manager",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Manage research projects",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "research-scientist",
+      "title": "Research Scientist",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "CSIR laboratories",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "resident-medical-officer-rmo",
+      "title": "Resident Medical Officer (RMO)",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Hospital patient management",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "robotics-research-engineer",
+      "title": "Robotics Research Engineer",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": "Surgical and rehabilitation robots",
+      "engineeringBranches": [
+        "CSE",
+        "IT",
+        "ECE",
+        "Electrical",
+        "Mechanical",
+        "Biomedical"
+      ],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "scientific-officer",
+      "title": "Scientific Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "BARC",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "scientist-b",
+      "title": "Scientist B",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": "Government R&D",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "DRDO",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "scientist-c",
+      "title": "Scientist C",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": null,
+      "typicalQualification": "Advanced technical research",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "scientist-engineer-sc",
+      "title": "Scientist / Engineer SC",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ISRO",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "section-engineer",
+      "title": "Section Engineer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Railways",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "senior-architect",
+      "title": "Senior Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Leading architectural projects",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "senior-research-fellow-srf",
+      "title": "Senior Research Fellow (SRF)",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Advanced research and project execution",
+      "typicalQualification": "M.Tech or equivalent with research experience",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "sustainable-architect",
+      "title": "Sustainable Architect",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Green building design",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "technical-assistant",
+      "title": "Technical Assistant",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "DRDO / CSIR / other organisations",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "technical-graduate-officer",
+      "title": "Technical Graduate Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Army",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "technical-officer",
+      "title": "Technical Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": null,
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government laboratories",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "telemedicine-doctor",
+      "title": "Telemedicine Doctor",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Remote patient consultations",
+      "typicalQualification": "MBBS",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "town-planner",
+      "title": "Town Planner",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "Town planning and zoning",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "urban-designer",
+      "title": "Urban Designer",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "City and public-space design",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "urban-planner",
+      "title": "Urban Planner",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": null,
+      "summary": "City development planning",
+      "typicalQualification": null,
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": null,
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {}
+    }
+  ],
+  "nodeRoles": [
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-administrative-service-ias",
+      "groupLabel": "All India Services",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-police-service-ips",
+      "groupLabel": "All India Services",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-forest-service-ifos",
+      "groupLabel": "All India Services",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-foreign-service-ifs",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-revenue-service-irs",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-audit-and-accounts-service-ia-and-as",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-civil-accounts-service-icas",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-defence-accounts-service-idas",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-postal-service-ipos",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-p-and-t-accounts-and-finance-service-ip-and-tafs",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-corporate-law-service-icls",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-defence-estates-service-ides",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-information-service-iis",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-ordnance-factories-service-iofs",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 14
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-trade-service-its",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 15
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "railway-linked-group-a-cadres-varies-by-notification-cadre-restructuring",
+      "groupLabel": "Group A Central Civil Services (via CSE)",
+      "sortOrder": 16
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "armed-forces-headquarters-civil-service-afhq-cs",
+      "groupLabel": "Group B Services (via CSE)",
+      "sortOrder": 17
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "danics-danips",
+      "groupLabel": "Group B Services (via CSE)",
+      "sortOrder": 18
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "pondics-pondips",
+      "groupLabel": "Group B Services (via CSE)",
+      "sortOrder": 19
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "engineering-services-examination-ese-ies",
+      "groupLabel": "Other Major UPSC Exam Streams",
+      "sortOrder": 20
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+      "groupLabel": "Other Major UPSC Exam Streams",
+      "sortOrder": 21
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "combined-defence-services-cds-and-nda-na",
+      "groupLabel": "Other Major UPSC Exam Streams",
+      "sortOrder": 22
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "central-armed-police-forces-capf-ac",
+      "groupLabel": "Other Major UPSC Exam Streams",
+      "sortOrder": 23
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+      "groupLabel": "Other Major UPSC Exam Streams",
+      "sortOrder": 24
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "epfo-enforcement-accounts-officers",
+      "groupLabel": "Direct Recruitment & Specialized Posts",
+      "sortOrder": 25
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "drugs-inspectors",
+      "groupLabel": "Direct Recruitment & Specialized Posts",
+      "sortOrder": 26
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "prosecutors-legal-officers",
+      "groupLabel": "Direct Recruitment & Specialized Posts",
+      "sortOrder": 27
+    },
+    {
+      "careerNodeSlug": "administrative-service-central-government-through-upsc",
+      "careerRoleSlug": "examiners-of-trade-marks",
+      "groupLabel": "Direct Recruitment & Specialized Posts",
+      "sortOrder": 28
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "junior-research-fellow-jrf",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "senior-research-fellow-srf",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-research-scientist-i",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-research-scientist-ii",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-research-scientist-iii",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "research-associate",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-associate-i",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-associate-ii",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "research-assistant",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-technical-support-i",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-technical-support-ii",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "project-technical-support-iii",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "research-engineer",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "biomedical-engineer",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 14
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "clinical-research-coordinator",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 15
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "clinical-research-associate",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 16
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "clinical-data-manager",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 17
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "biostatistician",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 18
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "bioinformatics-scientist",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 19
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-ai-research-scientist",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 20
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-imaging-scientist",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 21
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-device-r-and-d-engineer",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 22
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "research-programme-manager",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 23
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "postdoctoral-research-fellow",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 24
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "research-professor-scientist",
+      "groupLabel": "Medical Research Roles",
+      "sortOrder": 25
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "junior-research-fellow-jrf",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "senior-research-fellow-srf",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "project-associate-i",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "project-associate-ii",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "research-assistant",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "project-scientist",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "research-associate",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "postdoctoral-fellow",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "research-engineer",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "scientist-b",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "scientist-c",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "design-and-development-engineer",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "postdoctoral-researcher",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "r-and-d-manager",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 14
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "principal-scientist",
+      "groupLabel": "Engineering Research Roles",
+      "sortOrder": 15
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "ai-ml-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "ai-ml-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 101
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "ai-ml-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 201
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-image-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "medical-image-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 102
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "medical-image-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 202
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "healthcare-data-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "healthcare-data-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 103
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "healthcare-data-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 203
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-iot-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "medical-iot-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 104
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "medical-iot-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 204
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-cybersecurity-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "medical-cybersecurity-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 105
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "medical-cybersecurity-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 205
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "robotics-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "robotics-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 106
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "robotics-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 206
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "biomedical-signal-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "biomedical-signal-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 107
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "biomedical-signal-processing-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 207
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "embedded-systems-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "embedded-systems-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 108
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "embedded-systems-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 208
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-software-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "medical-software-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 109
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "medical-software-research-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 209
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "computational-biology-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "computational-biology-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 110
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "computational-biology-researcher",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 210
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "digital-health-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "digital-health-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 111
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "digital-health-research-scientist",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 211
+    },
+    {
+      "careerNodeSlug": "research-medical-field",
+      "careerRoleSlug": "medical-device-innovation-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "research-engineering-field",
+      "careerRoleSlug": "medical-device-innovation-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 112
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "medical-device-innovation-engineer",
+      "groupLabel": "Engineering-Related Medical Research",
+      "sortOrder": 212
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "indian-engineering-services-officer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "assistant-engineer-ae",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "junior-engineer-je",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "scientist-b",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "scientist-engineer-sc",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "scientific-officer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "executive-trainee",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "engineer-trainee",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "graduate-engineer-trainee",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "engineering-executive-trainee",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "assistant-executive-engineer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "technical-officer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "research-scientist",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "project-scientist",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 14
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "technical-assistant",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 15
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "section-engineer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 16
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "it-officer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 17
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "assistant-manager-technical",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 19
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "engineering-manager",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 20
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "assistant-director-technical",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 21
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "graduate-apprentice",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 23
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "technical-graduate-officer",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 24
+    },
+    {
+      "careerNodeSlug": "engineering",
+      "careerRoleSlug": "research-fellow",
+      "groupLabel": "Major Government Jobs After Engineering",
+      "sortOrder": 25
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "junior-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "assistant-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "project-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "senior-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "principal-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "landscape-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "interior-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "urban-designer",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "urban-planner",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "town-planner",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "conservation-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "sustainable-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "bim-architect",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "architectural-researcher",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 14
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "architectural-consultant",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 15
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "building-design-researcher",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 16
+    },
+    {
+      "careerNodeSlug": "architecture-jobs",
+      "careerRoleSlug": "architectural-faculty",
+      "groupLabel": "Architecture Jobs",
+      "sortOrder": 17
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "general-duty-medical-officer-gdmo",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-mo",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "resident-medical-officer-rmo",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "emergency-medical-officer",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "casualty-medical-officer",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "icu-medical-officer",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "duty-doctor",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "occupational-health-physician",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-phc",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-chc",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "telemedicine-doctor",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "home-healthcare-doctor",
+      "groupLabel": "Clinical Jobs After MBBS",
+      "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-upsc-combined-medical-services-cms",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-state-public-service-commission",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "junior-resident-medical-officer-aiims",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "insurance-medical-officer-esic",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-indian-railways",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-armed-forces-medical-services",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 6
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "government-doctor-state-health-department",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 7
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-municipal-corporation",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 8
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-central-government-health-scheme-cghs",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 9
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-national-health-mission-nhm",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 10
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-border-security-force-bsf",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 11
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "medical-officer-itbp",
+      "groupLabel": "Government Jobs After MBBS",
+      "sortOrder": 12
+    }
+  ],
+  "exams": [
+    {
+      "slug": "upsc-cse",
+      "name": "UPSC Civil Services Examination (CSE)",
+      "shortName": "UPSC CSE",
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "IAS, IPS, IFS, IRS, and Group A/B Central Civil Services",
+      "indicativeBasicPayInr": 56100,
+      "payDisplayText": "₹56,100",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 1,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "upsc-ifos",
+      "name": "UPSC Indian Forest Service Examination (IFoS)",
+      "shortName": "UPSC IFoS",
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Indian Forest Service",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 2,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "upsc-ese",
+      "name": "Engineering Services Examination (ESE / IES)",
+      "shortName": "UPSC ESE",
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Civil, mechanical, electrical, and electronics/telecom engineers in central ministries and railways.",
+      "indicativeBasicPayInr": 56100,
+      "payDisplayText": "₹56,100",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 3,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "ssc-je",
+      "name": "SSC JE",
+      "shortName": "SSC JE",
+      "conductingBody": "SSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Junior Engineer",
+      "indicativeBasicPayInr": 35400,
+      "payDisplayText": "₹35,400",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 4,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "rrb-je",
+      "name": "RRB JE",
+      "shortName": "RRB JE",
+      "conductingBody": "RRB",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Railway Junior Engineer",
+      "indicativeBasicPayInr": 35400,
+      "payDisplayText": "₹35,400",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 5,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "gate-based-psu-recruitment",
+      "name": "GATE-based PSU recruitment",
+      "shortName": "GATE-based PSU recruitment",
+      "conductingBody": "GATE-based",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Engineer / Executive Trainee",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": "Organisation-specific",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 7,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "state-psc-ae",
+      "name": "State PSC AE",
+      "shortName": "State PSC AE",
+      "conductingBody": "State",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Assistant Engineer",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": "State-specific",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 8,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "barc-oces-dgfs",
+      "name": "BARC OCES/DGFS",
+      "shortName": "BARC OCES/DGFS",
+      "conductingBody": "BARC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Scientific Officer",
+      "indicativeBasicPayInr": 56100,
+      "payDisplayText": "₹56,100",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 9,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "drdo-rac",
+      "name": "DRDO RAC",
+      "shortName": "DRDO RAC",
+      "conductingBody": "DRDO",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Scientist B",
+      "indicativeBasicPayInr": 56100,
+      "payDisplayText": "₹56,100",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 10,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "isro-icrb",
+      "name": "ISRO ICRB",
+      "shortName": "ISRO ICRB",
+      "conductingBody": "ISRO",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Scientist/Engineer SC",
+      "indicativeBasicPayInr": 56100,
+      "payDisplayText": "₹56,100",
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 11,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "upsc-cms",
+      "name": "UPSC Combined Medical Services (CMS)",
+      "shortName": "UPSC CMS",
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Medical Officer",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 15,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+      "name": "Indian Economic Service (IES) & Indian Statistical Service (ISS)",
+      "shortName": null,
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Policy economics and official statistics roles.",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 41,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "combined-defence-services-cds-and-nda-na",
+      "name": "Combined Defence Services (CDS) & NDA/NA",
+      "shortName": null,
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Officer entry in the Army, Navy, and Air Force.",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 42,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "central-armed-police-forces-capf-ac",
+      "name": "Central Armed Police Forces (CAPF – AC)",
+      "shortName": null,
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Assistant Commandant roles in forces like BSF, CRPF, CISF, ITBP, and SSB.",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 43,
+      "isActive": true,
+      "metadata": {}
+    },
+    {
+      "slug": "combined-geo-scientist-and-combined-medical-services-cms",
+      "name": "Combined Geo-Scientist & Combined Medical Services (CMS)",
+      "shortName": null,
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Geologists, hydrologists, and central government medical officers",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 44,
+      "isActive": true,
+      "metadata": {}
+    }
+  ],
+  "roleExams": [
+    {
+      "careerRoleSlug": "indian-administrative-service-ias",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-police-service-ips",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-forest-service-ifos",
+      "examSlug": "upsc-ifos",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-foreign-service-ifs",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-revenue-service-irs",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-audit-and-accounts-service-ia-and-as",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-civil-accounts-service-icas",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-defence-accounts-service-idas",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-postal-service-ipos",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-p-and-t-accounts-and-finance-service-ip-and-tafs",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-corporate-law-service-icls",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-defence-estates-service-ides",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-information-service-iis",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-ordnance-factories-service-iofs",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-trade-service-its",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "railway-linked-group-a-cadres-varies-by-notification-cadre-restructuring",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "armed-forces-headquarters-civil-service-afhq-cs",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "danics-danips",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "pondics-pondips",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "engineering-services-examination-ese-ies",
+      "examSlug": "upsc-ese",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+      "examSlug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "combined-defence-services-cds-and-nda-na",
+      "examSlug": "combined-defence-services-cds-and-nda-na",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "central-armed-police-forces-capf-ac",
+      "examSlug": "central-armed-police-forces-capf-ac",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+      "examSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "indian-engineering-services-officer",
+      "examSlug": "upsc-ese",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "scientific-officer",
+      "examSlug": "barc-oces-dgfs",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "scientist-b",
+      "examSlug": "drdo-rac",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "scientist-engineer-sc",
+      "examSlug": "isro-icrb",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "medical-officer-upsc-combined-medical-services-cms",
+      "examSlug": "upsc-cms",
+      "notes": null
+    }
+  ]
+}

@@ -29,6 +29,19 @@ export function validate(schema: ZodType<ValidationTarget>) {
       req.body = result.data.body;
     }
 
+    // Express 5 exposes req.query as a read-only getter; store validated query/params on req.validated.
+    if (result.data.query !== undefined || result.data.params !== undefined) {
+      req.validated = {
+        ...(req.validated ?? {}),
+        ...(result.data.query !== undefined
+          ? { query: result.data.query as Record<string, unknown> }
+          : {}),
+        ...(result.data.params !== undefined
+          ? { params: result.data.params as Record<string, unknown> }
+          : {}),
+      };
+    }
+
     next();
   };
 }

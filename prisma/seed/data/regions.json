@@ -1,0 +1,5238 @@
+[
+  {
+    "code": "IN-AN",
+    "slug": "andaman-and-nicobar",
+    "name": "Andaman and Nicobar",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [
+      "andaman",
+      "andaman & nicobar",
+      "andaman and nicobar islands"
+    ],
+    "sortOrder": 1,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "nicobars",
+        "name": "Nicobars",
+        "aliases": [
+          "nicobar"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "north-and-middle-andaman",
+        "name": "North And Middle Andaman",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-andamans",
+        "name": "South Andamans",
+        "aliases": [
+          "south andaman"
+        ],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-AP",
+    "slug": "andhra-pradesh",
+    "name": "Andhra Pradesh",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 2,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "alluri-sitharama-raju",
+        "name": "Alluri Sitharama Raju",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "anakapalli",
+        "name": "Anakapalli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ananthapuramu",
+        "name": "Ananthapuramu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "annamayya",
+        "name": "Annamayya",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bapatla",
+        "name": "Bapatla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chittoor",
+        "name": "Chittoor",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dr-b-r-ambedkar-konaseema",
+        "name": "Dr. B.R. Ambedkar Konaseema",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-godavari",
+        "name": "East Godavari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "eluru",
+        "name": "Eluru",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "guntur",
+        "name": "Guntur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kakinada",
+        "name": "Kakinada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "krishna",
+        "name": "Krishna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kurnool",
+        "name": "Kurnool",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "markapuram",
+        "name": "Markapuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nandyal",
+        "name": "Nandyal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ntr",
+        "name": "Ntr",
+        "aliases": [
+          "vijayawada"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "palnadu",
+        "name": "Palnadu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "parvathipuram-manyam",
+        "name": "Parvathipuram Manyam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "polavaram",
+        "name": "Polavaram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "prakasam",
+        "name": "Prakasam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sri-potti-sriramulu-nellore",
+        "name": "Sri Potti Sriramulu Nellore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sri-sathya-sai",
+        "name": "Sri Sathya Sai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "srikakulam",
+        "name": "Srikakulam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tirupati",
+        "name": "Tirupati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "visakhapatnam",
+        "name": "Visakhapatnam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vizianagaram",
+        "name": "Vizianagaram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-godavari",
+        "name": "West Godavari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "y-s-r-kadapa",
+        "name": "Y.S.R. Kadapa",
+        "aliases": [
+          "kadapa",
+          "y.s.r."
+        ],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-AR",
+    "slug": "arunachal-pradesh",
+    "name": "Arunachal Pradesh",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 3,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "anjaw",
+        "name": "Anjaw",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bichom",
+        "name": "Bichom",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "changlang",
+        "name": "Changlang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dibang-valley",
+        "name": "Dibang Valley",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-kameng",
+        "name": "East Kameng",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-siang",
+        "name": "East Siang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kamle",
+        "name": "Kamle",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "keyi-panyor",
+        "name": "Keyi Panyor",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kra-daadi",
+        "name": "Kra Daadi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kurung-kumey",
+        "name": "Kurung Kumey",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "leparada",
+        "name": "Leparada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lohit",
+        "name": "Lohit",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "longding",
+        "name": "Longding",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lower-dibang-valley",
+        "name": "Lower Dibang Valley",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lower-siang",
+        "name": "Lower Siang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lower-subansiri",
+        "name": "Lower Subansiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "namsai",
+        "name": "Namsai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pakke-kessang",
+        "name": "Pakke Kessang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "papum-pare",
+        "name": "Papum Pare",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shi-yomi",
+        "name": "Shi Yomi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "siang",
+        "name": "Siang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tawang",
+        "name": "Tawang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tirap",
+        "name": "Tirap",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "upper-siang",
+        "name": "Upper Siang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "upper-subansiri",
+        "name": "Upper Subansiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-kameng",
+        "name": "West Kameng",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-siang",
+        "name": "West Siang",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-AS",
+    "slug": "assam",
+    "name": "Assam",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 4,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "bajali",
+        "name": "Bajali",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baksa",
+        "name": "Baksa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "barpeta",
+        "name": "Barpeta",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "biswanath",
+        "name": "Biswanath",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bongaigaon",
+        "name": "Bongaigaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "cachar",
+        "name": "Cachar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "charaideo",
+        "name": "Charaideo",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chirang",
+        "name": "Chirang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "darrang",
+        "name": "Darrang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhemaji",
+        "name": "Dhemaji",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhubri",
+        "name": "Dhubri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dibrugarh",
+        "name": "Dibrugarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dima-hasao",
+        "name": "Dima Hasao",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "goalpara",
+        "name": "Goalpara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "golaghat",
+        "name": "Golaghat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hailakandi",
+        "name": "Hailakandi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hojai",
+        "name": "Hojai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jorhat",
+        "name": "Jorhat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kamrup",
+        "name": "Kamrup",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kamrup-metro",
+        "name": "Kamrup Metro",
+        "aliases": [
+          "kamrup metropolitan"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "karbi-anglong",
+        "name": "Karbi Anglong",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kokrajhar",
+        "name": "Kokrajhar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lakhimpur",
+        "name": "Lakhimpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "majuli",
+        "name": "Majuli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "marigaon",
+        "name": "Marigaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nagaon",
+        "name": "Nagaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nalbari",
+        "name": "Nalbari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sivasagar",
+        "name": "Sivasagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sonitpur",
+        "name": "Sonitpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-salmara-mancachar",
+        "name": "South Salmara Mancachar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sribhumi",
+        "name": "Sribhumi",
+        "aliases": [
+          "karimganj"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "tamulpur",
+        "name": "Tamulpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tinsukia",
+        "name": "Tinsukia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "udalguri",
+        "name": "Udalguri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-karbi-anglong",
+        "name": "West Karbi Anglong",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-BR",
+    "slug": "bihar",
+    "name": "Bihar",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 5,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "araria",
+        "name": "Araria",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "arwal",
+        "name": "Arwal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "aurangabad",
+        "name": "Aurangabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "banka",
+        "name": "Banka",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "begusarai",
+        "name": "Begusarai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhagalpur",
+        "name": "Bhagalpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhojpur",
+        "name": "Bhojpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "buxar",
+        "name": "Buxar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "darbhanga",
+        "name": "Darbhanga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gaya",
+        "name": "Gaya",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gopalganj",
+        "name": "Gopalganj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jamui",
+        "name": "Jamui",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jehanabad",
+        "name": "Jehanabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kaimur-bhabua",
+        "name": "Kaimur (Bhabua)",
+        "aliases": [
+          "kaimur"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "katihar",
+        "name": "Katihar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khagaria",
+        "name": "Khagaria",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kishanganj",
+        "name": "Kishanganj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lakhisarai",
+        "name": "Lakhisarai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "madhepura",
+        "name": "Madhepura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "madhubani",
+        "name": "Madhubani",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "munger",
+        "name": "Munger",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "muzaffarpur",
+        "name": "Muzaffarpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nalanda",
+        "name": "Nalanda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nawada",
+        "name": "Nawada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pashchim-champaran",
+        "name": "Pashchim Champaran",
+        "aliases": [
+          "champaran west"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "patna",
+        "name": "Patna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "purbi-champaran",
+        "name": "Purbi Champaran",
+        "aliases": [
+          "champaran east"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "purnia",
+        "name": "Purnia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rohtas",
+        "name": "Rohtas",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "saharsa",
+        "name": "Saharsa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "samastipur",
+        "name": "Samastipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "saran",
+        "name": "Saran",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sheikhpura",
+        "name": "Sheikhpura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sheohar",
+        "name": "Sheohar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sitamarhi",
+        "name": "Sitamarhi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "siwan",
+        "name": "Siwan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "supaul",
+        "name": "Supaul",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vaishali",
+        "name": "Vaishali",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-CH",
+    "slug": "chandigarh",
+    "name": "Chandigarh",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [],
+    "sortOrder": 6,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "chandigarh",
+        "name": "Chandigarh",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-CG",
+    "slug": "chhattisgarh",
+    "name": "Chhattisgarh",
+    "regionType": "STATE",
+    "aliases": [
+      "chatishgarh",
+      "chattisgarh"
+    ],
+    "sortOrder": 7,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "balod",
+        "name": "Balod",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "balodabazar-bhatapara",
+        "name": "Balodabazar-Bhatapara",
+        "aliases": [
+          "baloda bazar"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "balrampur-ramanujganj",
+        "name": "Balrampur-Ramanujganj",
+        "aliases": [
+          "balrampur ramanujganj"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "bastar",
+        "name": "Bastar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bemetara",
+        "name": "Bemetara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bijapur",
+        "name": "Bijapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bilaspur",
+        "name": "Bilaspur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dakshin-bastar-dantewada",
+        "name": "Dakshin Bastar Dantewada",
+        "aliases": [
+          "dantewada"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "dhamtari",
+        "name": "Dhamtari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "durg",
+        "name": "Durg",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gariyaband",
+        "name": "Gariyaband",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gaurela-pendra-marwahi",
+        "name": "Gaurela-Pendra-Marwahi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "janjgir-champa",
+        "name": "Janjgir-Champa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jashpur",
+        "name": "Jashpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kabeerdham",
+        "name": "Kabeerdham",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khairagarh-chhuikhadan-gandai",
+        "name": "Khairagarh-Chhuikhadan-Gandai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kondagaon",
+        "name": "Kondagaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "korba",
+        "name": "Korba",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "korea",
+        "name": "Korea",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahasamund",
+        "name": "Mahasamund",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "manendragarh-chirmiri-bharatpur-m-c-b",
+        "name": "Manendragarh-Chirmiri-Bharatpur(M C B)",
+        "aliases": [
+          "manendragarh chirmiri bharatpur mcb"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "mohla-manpur-ambagarh-chouki",
+        "name": "Mohla-Manpur-Ambagarh Chouki",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mungeli",
+        "name": "Mungeli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "narayanpur",
+        "name": "Narayanpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "raigarh",
+        "name": "Raigarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "raipur",
+        "name": "Raipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajnandgaon",
+        "name": "Rajnandgaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sakti",
+        "name": "Sakti",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sarangarh-bilaigarh",
+        "name": "Sarangarh-Bilaigarh",
+        "aliases": [
+          "sarangarh bilaigarh"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "sukma",
+        "name": "Sukma",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "surajpur",
+        "name": "Surajpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "surguja",
+        "name": "Surguja",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "uttar-bastar-kanker",
+        "name": "Uttar Bastar Kanker",
+        "aliases": [
+          "kanker"
+        ],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-DH",
+    "slug": "dadra-and-nagar-haveli-and-daman-and-diu",
+    "name": "Dadra and Nagar Haveli and Daman and Diu",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [
+      "dadar & nagar haveli",
+      "dadar and nagar haveli",
+      "dadra & nagar haveli",
+      "daman & diu",
+      "daman diu"
+    ],
+    "sortOrder": 8,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "dadra-and-nagar-haveli",
+        "name": "Dadra And Nagar Haveli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "daman",
+        "name": "Daman",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "diu",
+        "name": "Diu",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-DL",
+    "slug": "delhi",
+    "name": "Delhi",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [
+      "nct of delhi"
+    ],
+    "sortOrder": 9,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "central",
+        "name": "Central",
+        "aliases": [
+          "central delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "central-north",
+        "name": "Central North",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east",
+        "name": "East",
+        "aliases": [
+          "east delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "new-delhi",
+        "name": "New Delhi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "north",
+        "name": "North",
+        "aliases": [
+          "north delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "north-east",
+        "name": "North East",
+        "aliases": [
+          "north east delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "north-west",
+        "name": "North West",
+        "aliases": [
+          "north west delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "old-delhi",
+        "name": "Old Delhi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "outer-north",
+        "name": "Outer North",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south",
+        "name": "South",
+        "aliases": [
+          "south delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "south-east",
+        "name": "South East",
+        "aliases": [
+          "south east delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "south-west",
+        "name": "South West",
+        "aliases": [
+          "south west delhi"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "west",
+        "name": "West",
+        "aliases": [
+          "west delhi"
+        ],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-GA",
+    "slug": "goa",
+    "name": "Goa",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 10,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "kushavati",
+        "name": "Kushavati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "north-goa",
+        "name": "North Goa",
+        "aliases": [
+          "goa north"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "south-goa",
+        "name": "South Goa",
+        "aliases": [
+          "goa south"
+        ],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-GJ",
+    "slug": "gujarat",
+    "name": "Gujarat",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 11,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "ahmedabad",
+        "name": "Ahmedabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "amreli",
+        "name": "Amreli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "anand",
+        "name": "Anand",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "arvalli",
+        "name": "Arvalli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "banas-kantha",
+        "name": "Banas Kantha",
+        "aliases": [
+          "banaskantha"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "bharuch",
+        "name": "Bharuch",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhavnagar",
+        "name": "Bhavnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "botad",
+        "name": "Botad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chhotaudepur",
+        "name": "Chhotaudepur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dahod",
+        "name": "Dahod",
+        "aliases": [
+          "dohad"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "dangs",
+        "name": "Dangs",
+        "aliases": [
+          "dang"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "devbhumi-dwarka",
+        "name": "Devbhumi Dwarka",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gandhinagar",
+        "name": "Gandhinagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gir-somnath",
+        "name": "Gir Somnath",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jamnagar",
+        "name": "Jamnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "junagadh",
+        "name": "Junagadh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kachchh",
+        "name": "Kachchh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kheda",
+        "name": "Kheda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahesana",
+        "name": "Mahesana",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahisagar",
+        "name": "Mahisagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "morbi",
+        "name": "Morbi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "narmada",
+        "name": "Narmada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "navsari",
+        "name": "Navsari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "panch-mahals",
+        "name": "Panch Mahals",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "patan",
+        "name": "Patan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "porbandar",
+        "name": "Porbandar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajkot",
+        "name": "Rajkot",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sabar-kantha",
+        "name": "Sabar Kantha",
+        "aliases": [
+          "sabarkantha"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "surat",
+        "name": "Surat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "surendranagar",
+        "name": "Surendranagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tapi",
+        "name": "Tapi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vadodara",
+        "name": "Vadodara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "valsad",
+        "name": "Valsad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vav-tharad",
+        "name": "Vav-Tharad",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-HR",
+    "slug": "haryana",
+    "name": "Haryana",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 12,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "ambala",
+        "name": "Ambala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhiwani",
+        "name": "Bhiwani",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "charkhi-dadri",
+        "name": "Charkhi Dadri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "faridabad",
+        "name": "Faridabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "fatehabad",
+        "name": "Fatehabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gurugram",
+        "name": "Gurugram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hansi",
+        "name": "Hansi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hisar",
+        "name": "Hisar",
+        "aliases": [
+          "hissar"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "jhajjar",
+        "name": "Jhajjar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jind",
+        "name": "Jind",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kaithal",
+        "name": "Kaithal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "karnal",
+        "name": "Karnal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kurukshetra",
+        "name": "Kurukshetra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahendragarh",
+        "name": "Mahendragarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nuh",
+        "name": "Nuh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "palwal",
+        "name": "Palwal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "panchkula",
+        "name": "Panchkula",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "panipat",
+        "name": "Panipat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rewari",
+        "name": "Rewari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rohtak",
+        "name": "Rohtak",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sirsa",
+        "name": "Sirsa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sonipat",
+        "name": "Sonipat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "yamunanagar",
+        "name": "Yamunanagar",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-HP",
+    "slug": "himachal-pradesh",
+    "name": "Himachal Pradesh",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 13,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "bilaspur",
+        "name": "Bilaspur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chamba",
+        "name": "Chamba",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hamirpur",
+        "name": "Hamirpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kangra",
+        "name": "Kangra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kinnaur",
+        "name": "Kinnaur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kullu",
+        "name": "Kullu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lahaul-and-spiti",
+        "name": "Lahaul And Spiti",
+        "aliases": [
+          "lahul and spiti"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "mandi",
+        "name": "Mandi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shimla",
+        "name": "Shimla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sirmaur",
+        "name": "Sirmaur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "solan",
+        "name": "Solan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "una",
+        "name": "Una",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-JK",
+    "slug": "jammu-and-kashmir",
+    "name": "Jammu and Kashmir",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [
+      "jammu & kashmir",
+      "jammu and kashmir"
+    ],
+    "sortOrder": 14,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "anantnag",
+        "name": "Anantnag",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bandipora",
+        "name": "Bandipora",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baramulla",
+        "name": "Baramulla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "budgam",
+        "name": "Budgam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "doda",
+        "name": "Doda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ganderbal",
+        "name": "Ganderbal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jammu",
+        "name": "Jammu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kathua",
+        "name": "Kathua",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kishtwar",
+        "name": "Kishtwar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kulgam",
+        "name": "Kulgam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kupwara",
+        "name": "Kupwara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "poonch",
+        "name": "Poonch",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pulwama",
+        "name": "Pulwama",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajouri",
+        "name": "Rajouri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ramban",
+        "name": "Ramban",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "reasi",
+        "name": "Reasi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "samba",
+        "name": "Samba",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shopian",
+        "name": "Shopian",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "srinagar",
+        "name": "Srinagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "udhampur",
+        "name": "Udhampur",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-JH",
+    "slug": "jharkhand",
+    "name": "Jharkhand",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 15,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "bokaro",
+        "name": "Bokaro",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chatra",
+        "name": "Chatra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "deoghar",
+        "name": "Deoghar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhanbad",
+        "name": "Dhanbad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dumka",
+        "name": "Dumka",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-singhbhum",
+        "name": "East Singhbhum",
+        "aliases": [
+          "east singhbhum",
+          "east singhbum"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "garhwa",
+        "name": "Garhwa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "giridih",
+        "name": "Giridih",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "godda",
+        "name": "Godda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gumla",
+        "name": "Gumla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hazaribagh",
+        "name": "Hazaribagh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jamtara",
+        "name": "Jamtara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khunti",
+        "name": "Khunti",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "koderma",
+        "name": "Koderma",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "latehar",
+        "name": "Latehar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lohardaga",
+        "name": "Lohardaga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pakur",
+        "name": "Pakur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "palamu",
+        "name": "Palamu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ramgarh",
+        "name": "Ramgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ranchi",
+        "name": "Ranchi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sahebganj",
+        "name": "Sahebganj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "saraikela-kharsawan",
+        "name": "Saraikela Kharsawan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "simdega",
+        "name": "Simdega",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-singhbhum",
+        "name": "West Singhbhum",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-KA",
+    "slug": "karnataka",
+    "name": "Karnataka",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 16,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "bagalkote",
+        "name": "Bagalkote",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ballari",
+        "name": "Ballari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "belagavi",
+        "name": "Belagavi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bengaluru-rural",
+        "name": "Bengaluru Rural",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bengaluru-south",
+        "name": "Bengaluru South",
+        "aliases": [
+          "ramanagara"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "bengaluru-urban",
+        "name": "Bengaluru Urban",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bidar",
+        "name": "Bidar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chamarajanagar",
+        "name": "Chamarajanagar",
+        "aliases": [
+          "chamarajanagara"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "chikkaballapura",
+        "name": "Chikkaballapura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chikkamagaluru",
+        "name": "Chikkamagaluru",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chitradurga",
+        "name": "Chitradurga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dakshina-kannada",
+        "name": "Dakshina Kannada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "davanagere",
+        "name": "Davanagere",
+        "aliases": [
+          "davangere"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "dharwad",
+        "name": "Dharwad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gadag",
+        "name": "Gadag",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hassan",
+        "name": "Hassan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "haveri",
+        "name": "Haveri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kalaburagi",
+        "name": "Kalaburagi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kodagu",
+        "name": "Kodagu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kolar",
+        "name": "Kolar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "koppal",
+        "name": "Koppal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mandya",
+        "name": "Mandya",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mysuru",
+        "name": "Mysuru",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "raichur",
+        "name": "Raichur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shivamogga",
+        "name": "Shivamogga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tumakuru",
+        "name": "Tumakuru",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "udupi",
+        "name": "Udupi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "uttara-kannada",
+        "name": "Uttara Kannada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vijayanagara",
+        "name": "Vijayanagara",
+        "aliases": [
+          "vijayanagar"
+        ],
+        "isActive": true
+      },
+      {
+        "slug": "vijayapura",
+        "name": "Vijayapura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "yadgir",
+        "name": "Yadgir",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-KL",
+    "slug": "kerala",
+    "name": "Kerala",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 17,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "alappuzha",
+        "name": "Alappuzha",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ernakulam",
+        "name": "Ernakulam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "idukki",
+        "name": "Idukki",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kannur",
+        "name": "Kannur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kasaragod",
+        "name": "Kasaragod",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kollam",
+        "name": "Kollam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kottayam",
+        "name": "Kottayam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kozhikode",
+        "name": "Kozhikode",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "malappuram",
+        "name": "Malappuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "palakkad",
+        "name": "Palakkad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pathanamthitta",
+        "name": "Pathanamthitta",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thiruvananthapuram",
+        "name": "Thiruvananthapuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thrissur",
+        "name": "Thrissur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "wayanad",
+        "name": "Wayanad",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-LA",
+    "slug": "ladakh",
+    "name": "Ladakh",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [],
+    "sortOrder": 18,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "changthang",
+        "name": "Changthang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "drass",
+        "name": "Drass",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kargil",
+        "name": "Kargil",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "leh-ladakh",
+        "name": "Leh Ladakh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nubra",
+        "name": "Nubra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sankoo",
+        "name": "Sankoo",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sham",
+        "name": "Sham",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "zanskar",
+        "name": "Zanskar",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-LD",
+    "slug": "lakshadweep",
+    "name": "Lakshadweep",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [],
+    "sortOrder": 19,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "lakshadweep",
+        "name": "Lakshadweep",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-MP",
+    "slug": "madhya-pradesh",
+    "name": "Madhya Pradesh",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 20,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "agar-malwa",
+        "name": "Agar-Malwa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "alirajpur",
+        "name": "Alirajpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "anuppur",
+        "name": "Anuppur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ashoknagar",
+        "name": "Ashoknagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "balaghat",
+        "name": "Balaghat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "barwani",
+        "name": "Barwani",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "betul",
+        "name": "Betul",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhind",
+        "name": "Bhind",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhopal",
+        "name": "Bhopal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "burhanpur",
+        "name": "Burhanpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chhatarpur",
+        "name": "Chhatarpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chhindwara",
+        "name": "Chhindwara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "damoh",
+        "name": "Damoh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "datia",
+        "name": "Datia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dewas",
+        "name": "Dewas",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhar",
+        "name": "Dhar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dindori",
+        "name": "Dindori",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "guna",
+        "name": "Guna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gwalior",
+        "name": "Gwalior",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "harda",
+        "name": "Harda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "indore",
+        "name": "Indore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jabalpur",
+        "name": "Jabalpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jhabua",
+        "name": "Jhabua",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "katni",
+        "name": "Katni",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khandwa-east-nimar",
+        "name": "Khandwa (East Nimar)",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khargone-west-nimar",
+        "name": "Khargone (West Nimar)",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "maihar",
+        "name": "Maihar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mandla",
+        "name": "Mandla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mandsaur",
+        "name": "Mandsaur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mauganj",
+        "name": "MAUGANJ",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "morena",
+        "name": "Morena",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "narmadapuram",
+        "name": "Narmadapuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "narsimhapur",
+        "name": "Narsimhapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "neemuch",
+        "name": "Neemuch",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "niwari",
+        "name": "Niwari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shahdol",
+        "name": "Shahdol",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shajapur",
+        "name": "Shajapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sheopur",
+        "name": "Sheopur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shivpuri",
+        "name": "Shivpuri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sidhi",
+        "name": "Sidhi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rewa",
+        "name": "Rewa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sagar",
+        "name": "Sagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "satna",
+        "name": "Satna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sehore",
+        "name": "Sehore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "seoni",
+        "name": "Seoni",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pandhurna",
+        "name": "Pandhurna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "panna",
+        "name": "Panna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "raisen",
+        "name": "Raisen",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajgarh",
+        "name": "Rajgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ratlam",
+        "name": "Ratlam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "singrauli",
+        "name": "Singrauli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tikamgarh",
+        "name": "Tikamgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ujjain",
+        "name": "Ujjain",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "umaria",
+        "name": "Umaria",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vidisha",
+        "name": "Vidisha",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-MH",
+    "slug": "maharashtra",
+    "name": "Maharashtra",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 21,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "ahilyanagar",
+        "name": "Ahilyanagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "akola",
+        "name": "Akola",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "amravati",
+        "name": "Amravati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "beed",
+        "name": "Beed",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhandara",
+        "name": "Bhandara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "buldhana",
+        "name": "Buldhana",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chandrapur",
+        "name": "Chandrapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chhatrapati-sambhajinagar",
+        "name": "Chhatrapati Sambhajinagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dharashiv",
+        "name": "Dharashiv",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhule",
+        "name": "Dhule",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gadchiroli",
+        "name": "Gadchiroli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gondia",
+        "name": "Gondia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hingoli",
+        "name": "Hingoli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalgaon",
+        "name": "Jalgaon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalna",
+        "name": "Jalna",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kolhapur",
+        "name": "Kolhapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "latur",
+        "name": "Latur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mumbai",
+        "name": "Mumbai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mumbai-suburban",
+        "name": "Mumbai Suburban",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nagpur",
+        "name": "Nagpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nanded",
+        "name": "Nanded",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nandurbar",
+        "name": "Nandurbar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nashik",
+        "name": "Nashik",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "palghar",
+        "name": "Palghar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "parbhani",
+        "name": "Parbhani",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pune",
+        "name": "Pune",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "raigad",
+        "name": "Raigad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ratnagiri",
+        "name": "Ratnagiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sangli",
+        "name": "Sangli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "satara",
+        "name": "Satara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sindhudurg",
+        "name": "Sindhudurg",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "solapur",
+        "name": "Solapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thane",
+        "name": "Thane",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "wardha",
+        "name": "Wardha",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "washim",
+        "name": "Washim",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "yavatmal",
+        "name": "Yavatmal",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-MN",
+    "slug": "manipur",
+    "name": "Manipur",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 22,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "bishnupur",
+        "name": "Bishnupur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chandel",
+        "name": "Chandel",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "churachandpur",
+        "name": "Churachandpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "imphal-east",
+        "name": "Imphal East",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "imphal-west",
+        "name": "Imphal West",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jiribam",
+        "name": "Jiribam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kakching",
+        "name": "Kakching",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kamjong",
+        "name": "Kamjong",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kangpokpi",
+        "name": "Kangpokpi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "noney",
+        "name": "Noney",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pherzawl",
+        "name": "Pherzawl",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "senapati",
+        "name": "Senapati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tamenglong",
+        "name": "Tamenglong",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tengnoupal",
+        "name": "Tengnoupal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thoubal",
+        "name": "Thoubal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ukhrul",
+        "name": "Ukhrul",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-ML",
+    "slug": "meghalaya",
+    "name": "Meghalaya",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 23,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "east-garo-hills",
+        "name": "East Garo Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-jaintia-hills",
+        "name": "East Jaintia Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "east-khasi-hills",
+        "name": "East Khasi Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "eastern-west-khasi-hills",
+        "name": "Eastern West Khasi Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "north-garo-hills",
+        "name": "North Garo Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ri-bhoi",
+        "name": "Ri Bhoi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-garo-hills",
+        "name": "South Garo Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-west-garo-hills",
+        "name": "South West Garo Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-west-khasi-hills",
+        "name": "South West Khasi Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-garo-hills",
+        "name": "West Garo Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-jaintia-hills",
+        "name": "West Jaintia Hills",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-khasi-hills",
+        "name": "West Khasi Hills",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-MZ",
+    "slug": "mizoram",
+    "name": "Mizoram",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 24,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "aizawl",
+        "name": "Aizawl",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "champhai",
+        "name": "Champhai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hnahthial",
+        "name": "Hnahthial",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khawzawl",
+        "name": "Khawzawl",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kolasib",
+        "name": "Kolasib",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lawngtlai",
+        "name": "Lawngtlai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lunglei",
+        "name": "Lunglei",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mamit",
+        "name": "Mamit",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "saitual",
+        "name": "Saitual",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "serchhip",
+        "name": "Serchhip",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "siaha",
+        "name": "Siaha",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-NL",
+    "slug": "nagaland",
+    "name": "Nagaland",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 25,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "chumoukedima",
+        "name": "Chumoukedima",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dimapur",
+        "name": "Dimapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kiphire",
+        "name": "Kiphire",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kohima",
+        "name": "Kohima",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "longleng",
+        "name": "Longleng",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "meluri",
+        "name": "Meluri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mokokchung",
+        "name": "Mokokchung",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mon",
+        "name": "Mon",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "niuland",
+        "name": "Niuland",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "noklak",
+        "name": "Noklak",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "peren",
+        "name": "Peren",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "phek",
+        "name": "Phek",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shamator",
+        "name": "Shamator",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tseminyu",
+        "name": "Tseminyu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tuensang",
+        "name": "Tuensang",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "wokha",
+        "name": "Wokha",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "zunheboto",
+        "name": "Zunheboto",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-OR",
+    "slug": "odisha",
+    "name": "Odisha",
+    "regionType": "STATE",
+    "aliases": [
+      "orissa"
+    ],
+    "sortOrder": 26,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "anugola",
+        "name": "Anugola",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "balangir",
+        "name": "Balangir",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baleshwar",
+        "name": "Baleshwar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baragada",
+        "name": "Baragada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhadrak",
+        "name": "Bhadrak",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "boudh",
+        "name": "Boudh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "debagada",
+        "name": "Debagada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dhenkanal",
+        "name": "Dhenkanal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gajapati",
+        "name": "Gajapati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ganjam",
+        "name": "Ganjam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jagatsinghapur",
+        "name": "Jagatsinghapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jajpur",
+        "name": "Jajpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jharsuguda",
+        "name": "Jharsuguda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kalahandi",
+        "name": "Kalahandi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kandhamala",
+        "name": "Kandhamala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kataka",
+        "name": "Kataka",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kendrapada",
+        "name": "Kendrapada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kendujhar",
+        "name": "Kendujhar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khordha",
+        "name": "Khordha",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "koraput",
+        "name": "Koraput",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "malkangiri",
+        "name": "Malkangiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mayurbhanj",
+        "name": "Mayurbhanj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nabarangpur",
+        "name": "Nabarangpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nayagada",
+        "name": "Nayagada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nuapada",
+        "name": "Nuapada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "puri",
+        "name": "Puri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rayagada",
+        "name": "Rayagada",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sambalpur",
+        "name": "Sambalpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "subarnapur",
+        "name": "Subarnapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sundaragada",
+        "name": "Sundaragada",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-PY",
+    "slug": "puducherry",
+    "name": "Puducherry",
+    "regionType": "UNION_TERRITORY",
+    "aliases": [
+      "pondicherry"
+    ],
+    "sortOrder": 27,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "karaikal",
+        "name": "Karaikal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "puducherry",
+        "name": "Puducherry",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-PB",
+    "slug": "punjab",
+    "name": "Punjab",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 28,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "amritsar",
+        "name": "Amritsar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "barnala",
+        "name": "Barnala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bathinda",
+        "name": "Bathinda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "faridkot",
+        "name": "Faridkot",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "fatehgarh-sahib",
+        "name": "Fatehgarh Sahib",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "fazilka",
+        "name": "Fazilka",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ferozepur",
+        "name": "Ferozepur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gurdaspur",
+        "name": "Gurdaspur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hoshiarpur",
+        "name": "Hoshiarpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalandhar",
+        "name": "Jalandhar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kapurthala",
+        "name": "Kapurthala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ludhiana",
+        "name": "Ludhiana",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "malerkotla",
+        "name": "Malerkotla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mansa",
+        "name": "Mansa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "moga",
+        "name": "Moga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pathankot",
+        "name": "Pathankot",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "patiala",
+        "name": "Patiala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rupnagar",
+        "name": "Rupnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "s-a-s-nagar",
+        "name": "S.A.S Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sangrur",
+        "name": "Sangrur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shahid-bhagat-singh-nagar",
+        "name": "Shahid Bhagat Singh Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sri-muktsar-sahib",
+        "name": "Sri Muktsar Sahib",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tarn-taran",
+        "name": "Tarn Taran",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-RJ",
+    "slug": "rajasthan",
+    "name": "Rajasthan",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 29,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "ajmer",
+        "name": "Ajmer",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "alwar",
+        "name": "Alwar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "balotra",
+        "name": "Balotra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "banswara",
+        "name": "Banswara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baran",
+        "name": "Baran",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "barmer",
+        "name": "Barmer",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "beawar",
+        "name": "Beawar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bharatpur",
+        "name": "Bharatpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhilwara",
+        "name": "Bhilwara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bikaner",
+        "name": "Bikaner",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bundi",
+        "name": "Bundi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chittorgarh",
+        "name": "Chittorgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "churu",
+        "name": "Churu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dausa",
+        "name": "Dausa",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "deeg",
+        "name": "Deeg",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dholpur",
+        "name": "Dholpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "didwana-kuchaman",
+        "name": "Didwana-Kuchaman",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dungarpur",
+        "name": "Dungarpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ganganagar",
+        "name": "Ganganagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hanumangarh",
+        "name": "Hanumangarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jaipur",
+        "name": "Jaipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jaisalmer",
+        "name": "Jaisalmer",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalore",
+        "name": "Jalore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jhalawar",
+        "name": "Jhalawar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jhunjhunu",
+        "name": "Jhunjhunu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jodhpur",
+        "name": "Jodhpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "karauli",
+        "name": "Karauli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khairthal-tijara",
+        "name": "Khairthal-Tijara",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kota",
+        "name": "Kota",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kotputli-behror",
+        "name": "Kotputli-Behror",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nagaur",
+        "name": "Nagaur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pali",
+        "name": "Pali",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "phalodi",
+        "name": "Phalodi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pratapgarh",
+        "name": "Pratapgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajsamand",
+        "name": "Rajsamand",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "salumbar",
+        "name": "Salumbar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sawai-madhopur",
+        "name": "Sawai Madhopur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sikar",
+        "name": "Sikar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sirohi",
+        "name": "Sirohi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tonk",
+        "name": "Tonk",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "udaipur",
+        "name": "Udaipur",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-SK",
+    "slug": "sikkim",
+    "name": "Sikkim",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 30,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "gangtok",
+        "name": "Gangtok",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gyalshing",
+        "name": "Gyalshing",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mangan",
+        "name": "Mangan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "namchi",
+        "name": "Namchi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pakyong",
+        "name": "Pakyong",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "soreng",
+        "name": "Soreng",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-TN",
+    "slug": "tamil-nadu",
+    "name": "Tamil Nadu",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 31,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "ariyalur",
+        "name": "Ariyalur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chengalpattu",
+        "name": "Chengalpattu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chennai",
+        "name": "Chennai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "coimbatore",
+        "name": "Coimbatore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "cuddalore",
+        "name": "Cuddalore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dharmapuri",
+        "name": "Dharmapuri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dindigul",
+        "name": "Dindigul",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "erode",
+        "name": "Erode",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kallakurichi",
+        "name": "Kallakurichi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kancheepuram",
+        "name": "Kancheepuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kanniyakumari",
+        "name": "Kanniyakumari",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "karur",
+        "name": "Karur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "krishnagiri",
+        "name": "Krishnagiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "madurai",
+        "name": "Madurai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mayiladuthurai",
+        "name": "Mayiladuthurai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nagapattinam",
+        "name": "Nagapattinam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "namakkal",
+        "name": "Namakkal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "perambalur",
+        "name": "Perambalur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pudukkottai",
+        "name": "Pudukkottai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ramanathapuram",
+        "name": "Ramanathapuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ranipet",
+        "name": "Ranipet",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "salem",
+        "name": "Salem",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sivaganga",
+        "name": "Sivaganga",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tenkasi",
+        "name": "Tenkasi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thanjavur",
+        "name": "Thanjavur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "the-nilgiris",
+        "name": "The Nilgiris",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "theni",
+        "name": "Theni",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thiruvallur",
+        "name": "Thiruvallur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thiruvarur",
+        "name": "Thiruvarur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "thoothukkudi",
+        "name": "Thoothukkudi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tiruchirappalli",
+        "name": "Tiruchirappalli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tirunelveli",
+        "name": "Tirunelveli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tirupathur",
+        "name": "Tirupathur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tiruppur",
+        "name": "Tiruppur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tiruvannamalai",
+        "name": "Tiruvannamalai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vellore",
+        "name": "Vellore",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "viluppuram",
+        "name": "Viluppuram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "virudhunagar",
+        "name": "Virudhunagar",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-TG",
+    "slug": "telangana",
+    "name": "Telangana",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 32,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "adilabad",
+        "name": "Adilabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhadradri-kothagudem",
+        "name": "Bhadradri Kothagudem",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hanumakonda",
+        "name": "Hanumakonda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hyderabad",
+        "name": "Hyderabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jagitial",
+        "name": "Jagitial",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jangoan",
+        "name": "Jangoan",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jayashankar-bhupalapally",
+        "name": "Jayashankar Bhupalapally",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jogulamba-gadwal",
+        "name": "Jogulamba Gadwal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kamareddy",
+        "name": "Kamareddy",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "karimnagar",
+        "name": "Karimnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khammam",
+        "name": "Khammam",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kumuram-bheem-asifabad",
+        "name": "Kumuram Bheem Asifabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahabubabad",
+        "name": "Mahabubabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahabubnagar",
+        "name": "Mahabubnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mancherial",
+        "name": "Mancherial",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "medak",
+        "name": "Medak",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "medchal-malkajgiri",
+        "name": "Medchal Malkajgiri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mulugu",
+        "name": "Mulugu",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nagarkurnool",
+        "name": "Nagarkurnool",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nalgonda",
+        "name": "Nalgonda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "narayanpet",
+        "name": "Narayanpet",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nirmal",
+        "name": "Nirmal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nizamabad",
+        "name": "Nizamabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "peddapalli",
+        "name": "Peddapalli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rajanna-sircilla",
+        "name": "Rajanna Sircilla",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ranga-reddy",
+        "name": "Ranga Reddy",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sangareddy",
+        "name": "Sangareddy",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "siddipet",
+        "name": "Siddipet",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "suryapet",
+        "name": "Suryapet",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "vikarabad",
+        "name": "Vikarabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "wanaparthy",
+        "name": "Wanaparthy",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "warangal",
+        "name": "Warangal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "yadadri-bhuvanagiri",
+        "name": "Yadadri Bhuvanagiri",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-TR",
+    "slug": "tripura",
+    "name": "Tripura",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 33,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "dhalai",
+        "name": "Dhalai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gomati",
+        "name": "Gomati",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "khowai",
+        "name": "Khowai",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "north-tripura",
+        "name": "North Tripura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sepahijala",
+        "name": "Sepahijala",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-tripura",
+        "name": "South Tripura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "unakoti",
+        "name": "Unakoti",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "west-tripura",
+        "name": "West Tripura",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-UP",
+    "slug": "uttar-pradesh",
+    "name": "Uttar Pradesh",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 34,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "agra",
+        "name": "Agra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "aligarh",
+        "name": "Aligarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ambedkar-nagar",
+        "name": "Ambedkar Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "amethi",
+        "name": "Amethi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "amroha",
+        "name": "Amroha",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "auraiya",
+        "name": "Auraiya",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ayodhya",
+        "name": "Ayodhya",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "azamgarh",
+        "name": "Azamgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "baghpat",
+        "name": "Baghpat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bahraich",
+        "name": "Bahraich",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ballia",
+        "name": "Ballia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "balrampur",
+        "name": "Balrampur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "banda",
+        "name": "Banda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bara-banki",
+        "name": "Bara Banki",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bareilly",
+        "name": "Bareilly",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "basti",
+        "name": "Basti",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bhadohi",
+        "name": "Bhadohi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bijnor",
+        "name": "Bijnor",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "budaun",
+        "name": "Budaun",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bulandshahr",
+        "name": "Bulandshahr",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chandauli",
+        "name": "Chandauli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chitrakoot",
+        "name": "Chitrakoot",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "deoria",
+        "name": "Deoria",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "etah",
+        "name": "Etah",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "etawah",
+        "name": "Etawah",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "farrukhabad",
+        "name": "Farrukhabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "fatehpur",
+        "name": "Fatehpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "firozabad",
+        "name": "Firozabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gautam-buddha-nagar",
+        "name": "Gautam Buddha Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ghaziabad",
+        "name": "Ghaziabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "ghazipur",
+        "name": "Ghazipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gonda",
+        "name": "Gonda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "gorakhpur",
+        "name": "Gorakhpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hamirpur",
+        "name": "Hamirpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hapur",
+        "name": "Hapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hardoi",
+        "name": "Hardoi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hathras",
+        "name": "Hathras",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalaun",
+        "name": "Jalaun",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jaunpur",
+        "name": "Jaunpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jhansi",
+        "name": "Jhansi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kannauj",
+        "name": "Kannauj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kanpur-dehat",
+        "name": "Kanpur Dehat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kanpur-nagar",
+        "name": "Kanpur Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kasganj",
+        "name": "Kasganj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kaushambi",
+        "name": "Kaushambi",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kheri",
+        "name": "Kheri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kushinagar",
+        "name": "Kushinagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lalitpur",
+        "name": "Lalitpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "lucknow",
+        "name": "Lucknow",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahoba",
+        "name": "Mahoba",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mahrajganj",
+        "name": "Mahrajganj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mainpuri",
+        "name": "Mainpuri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mathura",
+        "name": "Mathura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mau",
+        "name": "Mau",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "meerut",
+        "name": "Meerut",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "mirzapur",
+        "name": "Mirzapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "moradabad",
+        "name": "Moradabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "muzaffarnagar",
+        "name": "Muzaffarnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pilibhit",
+        "name": "Pilibhit",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pratapgarh",
+        "name": "Pratapgarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "prayagraj",
+        "name": "Prayagraj",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rae-bareli",
+        "name": "Rae Bareli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rampur",
+        "name": "Rampur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "saharanpur",
+        "name": "Saharanpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sambhal",
+        "name": "Sambhal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sant-kabir-nagar",
+        "name": "Sant Kabir Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shahjahanpur",
+        "name": "Shahjahanpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shamli",
+        "name": "Shamli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "shrawasti",
+        "name": "Shrawasti",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "siddharthnagar",
+        "name": "Siddharthnagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sitapur",
+        "name": "Sitapur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sonbhadra",
+        "name": "Sonbhadra",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "sultanpur",
+        "name": "Sultanpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "unnao",
+        "name": "Unnao",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "varanasi",
+        "name": "Varanasi",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-UK",
+    "slug": "uttarakhand",
+    "name": "Uttarakhand",
+    "regionType": "STATE",
+    "aliases": [
+      "uttaranchal"
+    ],
+    "sortOrder": 35,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "almora",
+        "name": "Almora",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bageshwar",
+        "name": "Bageshwar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "chamoli",
+        "name": "Chamoli",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "champawat",
+        "name": "Champawat",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dehradun",
+        "name": "Dehradun",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "haridwar",
+        "name": "Haridwar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nainital",
+        "name": "Nainital",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pauri-garhwal",
+        "name": "Pauri Garhwal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "pithoragarh",
+        "name": "Pithoragarh",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "rudraprayag",
+        "name": "Rudraprayag",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "tehri-garhwal",
+        "name": "Tehri Garhwal",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "udham-singh-nagar",
+        "name": "Udham Singh Nagar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "uttarkashi",
+        "name": "Uttarkashi",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  },
+  {
+    "code": "IN-WB",
+    "slug": "west-bengal",
+    "name": "West Bengal",
+    "regionType": "STATE",
+    "aliases": [],
+    "sortOrder": 36,
+    "isActive": true,
+    "districts": [
+      {
+        "slug": "alipurduar",
+        "name": "Alipurduar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "bankura",
+        "name": "Bankura",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "birbhum",
+        "name": "Birbhum",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "cooch-behar",
+        "name": "Cooch Behar",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "dakshin-dinajpur",
+        "name": "Dakshin Dinajpur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "darjeeling",
+        "name": "Darjeeling",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "hooghly",
+        "name": "Hooghly",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "howrah",
+        "name": "Howrah",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jalpaiguri",
+        "name": "Jalpaiguri",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "jhargram",
+        "name": "Jhargram",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kalimpong",
+        "name": "Kalimpong",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "kolkata",
+        "name": "Kolkata",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "malda",
+        "name": "Malda",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "murshidabad",
+        "name": "Murshidabad",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "nadia",
+        "name": "Nadia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "north-24-parganas",
+        "name": "North 24 Parganas",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "paschim-bardhaman",
+        "name": "Paschim Bardhaman",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "paschim-medinipur",
+        "name": "Paschim Medinipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "purba-bardhaman",
+        "name": "Purba Bardhaman",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "purba-medinipur",
+        "name": "Purba Medinipur",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "purulia",
+        "name": "Purulia",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "south-24-parganas",
+        "name": "South 24 Parganas",
+        "aliases": [],
+        "isActive": true
+      },
+      {
+        "slug": "uttar-dinajpur",
+        "name": "Uttar Dinajpur",
+        "aliases": [],
+        "isActive": true
+      }
+    ]
+  }
+]

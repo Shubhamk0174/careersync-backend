@@ -1,0 +1,41 @@
+[
+  {
+    "code": "HIGHER_EDUCATION",
+    "title": "Higher Education",
+    "subtitle": "Explore courses, streams, and institutions step by step.",
+    "visibleStageCodes": [],
+    "isPaid": false,
+    "minPlanTier": null,
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "flowType": "STEPWISE_HIGHER_ED"
+    }
+  },
+  {
+    "code": "CAREER_OPTIONS",
+    "title": "Career Options",
+    "subtitle": "Discover career paths, roles, and competitive exams across sectors.",
+    "visibleStageCodes": [],
+    "isPaid": false,
+    "minPlanTier": null,
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "flowType": "STEPWISE_CAREER_TREE"
+    }
+  },
+  {
+    "code": "PERSONAL_ROADMAP",
+    "title": "Personal Road Map",
+    "subtitle": "Get a personalized, stage-by-stage action plan tailored to your goals.",
+    "visibleStageCodes": [],
+    "isPaid": true,
+    "minPlanTier": "SILVER",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "flowType": "PAID_ROADMAP_GATE"
+    }
+  }
+]

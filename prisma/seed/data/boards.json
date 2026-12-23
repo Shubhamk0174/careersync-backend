@@ -1,0 +1,26 @@
+[
+  {
+    "code": "CBSE",
+    "name": "Central Board of Secondary Education",
+    "shortName": "CBSE",
+    "category": "SCHOOL_BOARD",
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "code": "ICSE",
+    "name": "Indian Certificate of Secondary Education",
+    "shortName": "ICSE",
+    "category": "SCHOOL_BOARD",
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "code": "STATE_BOARD",
+    "name": "State Board of Secondary Education",
+    "shortName": "State Board",
+    "category": "SCHOOL_BOARD",
+    "sortOrder": 3,
+    "isActive": true
+  }
+]

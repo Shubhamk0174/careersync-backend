@@ -35,9 +35,12 @@ model User {
   createdAt     DateTime @default(now()) @map("created_at")
   updatedAt     DateTime @updatedAt @map("updated_at")
 
-  otpVerifications OtpVerification[]
-  refreshTokens    RefreshToken[]
-  studentProfile   StudentProfile?
+  otpVerifications    OtpVerification[]
+  refreshTokens       RefreshToken[]
+  studentProfile      StudentProfile?
+  bookmarks           StudentBookmark[]
+  explorationProgress StudentExplorationProgress[]
+  subscriptions       UserSubscription[]
 
   @@map("users")
   @@schema("careersync_auth")
@@ -108,5 +111,621 @@ model StudentProfile {
   user User @relation(fields: [userId], references: [id], onDelete: Cascade)
 
   @@map("student_profiles")
+  @@schema("careersync")
+}
+
+// ============================================================
+// Stage, Geography, Board & Import Metadata (careersync schema)
+// ============================================================
+
+enum ContentStatus {
+  DRAFT
+  PUBLISHED
+  ARCHIVED
+
+  @@map("content_status")
+  @@schema("careersync")
+}
+
+enum RegionType {
+  STATE
+  UNION_TERRITORY
+
+  @@map("region_type")
+  @@schema("careersync")
+}
+
+enum BoardCategory {
+  SCHOOL_BOARD
+  TECHNICAL_COUNCIL
+  VOCATIONAL
+
+  @@map("board_category")
+  @@schema("careersync")
+}
+
+enum ImportStatus {
+  RUNNING
+  COMPLETED
+  FAILED
+
+  @@map("import_status")
+  @@schema("careersync")
+}
+
+enum ProgramNodeType {
+  CATEGORY
+  COURSE
+  STREAM
+  TRADE
+
+  @@map("program_node_type")
+  @@schema("careersync")
+}
+
+enum InstitutionType {
+  SCHOOL
+  POLYTECHNIC
+  ITI
+  PARAMEDICAL
+  COLLEGE
+  UNIVERSITY
+  VOCATIONAL_CENTER
+
+  @@map("institution_type")
+  @@schema("careersync")
+}
+
+enum InstitutionEducationLevel {
+  MIDDLE
+  SECONDARY
+  SENIOR_SECONDARY
+  DIPLOMA
+  UNDERGRADUATE
+  VOCATIONAL
+  UNKNOWN
+
+  @@map("institution_education_level")
+  @@schema("careersync")
+}
+
+enum GenderType {
+  BOYS
+  GIRLS
+  CO_ED
+  UNKNOWN
+
+  @@map("gender_type")
+  @@schema("careersync")
+}
+
+enum StreamDataStatus {
+  CONFIRMED
+  UNKNOWN
+
+  @@map("stream_data_status")
+  @@schema("careersync")
+}
+
+enum CareerNodeType {
+  SECTOR
+  TRACK
+  SUB_TRACK
+  SPECIALIZATION
+
+  @@map("career_node_type")
+  @@schema("careersync")
+}
+
+enum CareerSectorType {
+  GOVERNMENT
+  PRIVATE
+  RESEARCH
+  CLINICAL
+  DEFENCE
+  ACADEMIC
+  MIXED
+
+  @@map("career_sector_type")
+  @@schema("careersync")
+}
+
+enum BookmarkEntityType {
+  PROGRAM
+  INSTITUTION
+  CAREER_NODE
+  CAREER_ROLE
+  EXAM
+
+  @@map("bookmark_entity_type")
+  @@schema("careersync")
+}
+
+enum MembershipTier {
+  FREE
+  SILVER
+  GOLD
+  DIAMOND
+
+  @@map("membership_tier")
+  @@schema("careersync")
+}
+
+enum BillingInterval {
+  NONE
+  MONTHLY
+  QUARTERLY
+  YEARLY
+  ONE_TIME
+
+  @@map("billing_interval")
+  @@schema("careersync")
+}
+
+enum SubscriptionStatus {
+  ACTIVE
+  EXPIRED
+  CANCELLED
+  PENDING
+
+  @@map("subscription_status")
+  @@schema("careersync")
+}
+
+enum PaymentProvider {
+  RAZORPAY
+  STRIPE
+  MANUAL
+
+  @@map("payment_provider")
+  @@schema("careersync")
+}
+
+model EducationStage {
+  code       String   @id @db.VarChar(40)
+  label      String   @db.VarChar(100)
+  classLevel Int?     @unique @map("class_level")
+  sortOrder  Int      @default(0) @map("sort_order")
+  isActive   Boolean  @default(true) @map("is_active")
+  createdAt  DateTime @default(now()) @map("created_at")
+  updatedAt  DateTime @updatedAt @map("updated_at")
+
+  careerNodeGuidance  CareerNodeStageGuidance[]
+  qualifiedRoles      CareerRole[]                 @relation("RoleMinQualificationStage")
+  entryExams          CompetitiveExam[]            @relation("ExamMinEntryStage")
+  explorationProgress StudentExplorationProgress[]
+
+  @@map("education_stages")
+  @@schema("careersync")
+}
+
+model Region {
+  id         String     @id @default(uuid()) @db.Uuid
+  code       String     @unique @db.VarChar(20)
+  slug       String     @unique @db.VarChar(120)
+  name       String     @db.VarChar(120)
+  regionType RegionType @map("region_type")
+  aliases    String[]   @default([])
+  sortOrder  Int        @default(0) @map("sort_order")
+  isActive   Boolean    @default(true) @map("is_active")
+  createdAt  DateTime   @default(now()) @map("created_at")
+  updatedAt  DateTime   @updatedAt @map("updated_at")
+
+  districts    District[]
+  institutions Institution[]
+
+  @@index([regionType, isActive])
+  @@map("regions")
+  @@schema("careersync")
+}
+
+model District {
+  id        String   @id @default(uuid()) @db.Uuid
+  regionId  String   @map("region_id") @db.Uuid
+  slug      String   @db.VarChar(150)
+  name      String   @db.VarChar(150)
+  aliases   String[] @default([])
+  isActive  Boolean  @default(true) @map("is_active")
+  createdAt DateTime @default(now()) @map("created_at")
+  updatedAt DateTime @updatedAt @map("updated_at")
+
+  region       Region        @relation(fields: [regionId], references: [id], onDelete: Cascade)
+  institutions Institution[]
+
+  @@unique([regionId, slug])
+  @@index([regionId, isActive])
+  @@map("districts")
+  @@schema("careersync")
+}
+
+model Board {
+  id        String        @id @default(uuid()) @db.Uuid
+  code      String        @unique @db.VarChar(40)
+  name      String        @db.VarChar(150)
+  shortName String        @map("short_name") @db.VarChar(60)
+  category  BoardCategory @default(SCHOOL_BOARD)
+  sortOrder Int           @default(0) @map("sort_order")
+  isActive  Boolean       @default(true) @map("is_active")
+  createdAt DateTime      @default(now()) @map("created_at")
+  updatedAt DateTime      @updatedAt @map("updated_at")
+
+  institutions Institution[]
+
+  @@map("boards")
+  @@schema("careersync")
+}
+
+model DataImportBatch {
+  id           String       @id @default(uuid()) @db.Uuid
+  sourceName   String       @map("source_name") @db.VarChar(255)
+  sourceHash   String       @map("source_hash") @db.VarChar(64)
+  entityType   String       @map("entity_type") @db.VarChar(80)
+  status       ImportStatus @default(RUNNING)
+  totalRows    Int          @default(0) @map("total_rows")
+  insertedRows Int          @default(0) @map("inserted_rows")
+  updatedRows  Int          @default(0) @map("updated_rows")
+  skippedRows  Int          @default(0) @map("skipped_rows")
+  warnings     Json         @default("[]")
+  startedAt    DateTime     @default(now()) @map("started_at")
+  completedAt  DateTime?    @map("completed_at")
+
+  institutions Institution[]
+
+  @@index([entityType, status])
+  @@map("data_import_batches")
+  @@schema("careersync")
+}
+
+// ============================================================
+// Higher Education Catalog (Programs & Institutions)
+// ============================================================
+
+model EducationProgram {
+  id                String          @id @default(uuid()) @db.Uuid
+  parentId          String?         @map("parent_id") @db.Uuid
+  slug              String          @unique @db.VarChar(180)
+  name              String          @db.VarChar(200)
+  nodeType          ProgramNodeType @map("node_type")
+  entryStageCodes   String[]        @default([]) @map("entry_stage_codes")
+  durationLabel     String?         @map("duration_label") @db.VarChar(80)
+  durationMinMonths Int?            @map("duration_min_months")
+  durationMaxMonths Int?            @map("duration_max_months")
+  description       String?         @db.Text
+  contentStatus     ContentStatus   @default(PUBLISHED) @map("content_status")
+  sortOrder         Int             @default(0) @map("sort_order")
+  isActive          Boolean         @default(true) @map("is_active")
+  metadata          Json?
+  createdAt         DateTime        @default(now()) @map("created_at")
+  updatedAt         DateTime        @updatedAt @map("updated_at")
+
+  parent       EducationProgram?    @relation("ProgramHierarchy", fields: [parentId], references: [id], onDelete: Restrict)
+  children     EducationProgram[]   @relation("ProgramHierarchy")
+  institutions InstitutionProgram[]
+  careerLinks  ProgramCareerLink[]
+
+  @@index([parentId, isActive, contentStatus, sortOrder])
+  @@map("education_programs")
+  @@schema("careersync")
+}
+
+model Institution {
+  id               String                    @id @default(uuid()) @db.Uuid
+  institutionType  InstitutionType           @default(SCHOOL) @map("institution_type")
+  boardId          String                    @map("board_id") @db.Uuid
+  externalId       String                    @map("external_id") @db.VarChar(100)
+  schoolCode       String?                   @map("school_code") @db.VarChar(60)
+  name             String                    @db.VarChar(300)
+  educationLevel   InstitutionEducationLevel @default(UNKNOWN) @map("education_level")
+  genderType       GenderType                @default(UNKNOWN) @map("gender_type")
+  regionId         String                    @map("region_id") @db.Uuid
+  districtId       String?                   @map("district_id") @db.Uuid
+  rawStateName     String?                   @map("raw_state_name") @db.VarChar(150)
+  rawDistrictName  String?                   @map("raw_district_name") @db.VarChar(150)
+  address          String?                   @db.Text
+  principalName    String?                   @map("principal_name") @db.VarChar(200)
+  websiteUrl       String?                   @map("website_url") @db.VarChar(500)
+  sourceUrl        String?                   @map("source_url") @db.VarChar(500)
+  streamDataStatus StreamDataStatus          @default(UNKNOWN) @map("stream_data_status")
+  importBatchId    String?                   @map("import_batch_id") @db.Uuid
+  isActive         Boolean                   @default(true) @map("is_active")
+  metadata         Json?
+  createdAt        DateTime                  @default(now()) @map("created_at")
+  updatedAt        DateTime                  @updatedAt @map("updated_at")
+
+  board       Board                @relation(fields: [boardId], references: [id], onDelete: Restrict)
+  region      Region               @relation(fields: [regionId], references: [id], onDelete: Restrict)
+  district    District?            @relation(fields: [districtId], references: [id], onDelete: SetNull)
+  importBatch DataImportBatch?     @relation(fields: [importBatchId], references: [id], onDelete: SetNull)
+  programs    InstitutionProgram[]
+
+  @@unique([boardId, externalId])
+  @@index([institutionType, educationLevel, regionId, districtId])
+  @@index([boardId, regionId, districtId])
+  @@index([genderType])
+  @@index([name])
+  @@map("institutions")
+  @@schema("careersync")
+}
+
+model InstitutionProgram {
+  institutionId String   @map("institution_id") @db.Uuid
+  programId     String   @map("program_id") @db.Uuid
+  isVerified    Boolean  @default(false) @map("is_verified")
+  metadata      Json?
+  createdAt     DateTime @default(now()) @map("created_at")
+
+  institution Institution      @relation(fields: [institutionId], references: [id], onDelete: Cascade)
+  program     EducationProgram @relation(fields: [programId], references: [id], onDelete: Cascade)
+
+  @@id([institutionId, programId])
+  @@index([programId])
+  @@map("institution_programs")
+  @@schema("careersync")
+}
+
+// ============================================================
+// Career Options Catalog (Shared Across All Classes & Levels)
+// ============================================================
+
+model CareerNode {
+  id                String         @id @default(uuid()) @db.Uuid
+  parentId          String?        @map("parent_id") @db.Uuid
+  slug              String         @unique @db.VarChar(180)
+  name              String         @db.VarChar(200)
+  depth             Int            @default(0)
+  nodeType          CareerNodeType @map("node_type")
+  visibleStageCodes String[]       @default([]) @map("visible_stage_codes")
+  description       String?        @db.Text
+  contentStatus     ContentStatus  @default(PUBLISHED) @map("content_status")
+  sortOrder         Int            @default(0) @map("sort_order")
+  isActive          Boolean        @default(true) @map("is_active")
+  metadata          Json?
+  createdAt         DateTime       @default(now()) @map("created_at")
+  updatedAt         DateTime       @updatedAt @map("updated_at")
+
+  parent        CareerNode?               @relation("CareerHierarchy", fields: [parentId], references: [id], onDelete: Restrict)
+  children      CareerNode[]              @relation("CareerHierarchy")
+  stageGuidance CareerNodeStageGuidance[]
+  roleLinks     CareerNodeRole[]
+  programLinks  ProgramCareerLink[]
+
+  @@index([parentId, isActive, contentStatus, sortOrder])
+  @@map("career_nodes")
+  @@schema("careersync")
+}
+
+model CareerNodeStageGuidance {
+  careerNodeId          String   @map("career_node_id") @db.Uuid
+  stageCode             String   @map("stage_code") @db.VarChar(40)
+  summaryOverride       String?  @map("summary_override") @db.Text
+  nextStepHint          String?  @map("next_step_hint") @db.Text
+  recommendedProgramIds String[] @default([]) @map("recommended_program_ids")
+  sortOrder             Int?     @map("sort_order")
+  isHighlighted         Boolean  @default(false) @map("is_highlighted")
+  updatedAt             DateTime @updatedAt @map("updated_at")
+
+  careerNode CareerNode     @relation(fields: [careerNodeId], references: [id], onDelete: Cascade)
+  stage      EducationStage @relation(fields: [stageCode], references: [code], onDelete: Cascade)
+
+  @@id([careerNodeId, stageCode])
+  @@map("career_node_stage_guidance")
+  @@schema("careersync")
+}
+
+model CareerRole {
+  id                        String           @id @default(uuid()) @db.Uuid
+  slug                      String           @unique @db.VarChar(200)
+  title                     String           @db.VarChar(250)
+  shortCode                 String?          @map("short_code") @db.VarChar(40)
+  sectorType                CareerSectorType @default(MIXED) @map("sector_type")
+  serviceGroup              String?          @map("service_group") @db.VarChar(100)
+  minQualificationStageCode String?          @map("min_qualification_stage_code") @db.VarChar(40)
+  summary                   String?          @db.Text
+  typicalQualification      String?          @map("typical_qualification") @db.Text
+  researchDomain            String?          @map("research_domain") @db.Text
+  engineeringBranches       String[]         @default([]) @map("engineering_branches")
+  recruitingOrg             String?          @map("recruiting_org") @db.VarChar(250)
+  contentStatus             ContentStatus    @default(PUBLISHED) @map("content_status")
+  isActive                  Boolean          @default(true) @map("is_active")
+  metadata                  Json?
+  createdAt                 DateTime         @default(now()) @map("created_at")
+  updatedAt                 DateTime         @updatedAt @map("updated_at")
+
+  minQualificationStage EducationStage?  @relation("RoleMinQualificationStage", fields: [minQualificationStageCode], references: [code], onDelete: SetNull)
+  nodeLinks             CareerNodeRole[]
+  examLinks             CareerRoleExam[]
+
+  @@index([sectorType, isActive, contentStatus])
+  @@map("career_roles")
+  @@schema("careersync")
+}
+
+model CareerNodeRole {
+  careerNodeId String  @map("career_node_id") @db.Uuid
+  careerRoleId String  @map("career_role_id") @db.Uuid
+  groupLabel   String? @map("group_label") @db.VarChar(150)
+  sortOrder    Int     @default(0) @map("sort_order")
+
+  careerNode CareerNode @relation(fields: [careerNodeId], references: [id], onDelete: Cascade)
+  careerRole CareerRole @relation(fields: [careerRoleId], references: [id], onDelete: Cascade)
+
+  @@id([careerNodeId, careerRoleId])
+  @@index([careerRoleId])
+  @@map("career_node_roles")
+  @@schema("careersync")
+}
+
+model CompetitiveExam {
+  id                    String        @id @default(uuid()) @db.Uuid
+  slug                  String        @unique @db.VarChar(180)
+  name                  String        @db.VarChar(220)
+  shortName             String?       @map("short_name") @db.VarChar(80)
+  conductingBody        String        @map("conducting_body") @db.VarChar(180)
+  minEntryStageCode     String?       @map("min_entry_stage_code") @db.VarChar(40)
+  postsSummary          String?       @map("posts_summary") @db.Text
+  indicativeBasicPayInr Int?          @map("indicative_basic_pay_inr")
+  payDisplayText        String?       @map("pay_display_text") @db.VarChar(120)
+  eligibleBranches      String[]      @default([]) @map("eligible_branches")
+  eligibilitySummary    String?       @map("eligibility_summary") @db.Text
+  contentStatus         ContentStatus @default(PUBLISHED) @map("content_status")
+  sortOrder             Int           @default(0) @map("sort_order")
+  isActive              Boolean       @default(true) @map("is_active")
+  metadata              Json?
+  createdAt             DateTime      @default(now()) @map("created_at")
+  updatedAt             DateTime      @updatedAt @map("updated_at")
+
+  minEntryStage EducationStage?  @relation("ExamMinEntryStage", fields: [minEntryStageCode], references: [code], onDelete: SetNull)
+  roleLinks     CareerRoleExam[]
+
+  @@index([isActive, contentStatus, sortOrder])
+  @@map("competitive_exams")
+  @@schema("careersync")
+}
+
+model CareerRoleExam {
+  careerRoleId String  @map("career_role_id") @db.Uuid
+  examId       String  @map("exam_id") @db.Uuid
+  notes        String? @db.VarChar(250)
+
+  careerRole CareerRole      @relation(fields: [careerRoleId], references: [id], onDelete: Cascade)
+  exam       CompetitiveExam @relation(fields: [examId], references: [id], onDelete: Cascade)
+
+  @@id([careerRoleId, examId])
+  @@index([examId])
+  @@map("career_role_exams")
+  @@schema("careersync")
+}
+
+model ProgramCareerLink {
+  programId    String  @map("program_id") @db.Uuid
+  careerNodeId String  @map("career_node_id") @db.Uuid
+  linkNote     String? @map("link_note") @db.VarChar(250)
+
+  program    EducationProgram @relation(fields: [programId], references: [id], onDelete: Cascade)
+  careerNode CareerNode       @relation(fields: [careerNodeId], references: [id], onDelete: Cascade)
+
+  @@id([programId, careerNodeId])
+  @@index([careerNodeId])
+  @@map("program_career_links")
+  @@schema("careersync")
+}
+
+// ============================================================
+// Exploration Hub, Student Journey & Paid Memberships
+// ============================================================
+
+model ExplorationPillar {
+  id                String          @id @default(uuid()) @db.Uuid
+  code              String          @unique @db.VarChar(60)
+  title             String          @db.VarChar(120)
+  subtitle          String          @db.VarChar(300)
+  visibleStageCodes String[]        @default([]) @map("visible_stage_codes")
+  isPaid            Boolean         @default(false) @map("is_paid")
+  minPlanTier       MembershipTier? @map("min_plan_tier")
+  sortOrder         Int             @default(0) @map("sort_order")
+  isActive          Boolean         @default(true) @map("is_active")
+  metadata          Json?
+  createdAt         DateTime        @default(now()) @map("created_at")
+  updatedAt         DateTime        @updatedAt @map("updated_at")
+
+  @@index([isActive, sortOrder])
+  @@map("exploration_pillars")
+  @@schema("careersync")
+}
+
+model StudentBookmark {
+  id         String             @id @default(uuid()) @db.Uuid
+  userId     String             @map("user_id") @db.Uuid
+  entityType BookmarkEntityType @map("entity_type")
+  entityId   String             @map("entity_id") @db.Uuid
+  note       String?            @db.VarChar(300)
+  createdAt  DateTime           @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, entityType, entityId])
+  @@index([userId, entityType])
+  @@map("student_bookmarks")
+  @@schema("careersync")
+}
+
+model StudentExplorationProgress {
+  id           String   @id @default(uuid()) @db.Uuid
+  userId       String   @map("user_id") @db.Uuid
+  stageCode    String   @map("stage_code") @db.VarChar(40)
+  pillarCode   String   @map("pillar_code") @db.VarChar(60)
+  selectedPath Json     @default("{}") @map("selected_path")
+  lastStep     String?  @map("last_step") @db.VarChar(100)
+  createdAt    DateTime @default(now()) @map("created_at")
+  updatedAt    DateTime @updatedAt @map("updated_at")
+
+  user  User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  stage EducationStage @relation(fields: [stageCode], references: [code], onDelete: Restrict)
+
+  @@unique([userId, stageCode, pillarCode])
+  @@index([userId, stageCode])
+  @@map("student_exploration_progress")
+  @@schema("careersync")
+}
+
+model MembershipPlan {
+  id                     String          @id @default(uuid()) @db.Uuid
+  tier                   MembershipTier  @unique
+  name                   String          @db.VarChar(100)
+  tagline                String          @db.VarChar(250)
+  priceInrPaise          Int             @map("price_inr_paise")
+  currency               String          @default("INR") @db.VarChar(3)
+  billingInterval        BillingInterval @default(NONE) @map("billing_interval")
+  applicableStageCodes   String[]        @default([]) @map("applicable_stage_codes")
+  unlocksPersonalRoadmap Boolean         @default(false) @map("unlocks_personal_roadmap")
+  isRecommended          Boolean         @default(false) @map("is_recommended")
+  sortOrder              Int             @default(0) @map("sort_order")
+  isActive               Boolean         @default(true) @map("is_active")
+  metadata               Json?
+  createdAt              DateTime        @default(now()) @map("created_at")
+  updatedAt              DateTime        @updatedAt @map("updated_at")
+
+  features      PlanFeature[]
+  subscriptions UserSubscription[]
+
+  @@index([isActive, sortOrder])
+  @@map("membership_plans")
+  @@schema("careersync")
+}
+
+model PlanFeature {
+  id         String  @id @default(uuid()) @db.Uuid
+  planId     String  @map("plan_id") @db.Uuid
+  featureKey String  @map("feature_key") @db.VarChar(80)
+  label      String  @db.VarChar(200)
+  isIncluded Boolean @default(true) @map("is_included")
+  limitValue Int?    @map("limit_value")
+  sortOrder  Int     @default(0) @map("sort_order")
+
+  plan MembershipPlan @relation(fields: [planId], references: [id], onDelete: Cascade)
+
+  @@unique([planId, featureKey])
+  @@index([planId, sortOrder])
+  @@map("plan_features")
+  @@schema("careersync")
+}
+
+model UserSubscription {
+  id                     String             @id @default(uuid()) @db.Uuid
+  userId                 String             @map("user_id") @db.Uuid
+  planId                 String             @map("plan_id") @db.Uuid
+  status                 SubscriptionStatus @default(PENDING)
+  startsAt               DateTime           @default(now()) @map("starts_at")
+  expiresAt              DateTime?          @map("expires_at")
+  provider               PaymentProvider?
+  externalSubscriptionId String?            @map("external_subscription_id") @db.VarChar(180)
+  createdAt              DateTime           @default(now()) @map("created_at")
+  updatedAt              DateTime           @updatedAt @map("updated_at")
+
+  user User           @relation(fields: [userId], references: [id], onDelete: Cascade)
+  plan MembershipPlan @relation(fields: [planId], references: [id], onDelete: Restrict)
+
+  @@index([userId, status, expiresAt])
+  @@map("user_subscriptions")
   @@schema("careersync")
 }

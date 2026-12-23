@@ -1,0 +1,646 @@
+[
+  {
+    "slug": "intermediate-plus-2",
+    "parentSlug": null,
+    "name": "Intermediate (Plus 2)",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "2 years",
+    "durationMinMonths": 24,
+    "durationMaxMonths": 24,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "science",
+    "parentSlug": "intermediate-plus-2",
+    "name": "Science",
+    "nodeType": "STREAM",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "commerce",
+    "parentSlug": "intermediate-plus-2",
+    "name": "Commerce",
+    "nodeType": "STREAM",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "arts",
+    "parentSlug": "intermediate-plus-2",
+    "name": "Arts",
+    "nodeType": "STREAM",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "polytechnic-engineering-diploma",
+    "parentSlug": null,
+    "name": "Polytechnic Engineering Diploma",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "3 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 36,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-computer-science-and-engineering-cse",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Computer Science & Engineering (CSE)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-mechanical-engineering-me",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Mechanical Engineering (ME)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-civil-engineering-ce",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Civil Engineering (CE)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-electronics-and-communication-engineering-ece",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Electronics & Communication Engineering (ECE)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-automobile-engineering-ae",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Automobile Engineering (AE)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-electrical-engineering-ee",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Electrical Engineering (EE)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-architectural-assistantship-daa",
+    "parentSlug": "polytechnic-engineering-diploma",
+    "name": "Diploma in Architectural Assistantship (DAA)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-business-administration-dba",
+    "parentSlug": null,
+    "name": "Diploma in Business Administration (DBA)",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "healthcare-and-paramedical-diploma",
+    "parentSlug": null,
+    "name": "Healthcare and Paramedical Diploma",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "1-3 years",
+    "durationMinMonths": 12,
+    "durationMaxMonths": 36,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-medical-lab-technology",
+    "parentSlug": "healthcare-and-paramedical-diploma",
+    "name": "Diploma in medical lab technology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "diploma-in-pharmacy",
+    "parentSlug": "healthcare-and-paramedical-diploma",
+    "name": "Diploma in Pharmacy",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "radiology",
+    "parentSlug": "healthcare-and-paramedical-diploma",
+    "name": "Radiology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "x-ray",
+    "parentSlug": "healthcare-and-paramedical-diploma",
+    "name": "X-Ray",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "nursing-assistant",
+    "parentSlug": "healthcare-and-paramedical-diploma",
+    "name": "Nursing Assistant",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "iti-and-vocational-trades",
+    "parentSlug": null,
+    "name": "ITI & Vocational Trades",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "1–2 Years",
+    "durationMinMonths": 12,
+    "durationMaxMonths": 24,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "electrician",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "Electrician",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "fitter",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "Fitter",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "welder",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "Welder",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "draftsman",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "Draftsman",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "hvac",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "HVAC",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "copa-computer-operator-and-programming-assistant-computer-hardware",
+    "parentSlug": "iti-and-vocational-trades",
+    "name": "COPA (Computer Operator and Programming Assistant) / Computer Hardware",
+    "nodeType": "TRADE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "agriculture-diploma",
+    "parentSlug": null,
+    "name": "Agriculture Diploma",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "1-3 years",
+    "durationMinMonths": 12,
+    "durationMaxMonths": 36,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "sourceCorrection": "Created from misfiled item under ITI & Vocational Trades"
+    }
+  },
+  {
+    "slug": "diploma-in-agriculture",
+    "parentSlug": "agriculture-diploma",
+    "name": "Diploma in Agriculture",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "originalCategory": "ITI & Vocational Trades (1–2 Years)"
+    }
+  },
+  {
+    "slug": "creative-hospitality-and-short-term-certificates",
+    "parentSlug": null,
+    "name": "Creative, Hospitality & Short-Term Certificates",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": "Months to 1–2 Years",
+    "durationMinMonths": 3,
+    "durationMaxMonths": 24,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "fashion-design",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Fashion Design",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "interior-design",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Interior Design",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "graphic-design",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Graphic Design",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "animation-and-multimedia",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Animation & Multimedia",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "hotel-and-catering-management",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Hotel & Catering Management",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "event-management",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Event Management",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "photography",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Photography",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "web-development",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Web Development",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "digital-marketing",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Digital Marketing",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "dca-diploma-in-computer-applications",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "DCA (Diploma in Computer Applications)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {}
+  },
+  {
+    "slug": "cybersecurity",
+    "parentSlug": "creative-hospitality-and-short-term-certificates",
+    "name": "Cybersecurity",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_10"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 11,
+    "isActive": true,
+    "metadata": {}
+  }
+]

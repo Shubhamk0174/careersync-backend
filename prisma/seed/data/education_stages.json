@@ -1,0 +1,107 @@
+[
+  {
+    "code": "CLASS_1",
+    "label": "Class 1",
+    "classLevel": 1,
+    "sortOrder": 1,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_2",
+    "label": "Class 2",
+    "classLevel": 2,
+    "sortOrder": 2,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_3",
+    "label": "Class 3",
+    "classLevel": 3,
+    "sortOrder": 3,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_4",
+    "label": "Class 4",
+    "classLevel": 4,
+    "sortOrder": 4,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_5",
+    "label": "Class 5",
+    "classLevel": 5,
+    "sortOrder": 5,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_6",
+    "label": "Class 6",
+    "classLevel": 6,
+    "sortOrder": 6,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_7",
+    "label": "Class 7",
+    "classLevel": 7,
+    "sortOrder": 7,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_8",
+    "label": "Class 8",
+    "classLevel": 8,
+    "sortOrder": 8,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_9",
+    "label": "Class 9",
+    "classLevel": 9,
+    "sortOrder": 9,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_10",
+    "label": "Class 10",
+    "classLevel": 10,
+    "sortOrder": 10,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_11",
+    "label": "Class 11",
+    "classLevel": 11,
+    "sortOrder": 11,
+    "isActive": true
+  },
+  {
+    "code": "CLASS_12",
+    "label": "Class 12",
+    "classLevel": 12,
+    "sortOrder": 12,
+    "isActive": true
+  },
+  {
+    "code": "DIPLOMA",
+    "label": "Diploma",
+    "classLevel": null,
+    "sortOrder": 13,
+    "isActive": true
+  },
+  {
+    "code": "UNDERGRADUATE",
+    "label": "Undergraduate",
+    "classLevel": null,
+    "sortOrder": 14,
+    "isActive": true
+  },
+  {
+    "code": "POSTGRADUATE",
+    "label": "Postgraduate",
+    "classLevel": null,
+    "sortOrder": 15,
+    "isActive": true
+  }
+]
