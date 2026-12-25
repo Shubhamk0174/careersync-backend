@@ -7,14 +7,14 @@
   "careerNodeRoleLinksCount": 168,
   "competitiveExamsCount": 15,
   "careerRoleExamLinksCount": 29,
-  "institutionsTotal": 15261,
+  "institutionsTotal": 33130,
   "institutionsDuplicateExternalIdsDropped": 0,
-  "institutionsDistrictMatched": 15222,
-  "institutionsDistrictUnmatched": 39,
+  "institutionsDistrictMatched": 33068,
+  "institutionsDistrictUnmatched": 62,
   "institutionsByLevel": {
-    "SENIOR_SECONDARY": 11277,
-    "SECONDARY": 3915,
-    "MIDDLE": 69
+    "SENIOR_SECONDARY": 25172,
+    "SECONDARY": 7837,
+    "MIDDLE": 121
   },
   "sourceFiles": [
     {
@@ -51,6 +51,49 @@
       "missingWebsite": 127,
       "missingPrincipal": 2,
       "malformedWebsites": 4,
+      "unmatchedDistricts": {},
+      "warningsCount": 0,
+      "warningsSample": []
+    },
+    {
+      "file": "CBSE Schools list (L-M).xlsx",
+      "sha256": "9ee6f71a6c6a1d99314aa78b38c11dce5b4c13af1a40f21a673ab36d662d3fa6",
+      "totalRecords": 3858,
+      "missingSchoolCode": 15,
+      "missingWebsite": 48,
+      "missingPrincipal": 0,
+      "malformedWebsites": 1,
+      "unmatchedDistricts": {},
+      "warningsCount": 0,
+      "warningsSample": []
+    },
+    {
+      "file": "CBSE Schools list (N-S).xlsx",
+      "sha256": "55e427c9a56009369cebcf84bf5de1bc06f44ecd808c1d1f7b192501090709ef",
+      "totalRecords": 4607,
+      "missingSchoolCode": 19,
+      "missingWebsite": 84,
+      "missingPrincipal": 2,
+      "malformedWebsites": 0,
+      "unmatchedDistricts": {
+        "puducherry::YANAM": 9,
+        "puducherry::MAHE": 8,
+        "rajasthan::ANUPGARH": 3,
+        "rajasthan::NEEM KA THANA": 1,
+        "rajasthan::SHAHPURA": 1,
+        "rajasthan::GANGAPUR CITY": 1
+      },
+      "warningsCount": 0,
+      "warningsSample": []
+    },
+    {
+      "file": "CBSE Schools list (T-W).xlsx",
+      "sha256": "e72287f3232c729fb9ac5d20623a8af4f55b6223bbd1f070c80a1986b8e57b84",
+      "totalRecords": 9404,
+      "missingSchoolCode": 17,
+      "missingWebsite": 75,
+      "missingPrincipal": 0,
+      "malformedWebsites": 15,
       "unmatchedDistricts": {},
       "warningsCount": 0,
       "warningsSample": []

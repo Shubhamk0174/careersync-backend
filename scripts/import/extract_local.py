@@ -79,9 +79,15 @@ STATE_ALIASES: dict[str, str] = {
     "daman diu": "Dadra and Nagar Haveli and Daman and Diu",
     "jammu & kashmir": "Jammu and Kashmir",
     "jammu and kashmir": "Jammu and Kashmir",
+    "lakhyadweep": "Lakshadweep",
+    "maharastra": "Maharashtra",
     "nct of delhi": "Delhi",
     "orissa": "Odisha",
     "pondicherry": "Puducherry",
+    "puducheri": "Puducherry",
+    "pubjab": "Punjab",
+    "tamilnadu": "Tamil Nadu",
+    "telengana": "Telangana",
     "uttaranchal": "Uttarakhand",
 }
 
@@ -125,6 +131,45 @@ DISTRICT_ALIASES: dict[tuple[str, str], str] = {
     ("karnataka", "davangere"): "Davanagere",
     ("karnataka", "ramanagara"): "Bengaluru South",
     ("karnataka", "vijayanagar"): "Vijayanagara",
+    ("ladakh", "leh"): "Leh Ladakh",
+    ("madhya-pradesh", "agar malwa"): "Agar-Malwa",
+    ("madhya-pradesh", "khandwa"): "Khandwa (East Nimar)",
+    ("madhya-pradesh", "khargone"): "Khargone (West Nimar)",
+    ("madhya-pradesh", "narsinghpur"): "Narsimhapur",
+    ("odisha", "anugul"): "Anugola",
+    ("odisha", "bargarh"): "Baragada",
+    ("odisha", "cuttack"): "Kataka",
+    ("odisha", "deogarh"): "Debagada",
+    ("odisha", "kandhamal"): "Kandhamala",
+    ("odisha", "kendrapara"): "Kendrapada",
+    ("odisha", "keonjhar"): "Kendujhar",
+    ("odisha", "nayagarh"): "Nayagada",
+    ("odisha", "sonepur"): "Subarnapur",
+    ("odisha", "sundargarh"): "Sundaragada",
+    ("punjab", "sas nagar"): "S.A.S Nagar",
+    ("rajasthan", "beaware"): "Beawar",
+    ("rajasthan", "dheeg"): "Deeg",
+    ("rajasthan", "didwana kuchaman"): "Didwana-Kuchaman",
+    ("rajasthan", "jaipur rural"): "Jaipur",
+    ("rajasthan", "jodhpur rural"): "Jodhpur",
+    ("rajasthan", "khairthal tijara"): "Khairthal-Tijara",
+    ("rajasthan", "sri ganganagar"): "Ganganagar",
+    ("sikkim", "east sikkim"): "Gangtok",
+    ("sikkim", "north sikkim"): "Mangan",
+    ("sikkim", "south sikkim"): "Namchi",
+    ("sikkim", "west sikkim"): "Gyalshing",
+    ("tamil-nadu", "kanchipuram"): "Kancheepuram",
+    ("tamil-nadu", "kanyakumari"): "Kanniyakumari",
+    ("tamil-nadu", "nilgiris"): "The Nilgiris",
+    ("telangana", "rangareddy"): "Ranga Reddy",
+    ("uttar-pradesh", "barabanki"): "Bara Banki",
+    ("uttar-pradesh", "bulandshahar"): "Bulandshahr",
+    ("uttar-pradesh", "lakhimpur kheri"): "Kheri",
+    ("uttar-pradesh", "maharajganj"): "Mahrajganj",
+    ("uttar-pradesh", "raebareli"): "Rae Bareli",
+    ("uttar-pradesh", "siddharth nagar"): "Siddharthnagar",
+    ("west-bengal", "north 24-pargana"): "North 24 Parganas",
+    ("west-bengal", "south 24-pargana"): "South 24 Parganas",
 }
 
 DISTRICT_TYPO_FIXES: dict[str, str] = {
@@ -1314,12 +1359,12 @@ def main() -> None:
         if node["slug"] == "engineering":
             node["metadata"]["branchGuides"] = branch_guides
 
-    # Parse all CBSE paired Excel workbooks present in the input folder
+    # Parse all CBSE paired Excel workbooks present recursively under the input folder
     all_institutions: list[dict[str, Any]] = []
     file_reports: list[dict[str, Any]] = []
-    for fn in sorted(os.listdir(inp)):
-        if fn.lower().endswith(".xlsx") and "cbse" in fn.lower():
-            recs, st = parse_cbse_paired_xlsx(inp / fn, state_lookup, district_lookup)
+    for xlsx_path in sorted(inp.rglob("*.xlsx")):
+        if "cbse" in xlsx_path.name.lower() and not xlsx_path.name.startswith("~$"):
+            recs, st = parse_cbse_paired_xlsx(xlsx_path, state_lookup, district_lookup)
             all_institutions.extend(recs)
             file_reports.append(st)
 

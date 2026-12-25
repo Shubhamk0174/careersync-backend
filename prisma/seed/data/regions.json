@@ -2362,7 +2362,9 @@
       {
         "slug": "leh-ladakh",
         "name": "Leh Ladakh",
-        "aliases": [],
+        "aliases": [
+          "leh"
+        ],
         "isActive": true
       },
       {
@@ -2396,7 +2398,9 @@
     "slug": "lakshadweep",
     "name": "Lakshadweep",
     "regionType": "UNION_TERRITORY",
-    "aliases": [],
+    "aliases": [
+      "lakhyadweep"
+    ],
     "sortOrder": 19,
     "isActive": true,
     "districts": [
@@ -2420,7 +2424,9 @@
       {
         "slug": "agar-malwa",
         "name": "Agar-Malwa",
-        "aliases": [],
+        "aliases": [
+          "agar malwa"
+        ],
         "isActive": true
       },
       {
@@ -2564,13 +2570,17 @@
       {
         "slug": "khandwa-east-nimar",
         "name": "Khandwa (East Nimar)",
-        "aliases": [],
+        "aliases": [
+          "khandwa"
+        ],
         "isActive": true
       },
       {
         "slug": "khargone-west-nimar",
         "name": "Khargone (West Nimar)",
-        "aliases": [],
+        "aliases": [
+          "khargone"
+        ],
         "isActive": true
       },
       {
@@ -2612,7 +2622,9 @@
       {
         "slug": "narsimhapur",
         "name": "Narsimhapur",
-        "aliases": [],
+        "aliases": [
+          "narsinghpur"
+        ],
         "isActive": true
       },
       {
@@ -2754,7 +2766,9 @@
     "slug": "maharashtra",
     "name": "Maharashtra",
     "regionType": "STATE",
-    "aliases": [],
+    "aliases": [
+      "maharastra"
+    ],
     "sortOrder": 21,
     "isActive": true,
     "districts": [
@@ -3370,7 +3384,9 @@
       {
         "slug": "anugola",
         "name": "Anugola",
-        "aliases": [],
+        "aliases": [
+          "anugul"
+        ],
         "isActive": true
       },
       {
@@ -3388,7 +3404,9 @@
       {
         "slug": "baragada",
         "name": "Baragada",
-        "aliases": [],
+        "aliases": [
+          "bargarh"
+        ],
         "isActive": true
       },
       {
@@ -3406,7 +3424,9 @@
       {
         "slug": "debagada",
         "name": "Debagada",
-        "aliases": [],
+        "aliases": [
+          "deogarh"
+        ],
         "isActive": true
       },
       {
@@ -3454,25 +3474,33 @@
       {
         "slug": "kandhamala",
         "name": "Kandhamala",
-        "aliases": [],
+        "aliases": [
+          "kandhamal"
+        ],
         "isActive": true
       },
       {
         "slug": "kataka",
         "name": "Kataka",
-        "aliases": [],
+        "aliases": [
+          "cuttack"
+        ],
         "isActive": true
       },
       {
         "slug": "kendrapada",
         "name": "Kendrapada",
-        "aliases": [],
+        "aliases": [
+          "kendrapara"
+        ],
         "isActive": true
       },
       {
         "slug": "kendujhar",
         "name": "Kendujhar",
-        "aliases": [],
+        "aliases": [
+          "keonjhar"
+        ],
         "isActive": true
       },
       {
@@ -3508,7 +3536,9 @@
       {
         "slug": "nayagada",
         "name": "Nayagada",
-        "aliases": [],
+        "aliases": [
+          "nayagarh"
+        ],
         "isActive": true
       },
       {
@@ -3538,13 +3568,17 @@
       {
         "slug": "subarnapur",
         "name": "Subarnapur",
-        "aliases": [],
+        "aliases": [
+          "sonepur"
+        ],
         "isActive": true
       },
       {
         "slug": "sundaragada",
         "name": "Sundaragada",
-        "aliases": [],
+        "aliases": [
+          "sundargarh"
+        ],
         "isActive": true
       }
     ]
@@ -3555,7 +3589,8 @@
     "name": "Puducherry",
     "regionType": "UNION_TERRITORY",
     "aliases": [
-      "pondicherry"
+      "pondicherry",
+      "puducheri"
     ],
     "sortOrder": 27,
     "isActive": true,
@@ -3579,7 +3614,9 @@
     "slug": "punjab",
     "name": "Punjab",
     "regionType": "STATE",
-    "aliases": [],
+    "aliases": [
+      "pubjab"
+    ],
     "sortOrder": 28,
     "isActive": true,
     "districts": [
@@ -3694,7 +3731,9 @@
       {
         "slug": "s-a-s-nagar",
         "name": "S.A.S Nagar",
-        "aliases": [],
+        "aliases": [
+          "sas nagar"
+        ],
         "isActive": true
       },
       {
@@ -3771,7 +3810,9 @@
       {
         "slug": "beawar",
         "name": "Beawar",
-        "aliases": [],
+        "aliases": [
+          "beaware"
+        ],
         "isActive": true
       },
       {
@@ -3819,7 +3860,9 @@
       {
         "slug": "deeg",
         "name": "Deeg",
-        "aliases": [],
+        "aliases": [
+          "dheeg"
+        ],
         "isActive": true
       },
       {
@@ -3831,7 +3874,9 @@
       {
         "slug": "didwana-kuchaman",
         "name": "Didwana-Kuchaman",
-        "aliases": [],
+        "aliases": [
+          "didwana kuchaman"
+        ],
         "isActive": true
       },
       {
@@ -3843,7 +3888,9 @@
       {
         "slug": "ganganagar",
         "name": "Ganganagar",
-        "aliases": [],
+        "aliases": [
+          "sri ganganagar"
+        ],
         "isActive": true
       },
       {
@@ -3855,7 +3902,9 @@
       {
         "slug": "jaipur",
         "name": "Jaipur",
-        "aliases": [],
+        "aliases": [
+          "jaipur rural"
+        ],
         "isActive": true
       },
       {
@@ -3885,7 +3934,9 @@
       {
         "slug": "jodhpur",
         "name": "Jodhpur",
-        "aliases": [],
+        "aliases": [
+          "jodhpur rural"
+        ],
         "isActive": true
       },
       {
@@ -3897,7 +3948,9 @@
       {
         "slug": "khairthal-tijara",
         "name": "Khairthal-Tijara",
-        "aliases": [],
+        "aliases": [
+          "khairthal tijara"
+        ],
         "isActive": true
       },
       {
@@ -3992,25 +4045,33 @@
       {
         "slug": "gangtok",
         "name": "Gangtok",
-        "aliases": [],
+        "aliases": [
+          "east sikkim"
+        ],
         "isActive": true
       },
       {
         "slug": "gyalshing",
         "name": "Gyalshing",
-        "aliases": [],
+        "aliases": [
+          "west sikkim"
+        ],
         "isActive": true
       },
       {
         "slug": "mangan",
         "name": "Mangan",
-        "aliases": [],
+        "aliases": [
+          "north sikkim"
+        ],
         "isActive": true
       },
       {
         "slug": "namchi",
         "name": "Namchi",
-        "aliases": [],
+        "aliases": [
+          "south sikkim"
+        ],
         "isActive": true
       },
       {
@@ -4032,7 +4093,9 @@
     "slug": "tamil-nadu",
     "name": "Tamil Nadu",
     "regionType": "STATE",
-    "aliases": [],
+    "aliases": [
+      "tamilnadu"
+    ],
     "sortOrder": 31,
     "isActive": true,
     "districts": [
@@ -4093,13 +4156,17 @@
       {
         "slug": "kancheepuram",
         "name": "Kancheepuram",
-        "aliases": [],
+        "aliases": [
+          "kanchipuram"
+        ],
         "isActive": true
       },
       {
         "slug": "kanniyakumari",
         "name": "Kanniyakumari",
-        "aliases": [],
+        "aliases": [
+          "kanyakumari"
+        ],
         "isActive": true
       },
       {
@@ -4189,7 +4256,9 @@
       {
         "slug": "the-nilgiris",
         "name": "The Nilgiris",
-        "aliases": [],
+        "aliases": [
+          "nilgiris"
+        ],
         "isActive": true
       },
       {
@@ -4271,7 +4340,9 @@
     "slug": "telangana",
     "name": "Telangana",
     "regionType": "STATE",
-    "aliases": [],
+    "aliases": [
+      "telengana"
+    ],
     "sortOrder": 32,
     "isActive": true,
     "districts": [
@@ -4428,7 +4499,9 @@
       {
         "slug": "ranga-reddy",
         "name": "Ranga Reddy",
-        "aliases": [],
+        "aliases": [
+          "rangareddy"
+        ],
         "isActive": true
       },
       {
@@ -4624,7 +4697,9 @@
       {
         "slug": "bara-banki",
         "name": "Bara Banki",
-        "aliases": [],
+        "aliases": [
+          "barabanki"
+        ],
         "isActive": true
       },
       {
@@ -4660,7 +4735,9 @@
       {
         "slug": "bulandshahr",
         "name": "Bulandshahr",
-        "aliases": [],
+        "aliases": [
+          "bulandshahar"
+        ],
         "isActive": true
       },
       {
@@ -4816,7 +4893,9 @@
       {
         "slug": "kheri",
         "name": "Kheri",
-        "aliases": [],
+        "aliases": [
+          "lakhimpur kheri"
+        ],
         "isActive": true
       },
       {
@@ -4846,7 +4925,9 @@
       {
         "slug": "mahrajganj",
         "name": "Mahrajganj",
-        "aliases": [],
+        "aliases": [
+          "maharajganj"
+        ],
         "isActive": true
       },
       {
@@ -4912,7 +4993,9 @@
       {
         "slug": "rae-bareli",
         "name": "Rae Bareli",
-        "aliases": [],
+        "aliases": [
+          "raebareli"
+        ],
         "isActive": true
       },
       {
@@ -4960,7 +5043,9 @@
       {
         "slug": "siddharthnagar",
         "name": "Siddharthnagar",
-        "aliases": [],
+        "aliases": [
+          "siddharth nagar"
+        ],
         "isActive": true
       },
       {
@@ -5188,7 +5273,9 @@
       {
         "slug": "north-24-parganas",
         "name": "North 24 Parganas",
-        "aliases": [],
+        "aliases": [
+          "north 24-pargana"
+        ],
         "isActive": true
       },
       {
@@ -5224,7 +5311,9 @@
       {
         "slug": "south-24-parganas",
         "name": "South 24 Parganas",
-        "aliases": [],
+        "aliases": [
+          "south 24-pargana"
+        ],
         "isActive": true
       },
       {
