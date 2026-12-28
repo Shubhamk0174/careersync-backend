@@ -68,6 +68,7 @@ interface SeedProgram {
   durationLabel: string | null;
   durationMinMonths: number | null;
   durationMaxMonths: number | null;
+  description?: string | null;
   contentStatus: ContentStatus;
   sortOrder: number;
   isActive: boolean;
@@ -220,15 +221,35 @@ function resolveSsl(connectionString: string): pg.PoolConfig['ssl'] {
 async function bulkUpsertInstitutions(
   pool: pg.Pool,
   prisma: PrismaClient,
+  sourceName: string,
   institutions: SeedInstitution[],
   sourceHash: string,
   boardIdByCode: Map<string, string>,
   regionIdBySlug: Map<string, string>,
   districtIdByKey: Map<string, string>,
+  force: boolean,
 ): Promise<void> {
+  if (!force) {
+    const existingBatch = await prisma.dataImportBatch.findFirst({
+      where: {
+        sourceName,
+        sourceHash,
+        status: 'COMPLETED',
+        totalRows: institutions.length,
+      },
+      orderBy: { completedAt: 'desc' },
+    });
+    if (existingBatch) {
+      console.warn(
+        `Skipping unchanged ${sourceName} (${institutions.length} rows already COMPLETED, hash ${sourceHash.slice(0, 12)})`,
+      );
+      return;
+    }
+  }
+
   const batch = await prisma.dataImportBatch.create({
     data: {
-      sourceName: 'institutions_cbse.json',
+      sourceName,
       sourceHash,
       entityType: 'INSTITUTION',
       status: 'RUNNING',
@@ -343,7 +364,7 @@ async function bulkUpsertInstitutions(
       },
     });
     console.warn(
-      `Seeded ${processed} institutions (skipped: ${skipped}, warnings logged: ${warnings.length})`,
+      `Seeded ${processed} institutions from ${sourceName} (skipped: ${skipped}, warnings logged: ${warnings.length})`,
     );
   } catch (error) {
     await prisma.dataImportBatch.update({
@@ -495,6 +516,7 @@ async function runSeed(): Promise<void> {
           durationLabel: p.durationLabel,
           durationMinMonths: p.durationMinMonths,
           durationMaxMonths: p.durationMaxMonths,
+          description: p.description ?? null,
           contentStatus: p.contentStatus,
           sortOrder: p.sortOrder,
           isActive: p.isActive,
@@ -509,6 +531,7 @@ async function runSeed(): Promise<void> {
           durationLabel: p.durationLabel,
           durationMinMonths: p.durationMinMonths,
           durationMaxMonths: p.durationMaxMonths,
+          description: p.description ?? null,
           contentStatus: p.contentStatus,
           sortOrder: p.sortOrder,
           isActive: p.isActive,
@@ -530,6 +553,7 @@ async function runSeed(): Promise<void> {
           durationLabel: p.durationLabel,
           durationMinMonths: p.durationMinMonths,
           durationMaxMonths: p.durationMaxMonths,
+          description: p.description ?? null,
           contentStatus: p.contentStatus,
           sortOrder: p.sortOrder,
           isActive: p.isActive,
@@ -544,6 +568,7 @@ async function runSeed(): Promise<void> {
           durationLabel: p.durationLabel,
           durationMinMonths: p.durationMinMonths,
           durationMaxMonths: p.durationMaxMonths,
+          description: p.description ?? null,
           contentStatus: p.contentStatus,
           sortOrder: p.sortOrder,
           isActive: p.isActive,
@@ -795,19 +820,29 @@ async function runSeed(): Promise<void> {
     }
     console.warn(`Seeded ${plans.length} membership plans`);
 
-    // 8. Institutions (bulk chunked upsert)
-    const { raw: instRaw, data: institutions } =
-      await readJson<SeedInstitution[]>('institutions_cbse.json');
-    const sourceHash = crypto.createHash('sha256').update(instRaw).digest('hex');
-    await bulkUpsertInstitutions(
-      pool,
-      prisma,
-      institutions,
-      sourceHash,
-      boardIdByCode,
-      regionIdBySlug,
-      districtIdByKey,
-    );
+    // 8. Institutions (bulk chunked upsert; skips unchanged completed files unless --force)
+    const force = process.argv.includes('--force');
+    const institutionFiles = [
+      'institutions_cbse.json',
+      'institutions_icse_ka.json',
+      'institutions_odisha_plus2.json',
+      'institutions_ap_inter.json',
+    ];
+    for (const sourceName of institutionFiles) {
+      const { raw: instRaw, data: institutions } = await readJson<SeedInstitution[]>(sourceName);
+      const sourceHash = crypto.createHash('sha256').update(instRaw).digest('hex');
+      await bulkUpsertInstitutions(
+        pool,
+        prisma,
+        sourceName,
+        institutions,
+        sourceHash,
+        boardIdByCode,
+        regionIdBySlug,
+        districtIdByKey,
+        force,
+      );
+    }
 
     console.warn('CareerSync catalog seed completed successfully.');
   } finally {

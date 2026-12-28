@@ -1,0 +1,124 @@
+{
+  "skippedDuplicateFiles": [
+    {
+      "file": "Engg and Medical Jobs-2.docx",
+      "duplicateOf": "Engg and Medical Jobs.docx",
+      "sha256": "3fc3078de1de371313b4a0ea5cf38b79f6d642a200dc7f972977d9202d89d79b"
+    },
+    {
+      "file": "Research Jobs-2.docx",
+      "duplicateOf": "Research Jobs.docx",
+      "sha256": "ee04537b965ba4113e61f77df78e4220138c3da4a779f01e300aa63255ca384f"
+    },
+    {
+      "file": "UPSE Jobs-2.docx",
+      "duplicateOf": "UPSE Jobs.docx",
+      "sha256": "430d56c7264f50f7a03438963b3dff95245a751a48c48f693a4372e22fc50cac"
+    }
+  ],
+  "uniqueNewFilesProcessed": [
+    "Career options after 12th Science.docx",
+    "Degree courses after 12th Arts.docx",
+    "Degree courses after 12th Commerce.docx",
+    "ICSE schools list Karnataka.pdf",
+    "Intermediate Colleges List in Andhra Pradesh State.docx",
+    "Plus 2 Colleges Odisha.zip"
+  ],
+  "districtAliasesAdded": [
+    "andhra-pradesh::anantapur -> Ananthapuramu",
+    "andhra-pradesh::nellore -> Sri Potti Sriramulu Nellore",
+    "odisha::angul -> Anugola",
+    "odisha::bolangir -> Balangir",
+    "odisha::balasore -> Baleshwar",
+    "odisha::baragarh -> Baragada",
+    "odisha::boudha -> Boudh",
+    "odisha::jagatsinghpur -> Jagatsinghapur",
+    "odisha::phulbani -> Kandhamala",
+    "odisha::khurda -> Khordha",
+    "odisha::khurdha -> Khordha",
+    "odisha::korput -> Koraput",
+    "odisha::nawarangpur -> Nabarangpur",
+    "odisha::nuapara -> Nuapada",
+    "odisha::sundergarh -> Sundaragada"
+  ],
+  "institutions": {
+    "icseKarnataka": {
+      "file": "ICSE schools list Karnataka.pdf",
+      "sha256": "1a4d1f2c0b7bcc2c7cfb20c9bd67eb3f31869f152313e9297149d5b68030d0fd",
+      "totalRecords": 249,
+      "duplicatesDropped": 0,
+      "byLevel": {
+        "SECONDARY": 205,
+        "SENIOR_SECONDARY": 44
+      },
+      "byDistrict": {
+        "bengaluru-urban": 236,
+        "bengaluru-rural": 13
+      },
+      "unmatchedDistricts": {}
+    },
+    "odishaPlus2": {
+      "file": "Plus 2 Colleges Odisha.zip",
+      "sha256": "c9c5b8f18d319ef69c1b441015125c5dd9491b3bd66e9a3f70d9e2c03590cb46",
+      "districtPdfsParsed": 29,
+      "totalRecords": 1471,
+      "missingCodeRecords": 2,
+      "govtJrEnrichedExisting": 44,
+      "govtJrAddedNew": 7,
+      "duplicatesDropped": 0,
+      "distinctDistrictsCovered": 30,
+      "unmatchedDistricts": {}
+    },
+    "andhraPradeshInter": {
+      "file": "Intermediate Colleges List in Andhra Pradesh State.docx",
+      "sha256": "9c44243803dbb238a0a864b16cab790620a3042323a38a12d50f4f170b510039",
+      "rawParsedCount": 2934,
+      "totalRecords": 2933,
+      "skippedCorruptRows": [
+        {
+          "sno": "65",
+          "name": "xxxxxxx",
+          "mandal": "AMADALAVALASA",
+          "reason": "placeholder_name"
+        }
+      ],
+      "missingCodeRecords": 70,
+      "duplicatesDropped": 0,
+      "distinctDistrictsCovered": 13,
+      "unmatchedDistricts": {},
+      "categories": {
+        "PRIVATE UNAIDED": 1645,
+        "GOVERNMENT": 455,
+        "VOCATIONAL": 214,
+        "PRIVATE AIDED": 181,
+        "SOCIAL WELFARE": 159,
+        "MODEL SCHOOLS": 151,
+        "TRIBAL WELFARE": 42,
+        "INCENTIVE": 38,
+        "CO-OPERATIVE": 25,
+        "APRJC": 10,
+        "GOVT.VOCATIONAL": 8,
+        "MJPAP": 2,
+        "KGBV": 2,
+        "RAILWAY": 1
+      }
+    },
+    "totalNewInstitutions": 4653
+  },
+  "class12Programs": {
+    "initialProgramsCount": 40,
+    "finalProgramsCount": 115,
+    "newCategoriesAndCoursesAdded": 75,
+    "crossStreamDuplicatesMerged": 23
+  },
+  "class12CareersAndExams": {
+    "initialRoles": 135,
+    "finalRoles": 165,
+    "newRolesAdded": 30,
+    "initialExams": 15,
+    "finalExams": 40,
+    "newExamsAdded": 25,
+    "newNodeRoleLinks": 30,
+    "newRoleExamLinks": 27
+  }
+}

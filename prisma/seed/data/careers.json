@@ -858,6 +858,42 @@
   ],
   "roles": [
     {
+      "slug": "actuary",
+      "title": "Actuary",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Financial risk modelling across insurance, pensions, and banking.",
+      "typicalQualification": "Actuarial Science exams",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Insurance & Consulting Firms",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "agniveer-armed-forces",
+      "title": "Agniveer (Army / Air Force / Navy)",
+      "shortCode": null,
+      "sectorType": "DEFENCE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Short-service entry into Indian Armed Forces after Class 12.",
+      "typicalQualification": "10+2",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Armed Forces",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "ai-ml-research-scientist",
       "title": "AI/ML Research Scientist",
       "shortCode": null,
@@ -879,6 +915,24 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "archaeologist-curator",
+      "title": "Archaeologist / Museum Curator",
+      "shortCode": null,
+      "sectorType": "RESEARCH",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Heritage research, excavation, and museum curation.",
+      "typicalQualification": "BA History / Archaeology / Heritage Studies",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ASI / Museums / Research Bodies",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "architectural-consultant",
@@ -1025,6 +1079,42 @@
       "metadata": {}
     },
     {
+      "slug": "assistant-professor",
+      "title": "Assistant Professor",
+      "shortCode": null,
+      "sectorType": "ACADEMIC",
+      "serviceGroup": null,
+      "minQualificationStageCode": "POSTGRADUATE",
+      "summary": "College and university teaching & research eligibility via UGC NET/SET.",
+      "typicalQualification": "Master's Degree + UGC NET/SET",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Universities & Colleges",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "banking-office-assistant",
+      "title": "Banking Office Assistant",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Entry-level clerical banking roles (where eligible by notification).",
+      "typicalQualification": "10+2 / Graduation (varies)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Public & Regional Rural Banks",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "bim-architect",
       "title": "BIM Architect",
       "shortCode": null,
@@ -1160,6 +1250,78 @@
       "metadata": {}
     },
     {
+      "slug": "central-govt-officer-cgl",
+      "title": "Central Government Officer (SSC CGL)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Group B & C officer posts in Central Government departments.",
+      "typicalQualification": "Graduation (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Staff Selection Commission",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "central-govt-stenographer",
+      "title": "Stenographer (Central Government)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Grade C & D stenographer roles in Central Government offices.",
+      "typicalQualification": "10+2 (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Central Government",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "chartered-accountant",
+      "title": "Chartered Accountant (CA)",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Auditor, Tax Consultant, and Finance Manager.",
+      "typicalQualification": "CA Foundation + Intermediate + Final (ICAI)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ICAI / Practice / Corporate",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "chartered-financial-analyst",
+      "title": "Chartered Financial Analyst (CFA)",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Investment Analyst, Portfolio Manager, and Equity Research Analyst.",
+      "typicalQualification": "Bachelor's degree + CFA Levels I–III",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Global Finance / Investment Firms",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "clinical-data-manager",
       "title": "Clinical Data Manager",
       "shortCode": null,
@@ -1208,6 +1370,24 @@
       "metadata": {}
     },
     {
+      "slug": "coast-guard-navik",
+      "title": "Coast Guard Navik",
+      "shortCode": null,
+      "sectorType": "DEFENCE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Sailor entry in the Indian Coast Guard.",
+      "typicalQualification": "10+2 (Science/Maths)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Coast Guard",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "combined-defence-services-cds-and-nda-na",
       "title": "Combined Defence Services (CDS) & NDA/NA",
       "shortCode": null,
@@ -1238,6 +1418,42 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "commercial-pilot",
+      "title": "Commercial Pilot",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Commercial airline flight operations.",
+      "typicalQualification": "10+2 (PCM) + Commercial Pilot Licence (CPL)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Airlines / Aviation",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "company-secretary",
+      "title": "Company Secretary (CS)",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Corporate Governance Professional and Compliance Officer.",
+      "typicalQualification": "CSEET + Executive + Professional (ICSI)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ICSI / Corporate",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "computational-biology-researcher",
@@ -1277,6 +1493,42 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "corporate-lawyer",
+      "title": "Corporate Lawyer / Legal Advisor",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Corporate legal advisory, contracts, M&A, and compliance.",
+      "typicalQualification": "5-year BA LLB / BBA LLB",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Law Firms / Corporate",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "cost-management-accountant",
+      "title": "Cost and Management Accountant (CMA)",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Cost Accountant, Cost Auditor, and Financial Controller.",
+      "typicalQualification": "CMA Foundation + Intermediate + Final (ICMAI)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "ICMAI / Corporate",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "danics-danips",
@@ -1517,6 +1769,24 @@
       "metadata": {}
     },
     {
+      "slug": "forest-guard",
+      "title": "Forest Guard",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Forest protection and wildlife conservation field roles.",
+      "typicalQualification": "10+2",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State Forest Department",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "general-duty-medical-officer-gdmo",
       "title": "General Duty Medical Officer (GDMO)",
       "shortCode": null,
@@ -1634,6 +1904,24 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "india-post-gds",
+      "title": "Gramin Dak Sevak (India Post GDS)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Branch postmaster and postal delivery roles across India.",
+      "typicalQualification": "10th / 10+2",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Department of Posts",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "indian-administrative-service-ias",
@@ -1956,6 +2244,24 @@
       "metadata": {}
     },
     {
+      "slug": "journalist-news-anchor",
+      "title": "Journalist / News Anchor / Reporter",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "News reporting, editing, broadcasting, and digital content.",
+      "typicalQualification": "BA Journalism and Mass Communication",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Media & Publishing Houses",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "junior-architect",
       "title": "Junior Architect",
       "shortCode": null,
@@ -2034,6 +2340,24 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "management-consultant",
+      "title": "Management Consultant",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Business strategy and operations advisory.",
+      "typicalQualification": "BBA / MBA",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Consulting Firms",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "medical-ai-research-scientist",
@@ -2391,6 +2715,24 @@
       "metadata": {}
     },
     {
+      "slug": "nda-defence-officer",
+      "title": "NDA Officer (Army / Navy / Air Force)",
+      "shortCode": null,
+      "sectorType": "DEFENCE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Commissioned officer entry after Class 12 via NDA.",
+      "typicalQualification": "10+2 (PCM required for Air Force & Navy)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Armed Forces",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "occupational-health-physician",
       "title": "Occupational Health Physician",
       "shortCode": null,
@@ -2405,6 +2747,42 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "opsc-administrative-officer",
+      "title": "Odisha Administrative & Police Services Officer",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "State administrative and police services via OPSC.",
+      "typicalQualification": "Graduation (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Odisha Public Service Commission",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "policy-analyst-diplomat",
+      "title": "Policy Analyst / International Affairs Researcher",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Foreign affairs, policy analysis, and diplomatic services.",
+      "typicalQualification": "BA Political Science / International Relations",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Think Tanks / Government",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "pondics-pondips",
@@ -2679,6 +3057,24 @@
       "metadata": {}
     },
     {
+      "slug": "psychologist-counsellor",
+      "title": "Psychologist / Counsellor",
+      "shortCode": null,
+      "sectorType": "CLINICAL",
+      "serviceGroup": null,
+      "minQualificationStageCode": "POSTGRADUATE",
+      "summary": "Clinical, counselling, and behavioural research roles (independent clinical practice requires recognized licensing).",
+      "typicalQualification": "BA/B.Sc. Psychology + Master's / RCI qualification",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Hospitals / Clinics / Schools",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "r-and-d-manager",
       "title": "R&D Manager",
       "shortCode": null,
@@ -2695,6 +3091,24 @@
       "metadata": {}
     },
     {
+      "slug": "railway-group-d-staff",
+      "title": "Railway Group D Staff",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Track maintainer and operational support staff in Indian Railways.",
+      "typicalQualification": "10th / 10+2",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Railways",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "railway-linked-group-a-cadres-varies-by-notification-cadre-restructuring",
       "title": "Railway-linked Group A cadres (varies by notification/cadre restructuring)",
       "shortCode": null,
@@ -2709,6 +3123,24 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "railway-ntpc-undergraduate",
+      "title": "Railway NTPC Undergraduate Posts",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Clerical, accounts, and station support posts in Indian Railways.",
+      "typicalQualification": "10+2 (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Indian Railways",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "research-assistant",
@@ -2862,6 +3294,24 @@
       "metadata": {}
     },
     {
+      "slug": "school-teacher-bed",
+      "title": "School Teacher (Subject Specialist)",
+      "shortCode": null,
+      "sectorType": "ACADEMIC",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Subject teaching across secondary and higher secondary schools.",
+      "typicalQualification": "BA/B.Sc. + B.Ed",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Government & Private Schools",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "scientific-officer",
       "title": "Scientific Officer",
       "shortCode": null,
@@ -2974,6 +3424,78 @@
       "metadata": {}
     },
     {
+      "slug": "ssc-chsl-clerk-deo",
+      "title": "Central Government LDC / JSA / DEO",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Clerical and data entry posts across Central Government ministries.",
+      "typicalQualification": "10+2 (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Central Government",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "state-administrative-officer",
+      "title": "State Administrative Officer (State PSC)",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Executive and administrative roles through State PSC examinations.",
+      "typicalQualification": "Graduation (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State PSCs",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "state-govt-clerk",
+      "title": "State Government Clerk",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "Clerical posts across state government departments.",
+      "typicalQualification": "10+2 (Any Stream)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State Government",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "state-police-constable",
+      "title": "Police Constable",
+      "shortCode": null,
+      "sectorType": "GOVERNMENT",
+      "serviceGroup": null,
+      "minQualificationStageCode": "CLASS_12",
+      "summary": "State Police constable recruitment after Class 12.",
+      "typicalQualification": "10+2 (subject to state notification)",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "State Police Department",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
       "slug": "sustainable-architect",
       "title": "Sustainable Architect",
       "shortCode": null,
@@ -3068,6 +3590,24 @@
       "contentStatus": "PUBLISHED",
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "ui-ux-graphic-designer",
+      "title": "Graphic & UI/UX Designer",
+      "shortCode": null,
+      "sectorType": "PRIVATE",
+      "serviceGroup": null,
+      "minQualificationStageCode": "UNDERGRADUATE",
+      "summary": "Visual, digital product, and user experience design.",
+      "typicalQualification": "B.Des / Graphic Design / UI/UX",
+      "researchDomain": null,
+      "engineeringBranches": [],
+      "recruitingOrg": "Tech & Design Studios",
+      "contentStatus": "PUBLISHED",
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     },
     {
       "slug": "urban-designer",
@@ -4110,6 +4650,186 @@
       "careerRoleSlug": "medical-officer-itbp",
       "groupLabel": "Government Jobs After MBBS",
       "sortOrder": 12
+    },
+    {
+      "careerNodeSlug": "military-service",
+      "careerRoleSlug": "nda-defence-officer",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "military-service",
+      "careerRoleSlug": "agniveer-armed-forces",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "military-service",
+      "careerRoleSlug": "coast-guard-navik",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "government-jobs",
+      "careerRoleSlug": "ssc-chsl-clerk-deo",
+      "groupLabel": "After Class 12 Government Jobs",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "government-jobs",
+      "careerRoleSlug": "central-govt-stenographer",
+      "groupLabel": "After Class 12 Government Jobs",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "railway",
+      "careerRoleSlug": "railway-ntpc-undergraduate",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "railway",
+      "careerRoleSlug": "railway-group-d-staff",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "government-jobs",
+      "careerRoleSlug": "india-post-gds",
+      "groupLabel": "After Class 12 Government Jobs",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "government-jobs-police",
+      "careerRoleSlug": "state-police-constable",
+      "groupLabel": "After Class 12 Entry",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "government-jobs-fire-service",
+      "careerRoleSlug": "forest-guard",
+      "groupLabel": "Related Uniformed Services",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "government-jobs",
+      "careerRoleSlug": "state-govt-clerk",
+      "groupLabel": "After Class 12 Government Jobs",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "banking-clerk",
+      "careerRoleSlug": "banking-office-assistant",
+      "groupLabel": "Entry Roles",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "management-finance",
+      "careerRoleSlug": "chartered-accountant",
+      "groupLabel": "Professional Finance Roles",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "management-finance",
+      "careerRoleSlug": "company-secretary",
+      "groupLabel": "Professional Finance Roles",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "management-finance",
+      "careerRoleSlug": "cost-management-accountant",
+      "groupLabel": "Professional Finance Roles",
+      "sortOrder": 3
+    },
+    {
+      "careerNodeSlug": "management-finance",
+      "careerRoleSlug": "chartered-financial-analyst",
+      "groupLabel": "Professional Finance Roles",
+      "sortOrder": 4
+    },
+    {
+      "careerNodeSlug": "management-finance",
+      "careerRoleSlug": "actuary",
+      "groupLabel": "Professional Finance Roles",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "law-advocate",
+      "careerRoleSlug": "corporate-lawyer",
+      "groupLabel": "Legal Careers",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "private-sector",
+      "careerRoleSlug": "commercial-pilot",
+      "groupLabel": "Aviation",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "medical-jobs",
+      "careerRoleSlug": "psychologist-counsellor",
+      "groupLabel": "Allied & Behavioural Health",
+      "sortOrder": 13
+    },
+    {
+      "careerNodeSlug": "private-sector",
+      "careerRoleSlug": "journalist-news-anchor",
+      "groupLabel": "Media & Communication",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "fine-arts-art",
+      "careerRoleSlug": "ui-ux-graphic-designer",
+      "groupLabel": "Applied Design",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "research",
+      "careerRoleSlug": "archaeologist-curator",
+      "groupLabel": "Humanities & Heritage Research",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "administrative-service",
+      "careerRoleSlug": "policy-analyst-diplomat",
+      "groupLabel": "Policy & Diplomatic Tracks",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "administrative-service-state-government-through-state-psc",
+      "careerRoleSlug": "opsc-administrative-officer",
+      "groupLabel": "State Civil Services",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "government-jobs",
+      "careerRoleSlug": "central-govt-officer-cgl",
+      "groupLabel": "Graduate Government Jobs",
+      "sortOrder": 5
+    },
+    {
+      "careerNodeSlug": "administrative-service-state-government-through-state-psc",
+      "careerRoleSlug": "state-administrative-officer",
+      "groupLabel": "State Civil Services",
+      "sortOrder": 2
+    },
+    {
+      "careerNodeSlug": "teaching-professor",
+      "careerRoleSlug": "assistant-professor",
+      "groupLabel": "Higher Education Teaching",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "teaching-teacher-high-school",
+      "careerRoleSlug": "school-teacher-bed",
+      "groupLabel": "Qualified Teaching Pathways",
+      "sortOrder": 1
+    },
+    {
+      "careerNodeSlug": "management",
+      "careerRoleSlug": "management-consultant",
+      "groupLabel": "Business & Strategy",
+      "sortOrder": 1
     }
   ],
   "exams": [
@@ -4352,6 +5072,533 @@
       "sortOrder": 44,
       "isActive": true,
       "metadata": {}
+    },
+    {
+      "slug": "nda",
+      "name": "National Defence Academy (NDA)",
+      "shortName": "NDA",
+      "conductingBody": "UPSC",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Indian Army, Navy, and Air Force Officer Entry",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce (Army Wing)",
+        "Arts (Army Wing)"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 45,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "agniveer",
+      "name": "Agniveer (Indian Army)",
+      "shortName": "Agniveer",
+      "conductingBody": "Indian Army",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Indian Armed Forces entry after Class 12",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 46,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "agniveer-vayu",
+      "name": "Agniveer Vayu (Indian Air Force)",
+      "shortName": "Agniveer Vayu",
+      "conductingBody": "Indian Air Force",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Air Force recruitment after Class 12",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 47,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "agniveer-ssr",
+      "name": "Agniveer SSR (Indian Navy)",
+      "shortName": "Agniveer SSR",
+      "conductingBody": "Indian Navy",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Indian Navy Senior Secondary Recruit",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 48,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "coast-guard-navik",
+      "name": "Indian Coast Guard Navik",
+      "shortName": "Coast Guard Navik",
+      "conductingBody": "Indian Coast Guard",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Sailor entry in Indian Coast Guard",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 49,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ssc-chsl",
+      "name": "SSC Combined Higher Secondary Level (CHSL)",
+      "shortName": "SSC CHSL",
+      "conductingBody": "SSC",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "LDC, JSA, and Data Entry Operator posts in Central Government",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 50,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ssc-stenographer",
+      "name": "SSC Stenographer",
+      "shortName": "SSC Stenographer",
+      "conductingBody": "SSC",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Stenographer Grade C & D in Central Government",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 51,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "rrb-ntpc-ug",
+      "name": "RRB NTPC Undergraduate",
+      "shortName": "RRB NTPC UG",
+      "conductingBody": "Railway Recruitment Board",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Non-Technical Popular Categories posts in Indian Railways",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 52,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "rrb-group-d",
+      "name": "RRB Group D",
+      "shortName": "RRB Group D",
+      "conductingBody": "Railway Recruitment Board",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Track maintainer and operational posts in Indian Railways",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 53,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "india-post-gds",
+      "name": "India Post GDS",
+      "shortName": "India Post GDS",
+      "conductingBody": "Department of Posts",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Gramin Dak Sevak recruitment",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 54,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "state-police-constable",
+      "name": "State Police Constable Recruitment",
+      "shortName": "Police Constable",
+      "conductingBody": "State Police Boards",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Constable posts in State Police Departments",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 55,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "forest-guard",
+      "name": "Forest Guard Recruitment",
+      "shortName": "Forest Guard",
+      "conductingBody": "State Forest Department",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Forest Guard posts in State Forest Departments",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 56,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "opsc-civil-services",
+      "name": "OPSC Civil Services Examination",
+      "shortName": "OPSC OCS",
+      "conductingBody": "OPSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Odisha Administrative Service, Odisha Police Service, and state Group A/B posts",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 57,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ssc-cgl",
+      "name": "SSC Combined Graduate Level (CGL)",
+      "shortName": "SSC CGL",
+      "conductingBody": "SSC",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "Central Government Group B & C Officer posts",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 58,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "state-psc-civil-services",
+      "name": "State PSC Civil Services",
+      "shortName": "State PSC",
+      "conductingBody": "State Public Service Commissions",
+      "minEntryStageCode": "UNDERGRADUATE",
+      "postsSummary": "State Administrative Officer posts",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 59,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ugc-net",
+      "name": "UGC NET",
+      "shortName": "UGC NET",
+      "conductingBody": "NTA / UGC",
+      "minEntryStageCode": "POSTGRADUATE",
+      "postsSummary": "Assistant Professor eligibility and Junior Research Fellowship (JRF)",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 60,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "cuet-ug",
+      "name": "CUET UG",
+      "shortName": "CUET UG",
+      "conductingBody": "NTA",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Admission to Central and participating universities",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 61,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ipmat",
+      "name": "IPMAT",
+      "shortName": "IPMAT",
+      "conductingBody": "IIM Indore / IIM Rohtak",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "5-year Integrated Programme in Management",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 62,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "npat",
+      "name": "NPAT",
+      "shortName": "NPAT",
+      "conductingBody": "NMIMS",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "NMIMS undergraduate programmes",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 63,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "set-symbiosis",
+      "name": "SET (Symbiosis Entrance Test)",
+      "shortName": "SET",
+      "conductingBody": "Symbiosis International University",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Symbiosis undergraduate programmes",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 64,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "clat",
+      "name": "CLAT (Common Law Admission Test)",
+      "shortName": "CLAT",
+      "conductingBody": "Consortium of NLUs",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Admission to National Law Universities (BA LLB / BBA LLB)",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 65,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ailet",
+      "name": "AILET",
+      "shortName": "AILET",
+      "conductingBody": "NLU Delhi",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Admission to National Law University Delhi",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 66,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "ca-foundation",
+      "name": "CA Foundation",
+      "shortName": "CA Foundation",
+      "conductingBody": "ICAI",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Entry exam for Chartered Accountancy (CA)",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 67,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "cseet",
+      "name": "CSEET",
+      "shortName": "CSEET",
+      "conductingBody": "ICSI",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Company Secretary Executive Entrance Test",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 68,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
+    },
+    {
+      "slug": "cma-foundation",
+      "name": "CMA Foundation",
+      "shortName": "CMA Foundation",
+      "conductingBody": "ICMAI",
+      "minEntryStageCode": "CLASS_12",
+      "postsSummary": "Entry exam for Cost and Management Accountancy (CMA)",
+      "indicativeBasicPayInr": null,
+      "payDisplayText": null,
+      "eligibleBranches": [
+        "Science",
+        "Commerce",
+        "Arts"
+      ],
+      "eligibilitySummary": null,
+      "contentStatus": "PUBLISHED",
+      "sortOrder": 69,
+      "isActive": true,
+      "metadata": {
+        "source": "local/new Class 12 guides"
+      }
     }
   ],
   "roleExams": [
@@ -4498,6 +5745,141 @@
     {
       "careerRoleSlug": "medical-officer-upsc-combined-medical-services-cms",
       "examSlug": "upsc-cms",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "nda-defence-officer",
+      "examSlug": "nda",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "agniveer-armed-forces",
+      "examSlug": "agniveer",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "agniveer-armed-forces",
+      "examSlug": "agniveer-vayu",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "agniveer-armed-forces",
+      "examSlug": "agniveer-ssr",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "coast-guard-navik",
+      "examSlug": "coast-guard-navik",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "ssc-chsl-clerk-deo",
+      "examSlug": "ssc-chsl",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "central-govt-stenographer",
+      "examSlug": "ssc-stenographer",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "railway-ntpc-undergraduate",
+      "examSlug": "rrb-ntpc-ug",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "railway-group-d-staff",
+      "examSlug": "rrb-group-d",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "india-post-gds",
+      "examSlug": "india-post-gds",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "state-police-constable",
+      "examSlug": "state-police-constable",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "forest-guard",
+      "examSlug": "forest-guard",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "chartered-accountant",
+      "examSlug": "ca-foundation",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "company-secretary",
+      "examSlug": "cseet",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "cost-management-accountant",
+      "examSlug": "cma-foundation",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "corporate-lawyer",
+      "examSlug": "clat",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "corporate-lawyer",
+      "examSlug": "ailet",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "psychologist-counsellor",
+      "examSlug": "cuet-ug",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "journalist-news-anchor",
+      "examSlug": "cuet-ug",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "policy-analyst-diplomat",
+      "examSlug": "upsc-cse",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "opsc-administrative-officer",
+      "examSlug": "opsc-civil-services",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "central-govt-officer-cgl",
+      "examSlug": "ssc-cgl",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "state-administrative-officer",
+      "examSlug": "state-psc-civil-services",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "assistant-professor",
+      "examSlug": "ugc-net",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "management-consultant",
+      "examSlug": "ipmat",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "management-consultant",
+      "examSlug": "npat",
+      "notes": null
+    },
+    {
+      "careerRoleSlug": "management-consultant",
+      "examSlug": "set-symbiosis",
       "notes": null
     }
   ]

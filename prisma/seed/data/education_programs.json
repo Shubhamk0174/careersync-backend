@@ -642,5 +642,1873 @@
     "sortOrder": 11,
     "isActive": true,
     "metadata": {}
+  },
+  {
+    "slug": "undergraduate-science-pcm",
+    "parentSlug": null,
+    "name": "Science (PCM) Courses",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–5 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 60,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {
+      "stage": "AFTER_CLASS_12"
+    }
+  },
+  {
+    "slug": "undergraduate-science-pcb",
+    "parentSlug": null,
+    "name": "Science (PCB) Courses",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–6 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 72,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {
+      "stage": "AFTER_CLASS_12"
+    }
+  },
+  {
+    "slug": "undergraduate-commerce",
+    "parentSlug": null,
+    "name": "Commerce Degree Courses",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {
+      "stage": "AFTER_CLASS_12"
+    }
+  },
+  {
+    "slug": "undergraduate-arts",
+    "parentSlug": null,
+    "name": "Arts & Humanities Degree Courses",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–5 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 60,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 11,
+    "isActive": true,
+    "metadata": {
+      "stage": "AFTER_CLASS_12"
+    }
+  },
+  {
+    "slug": "professional-courses-after-12th",
+    "parentSlug": null,
+    "name": "Professional Courses (After 12th)",
+    "nodeType": "CATEGORY",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 12,
+    "isActive": true,
+    "metadata": {
+      "stage": "AFTER_CLASS_12"
+    }
+  },
+  {
+    "slug": "btech-be",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Tech / B.E.",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Engineer, Software Developer"
+    }
+  },
+  {
+    "slug": "b-arch",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Arch",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5 years",
+    "durationMinMonths": 60,
+    "durationMaxMonths": 60,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Architect"
+    }
+  },
+  {
+    "slug": "bsc-physics",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Physics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Physicist, Researcher, Research Scientist"
+    }
+  },
+  {
+    "slug": "bsc-mathematics",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Mathematics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE",
+        "PCM",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Mathematician, Data Analyst"
+    }
+  },
+  {
+    "slug": "bsc-computer-science",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Computer Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "IT Professional, AI Researcher"
+    }
+  },
+  {
+    "slug": "bca",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "BCA (Bachelor of Computer Applications)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 36,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE",
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Software Developer, IT Professional"
+    }
+  },
+  {
+    "slug": "bsc-statistics",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Statistics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE",
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Statistician, Data Scientist, Data Analyst"
+    }
+  },
+  {
+    "slug": "bsc-aviation",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Aviation",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 36,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Aviation Professional"
+    }
+  },
+  {
+    "slug": "commercial-pilot-training",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "Commercial Pilot Training",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "18–24 months approx.",
+    "durationMinMonths": 18,
+    "durationMaxMonths": 24,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Commercial Pilot"
+    }
+  },
+  {
+    "slug": "merchant-navy",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "Merchant Navy",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "1–4 years",
+    "durationMinMonths": 12,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Marine Engineer, Deck Officer"
+    }
+  },
+  {
+    "slug": "bsc-forensic-science",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Forensic Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 11,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB",
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Forensic Scientist, Forensic Expert"
+    }
+  },
+  {
+    "slug": "b-des",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Des (Bachelor of Design)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 12,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE",
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Product Designer, Fashion, Graphic, Designer"
+    }
+  },
+  {
+    "slug": "b-plan",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Plan",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 13,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Urban Planner"
+    }
+  },
+  {
+    "slug": "bsc-agriculture",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Agriculture",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 14,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Agricultural Officer"
+    }
+  },
+  {
+    "slug": "bsc-geology",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Geology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 15,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Geologist, Geoscientist"
+    }
+  },
+  {
+    "slug": "bsc-defence-studies",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Defence Studies",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 36,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 16,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCM"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Defence Analyst"
+    }
+  },
+  {
+    "slug": "mbbs",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "MBBS",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5.5 years",
+    "durationMinMonths": 66,
+    "durationMaxMonths": 66,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Doctor"
+    }
+  },
+  {
+    "slug": "bds",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "BDS",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5 years",
+    "durationMinMonths": 60,
+    "durationMaxMonths": 60,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Dentist"
+    }
+  },
+  {
+    "slug": "bams",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "BAMS",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5.5 years",
+    "durationMinMonths": 66,
+    "durationMaxMonths": 66,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Ayurvedic Doctor"
+    }
+  },
+  {
+    "slug": "bhms",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "BHMS",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5.5 years",
+    "durationMinMonths": 66,
+    "durationMaxMonths": 66,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Homeopathic Doctor"
+    }
+  },
+  {
+    "slug": "bsc-nursing",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Nursing",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Nursing Officer"
+    }
+  },
+  {
+    "slug": "bpt",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "BPT (Bachelor of Physiotherapy)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4–4.5 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 54,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Physiotherapist"
+    }
+  },
+  {
+    "slug": "b-pharm",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Pharm",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "4 years",
+    "durationMinMonths": 48,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Pharmacist"
+    }
+  },
+  {
+    "slug": "pharm-d",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "Pharm.D",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "6 years",
+    "durationMinMonths": 72,
+    "durationMaxMonths": 72,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Clinical Pharmacist"
+    }
+  },
+  {
+    "slug": "bsc-biotechnology",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Biotechnology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Biotechnologist, Biotechnology Researcher"
+    }
+  },
+  {
+    "slug": "bsc-microbiology",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Microbiology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Microbiologist, Microbiology Scientist"
+    }
+  },
+  {
+    "slug": "bsc-biochemistry",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Biochemistry",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 11,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Biochemist"
+    }
+  },
+  {
+    "slug": "bsc-zoology",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Zoology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 12,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Zoologist"
+    }
+  },
+  {
+    "slug": "bsc-botany",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Botany",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 13,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Botanist"
+    }
+  },
+  {
+    "slug": "bsc-mlt",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Medical Laboratory Technology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 14,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Medical Lab Technologist"
+    }
+  },
+  {
+    "slug": "bsc-radiology-imaging",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Radiology / Imaging Technology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 15,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Radiology Technologist"
+    }
+  },
+  {
+    "slug": "bsc-nutrition",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Nutrition",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 16,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Nutritionist"
+    }
+  },
+  {
+    "slug": "bsc-genetics",
+    "parentSlug": "undergraduate-science-pcb",
+    "name": "B.Sc. Genetics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 17,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "PCB",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Genetic Researcher"
+    }
+  },
+  {
+    "slug": "bsc-chemistry",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Chemistry",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 17,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Chemist / Researcher"
+    }
+  },
+  {
+    "slug": "bsc-astronomy-astrophysics",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Astronomy / Astrophysics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 18,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Astronomer"
+    }
+  },
+  {
+    "slug": "bs-ms-integrated-science",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "BS-MS Integrated Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 19,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Research Scientist"
+    }
+  },
+  {
+    "slug": "bsc-environmental-science",
+    "parentSlug": "undergraduate-science-pcm",
+    "name": "B.Sc. Environmental Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 20,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ],
+      "careerOpportunities": "Environmental Scientist"
+    }
+  },
+  {
+    "slug": "ca-chartered-accountancy",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Chartered Accountancy (CA)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": "Conducted by ICAI. Career: Chartered Accountant, Auditor, Tax Consultant, Finance Manager.",
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Commerce.docx"
+      ]
+    }
+  },
+  {
+    "slug": "cs-company-secretary",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Company Secretary (CS)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": "Conducted by ICSI. Career: Company Secretary, Corporate Governance Professional, Compliance Officer.",
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Commerce.docx"
+      ]
+    }
+  },
+  {
+    "slug": "cma-cost-management-accountancy",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Cost and Management Accountancy (CMA)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": "Conducted by ICMAI. Career: Cost Accountant, Cost Auditor, Financial Controller.",
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Commerce.docx"
+      ]
+    }
+  },
+  {
+    "slug": "integrated-law-5yr",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Integrated Law (BA LLB / BBA LLB)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ]
+    }
+  },
+  {
+    "slug": "bhm",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "BHM (Bachelor of Hotel Management)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE",
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx",
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Hotel Manager"
+    }
+  },
+  {
+    "slug": "fashion-designing-ug",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Fashion Designing",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ]
+    }
+  },
+  {
+    "slug": "animation-multimedia-ug",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Animation and Multimedia",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ]
+    }
+  },
+  {
+    "slug": "actuarial-science",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Actuarial Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ]
+    }
+  },
+  {
+    "slug": "sports-management",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "Sports Management",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "SCIENCE"
+      ],
+      "sourceFiles": [
+        "Career options after 12th Science.docx"
+      ]
+    }
+  },
+  {
+    "slug": "ba-general",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA (Bachelor of Arts)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Civil Services, Research"
+    }
+  },
+  {
+    "slug": "ba-english",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA English",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Writer, Editor"
+    }
+  },
+  {
+    "slug": "ba-political-science",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Political Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Political Analyst"
+    }
+  },
+  {
+    "slug": "ba-history",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA History",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Historian, Researcher"
+    }
+  },
+  {
+    "slug": "ba-economics",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Economics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Economist, Analyst"
+    }
+  },
+  {
+    "slug": "ba-sociology",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Sociology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Sociologist"
+    }
+  },
+  {
+    "slug": "ba-psychology",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Psychology",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Psychologist (further qualifications required)"
+    }
+  },
+  {
+    "slug": "ba-geography",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Geography",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 8,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Geographer, GIS Analyst"
+    }
+  },
+  {
+    "slug": "ba-public-administration",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Public Administration",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 9,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Administrative Officer"
+    }
+  },
+  {
+    "slug": "ba-journalism-mass-comm",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA Journalism and Mass Communication",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Journalist, Reporter"
+    }
+  },
+  {
+    "slug": "bsw",
+    "parentSlug": "undergraduate-arts",
+    "name": "BSW (Bachelor of Social Work)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 11,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Social Worker"
+    }
+  },
+  {
+    "slug": "bfa",
+    "parentSlug": "undergraduate-arts",
+    "name": "BFA (Fine Arts)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 12,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Artist, Illustrator"
+    }
+  },
+  {
+    "slug": "bba",
+    "parentSlug": "undergraduate-arts",
+    "name": "BBA (Bachelor of Business Administration)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 13,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS",
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx",
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Business Manager"
+    }
+  },
+  {
+    "slug": "ba-llb",
+    "parentSlug": "undergraduate-arts",
+    "name": "BA LLB (5-Year Integrated)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5 years",
+    "durationMinMonths": 60,
+    "durationMaxMonths": 60,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 14,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Lawyer"
+    }
+  },
+  {
+    "slug": "bba-llb",
+    "parentSlug": "undergraduate-arts",
+    "name": "BBA LLB (5-Year Integrated)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "5 years",
+    "durationMinMonths": 60,
+    "durationMaxMonths": 60,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 15,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Corporate Lawyer"
+    }
+  },
+  {
+    "slug": "b-lib-sc",
+    "parentSlug": "undergraduate-arts",
+    "name": "Bachelor of Library Science",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "Usually after graduation",
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 16,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "ARTS"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Arts.docx"
+      ],
+      "careerOpportunities": "Librarian"
+    }
+  },
+  {
+    "slug": "bcom",
+    "parentSlug": "undergraduate-commerce",
+    "name": "B.Com",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 1,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Accountant, Finance Executive"
+    }
+  },
+  {
+    "slug": "bcom-hons",
+    "parentSlug": "undergraduate-commerce",
+    "name": "B.Com (Hons.)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 2,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Financial Analyst"
+    }
+  },
+  {
+    "slug": "bba-finance",
+    "parentSlug": "undergraduate-commerce",
+    "name": "BBA in Finance",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 3,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Finance Manager"
+    }
+  },
+  {
+    "slug": "bba-marketing",
+    "parentSlug": "undergraduate-commerce",
+    "name": "BBA in Marketing",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 4,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Marketing Manager"
+    }
+  },
+  {
+    "slug": "bba-international-business",
+    "parentSlug": "undergraduate-commerce",
+    "name": "BBA in International Business",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 5,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "International Business Executive"
+    }
+  },
+  {
+    "slug": "bba-business-analytics",
+    "parentSlug": "undergraduate-commerce",
+    "name": "BBA in Business Analytics",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 6,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Business Analyst"
+    }
+  },
+  {
+    "slug": "bms",
+    "parentSlug": "undergraduate-commerce",
+    "name": "BMS (Bachelor of Management Studies)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": "3–4 years",
+    "durationMinMonths": 36,
+    "durationMaxMonths": 48,
+    "description": null,
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 7,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ],
+      "careerOpportunities": "Management Executive"
+    }
+  },
+  {
+    "slug": "cfa-chartered-financial-analyst",
+    "parentSlug": "professional-courses-after-12th",
+    "name": "CFA (Chartered Financial Analyst)",
+    "nodeType": "COURSE",
+    "entryStageCodes": [
+      "CLASS_12"
+    ],
+    "durationLabel": null,
+    "durationMinMonths": null,
+    "durationMaxMonths": null,
+    "description": "International finance qualification. Typically requires a bachelor's degree or qualifying professional experience.",
+    "contentStatus": "PUBLISHED",
+    "sortOrder": 10,
+    "isActive": true,
+    "metadata": {
+      "eligibleStreams": [
+        "COMMERCE"
+      ],
+      "sourceFiles": [
+        "Degree courses after 12th Commerce.docx"
+      ]
+    }
   }
 ]

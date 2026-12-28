@@ -60,7 +60,9 @@
       {
         "slug": "ananthapuramu",
         "name": "Ananthapuramu",
-        "aliases": [],
+        "aliases": [
+          "anantapur"
+        ],
         "isActive": true
       },
       {
@@ -170,7 +172,9 @@
       {
         "slug": "sri-potti-sriramulu-nellore",
         "name": "Sri Potti Sriramulu Nellore",
-        "aliases": [],
+        "aliases": [
+          "nellore"
+        ],
         "isActive": true
       },
       {
@@ -3385,6 +3389,7 @@
         "slug": "anugola",
         "name": "Anugola",
         "aliases": [
+          "angul",
           "anugul"
         ],
         "isActive": true
@@ -3392,19 +3397,24 @@
       {
         "slug": "balangir",
         "name": "Balangir",
-        "aliases": [],
+        "aliases": [
+          "bolangir"
+        ],
         "isActive": true
       },
       {
         "slug": "baleshwar",
         "name": "Baleshwar",
-        "aliases": [],
+        "aliases": [
+          "balasore"
+        ],
         "isActive": true
       },
       {
         "slug": "baragada",
         "name": "Baragada",
         "aliases": [
+          "baragarh",
           "bargarh"
         ],
         "isActive": true
@@ -3418,7 +3428,9 @@
       {
         "slug": "boudh",
         "name": "Boudh",
-        "aliases": [],
+        "aliases": [
+          "boudha"
+        ],
         "isActive": true
       },
       {
@@ -3450,7 +3462,9 @@
       {
         "slug": "jagatsinghapur",
         "name": "Jagatsinghapur",
-        "aliases": [],
+        "aliases": [
+          "jagatsinghpur"
+        ],
         "isActive": true
       },
       {
@@ -3475,7 +3489,8 @@
         "slug": "kandhamala",
         "name": "Kandhamala",
         "aliases": [
-          "kandhamal"
+          "kandhamal",
+          "phulbani"
         ],
         "isActive": true
       },
@@ -3506,13 +3521,18 @@
       {
         "slug": "khordha",
         "name": "Khordha",
-        "aliases": [],
+        "aliases": [
+          "khurda",
+          "khurdha"
+        ],
         "isActive": true
       },
       {
         "slug": "koraput",
         "name": "Koraput",
-        "aliases": [],
+        "aliases": [
+          "korput"
+        ],
         "isActive": true
       },
       {
@@ -3530,7 +3550,9 @@
       {
         "slug": "nabarangpur",
         "name": "Nabarangpur",
-        "aliases": [],
+        "aliases": [
+          "nawarangpur"
+        ],
         "isActive": true
       },
       {
@@ -3544,7 +3566,9 @@
       {
         "slug": "nuapada",
         "name": "Nuapada",
-        "aliases": [],
+        "aliases": [
+          "nuapara"
+        ],
         "isActive": true
       },
       {
@@ -3577,7 +3601,8 @@
         "slug": "sundaragada",
         "name": "Sundaragada",
         "aliases": [
-          "sundargarh"
+          "sundargarh",
+          "sundergarh"
         ],
         "isActive": true
       }
