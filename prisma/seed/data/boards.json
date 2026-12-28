@@ -22,5 +22,13 @@
     "category": "SCHOOL_BOARD",
     "sortOrder": 3,
     "isActive": true
+  },
+  {
+    "code": "AISHE",
+    "name": "All India Survey on Higher Education (Higher Education Institutions)",
+    "shortName": "AISHE / Higher Ed",
+    "category": "TECHNICAL_COUNCIL",
+    "sortOrder": 4,
+    "isActive": true
   }
 ]

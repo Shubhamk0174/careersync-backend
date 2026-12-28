@@ -258,7 +258,7 @@ async function bulkUpsertInstitutions(
   });
 
   const warnings: Array<{ externalId: string; issue: string }> = [];
-  const CHUNK_SIZE = 500;
+  const CHUNK_SIZE = 1000;
   let processed = 0;
   let skipped = 0;
 
@@ -350,6 +350,9 @@ async function bulkUpsertInstitutions(
         `;
         await pool.query(sql, values);
         processed += rowPlaceholders.length;
+        if (institutions.length >= 10000 && processed % 10000 < CHUNK_SIZE) {
+          console.warn(`  ... ${sourceName}: ${processed}/${institutions.length} rows`);
+        }
       }
     }
 
@@ -827,6 +830,10 @@ async function runSeed(): Promise<void> {
       'institutions_icse_ka.json',
       'institutions_odisha_plus2.json',
       'institutions_ap_inter.json',
+      'institutions_aishe_universities.json',
+      'institutions_aishe_standalone.json',
+      'institutions_aishe_rd.json',
+      'institutions_aishe_colleges.json',
     ];
     for (const sourceName of institutionFiles) {
       const { raw: instRaw, data: institutions } = await readJson<SeedInstitution[]>(sourceName);

@@ -1118,7 +1118,9 @@
       "dadar and nagar haveli",
       "dadra & nagar haveli",
       "daman & diu",
-      "daman diu"
+      "daman diu",
+      "the dadra and nagar",
+      "the dadra and nagar haveli and daman and diu"
     ],
     "sortOrder": 8,
     "isActive": true,
@@ -2411,7 +2413,9 @@
       {
         "slug": "lakshadweep",
         "name": "Lakshadweep",
-        "aliases": [],
+        "aliases": [
+          "lakshadweep district"
+        ],
         "isActive": true
       }
     ]
@@ -3928,6 +3932,7 @@
         "slug": "jaipur",
         "name": "Jaipur",
         "aliases": [
+          "jaipur (gramin)",
           "jaipur rural"
         ],
         "isActive": true

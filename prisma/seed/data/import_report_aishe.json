@@ -1,0 +1,47 @@
+{
+  "archive": "Universities downloded.zip",
+  "sha256": "a0e6b63989ff2cd1278da687c77ad91116c4f0f76c60b0a4d9dcd87b8965a3c7",
+  "aliasesAdded": [
+    "STATE:the dadra and nagar -> Dadra and Nagar Haveli and Daman and Diu",
+    "STATE:the dadra and nagar haveli and daman and diu -> Dadra and Nagar Haveli and Daman and Diu",
+    "DIST:lakshadweep::lakshadweep district -> Lakshadweep",
+    "DIST:rajasthan::jaipur (gramin) -> Jaipur"
+  ],
+  "totalUniqueInstitutions": 73544,
+  "duplicatesMergedAcrossFiles": 1428,
+  "vidyaLakshmiEnrichedExisting": 1427,
+  "iniDocxEnriched": 26,
+  "malformedWebsitesSanitized": 266,
+  "truncatedNames": 0,
+  "districtMatched": 73522,
+  "districtUnmatchedOrMissing": 22,
+  "unmatchedStates": {},
+  "unmatchedDistricts": {
+    "puducherry::Mahe": 7,
+    "rajasthan::Anupgarh": 2,
+    "delhi::Shahdara": 2,
+    "rajasthan::Neem Ka Thana": 2,
+    "rajasthan::Kekri": 2,
+    "rajasthan::Sanchore": 1,
+    "puducherry::Yanam": 1
+  },
+  "byInstitutionType": {
+    "UNIVERSITY": 1443,
+    "COLLEGE": 59398,
+    "PARAMEDICAL": 7213,
+    "VOCATIONAL_CENTER": 135,
+    "POLYTECHNIC": 5355
+  },
+  "byEducationLevel": {
+    "UNDERGRADUATE": 56589,
+    "DIPLOMA": 16659,
+    "UNKNOWN": 296
+  },
+  "outputFiles": {
+    "institutions_aishe_universities.json": 1443,
+    "institutions_aishe_standalone.json": 17176,
+    "institutions_aishe_rd.json": 296,
+    "institutions_aishe_colleges.json": 54629
+  },
+  "sourceFilesCount": 40
+}

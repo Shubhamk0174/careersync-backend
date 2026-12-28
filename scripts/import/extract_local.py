@@ -88,6 +88,8 @@ STATE_ALIASES: dict[str, str] = {
     "pubjab": "Punjab",
     "tamilnadu": "Tamil Nadu",
     "telengana": "Telangana",
+    "the dadra and nagar": "Dadra and Nagar Haveli and Daman and Diu",
+    "the dadra and nagar haveli and daman and diu": "Dadra and Nagar Haveli and Daman and Diu",
     "uttaranchal": "Uttarakhand",
 }
 
@@ -134,6 +136,7 @@ DISTRICT_ALIASES: dict[tuple[str, str], str] = {
     ("karnataka", "ramanagara"): "Bengaluru South",
     ("karnataka", "vijayanagar"): "Vijayanagara",
     ("ladakh", "leh"): "Leh Ladakh",
+    ("lakshadweep", "lakshadweep district"): "Lakshadweep",
     ("madhya-pradesh", "agar malwa"): "Agar-Malwa",
     ("madhya-pradesh", "khandwa"): "Khandwa (East Nimar)",
     ("madhya-pradesh", "khargone"): "Khargone (West Nimar)",
@@ -165,6 +168,7 @@ DISTRICT_ALIASES: dict[tuple[str, str], str] = {
     ("rajasthan", "beaware"): "Beawar",
     ("rajasthan", "dheeg"): "Deeg",
     ("rajasthan", "didwana kuchaman"): "Didwana-Kuchaman",
+    ("rajasthan", "jaipur (gramin)"): "Jaipur",
     ("rajasthan", "jaipur rural"): "Jaipur",
     ("rajasthan", "jodhpur rural"): "Jodhpur",
     ("rajasthan", "khairthal tijara"): "Khairthal-Tijara",
