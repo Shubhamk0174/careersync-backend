@@ -1,0 +1,1043 @@
+{
+  "auditDate": "2026-12-30",
+  "policy": "Verified facts only; unverified or variable fields kept null.",
+  "sourceHashBefore": "abc14ef53c0aea115eca11ecbebb64a995d16964a521fce7c5d3c6283cc9be64",
+  "countsBefore": {
+    "nodes": 61,
+    "roles": 165,
+    "nodeRoles": 198,
+    "exams": 40,
+    "roleExams": 56
+  },
+  "changes": {
+    "reclassifiedNodeRoles": [
+      {
+        "careerRoleSlug": "forest-guard",
+        "from": "government-jobs-fire-service",
+        "to": "government-jobs",
+        "groupLabel": "State Uniformed & Forest Services"
+      }
+    ],
+    "splitExams": [
+      {
+        "from": "combined-defence-services-cds-and-nda-na",
+        "into": [
+          "nda",
+          "upsc-cds"
+        ],
+        "reason": "NDA/NA requires Class 12; CDS requires Graduation. Combining them under CLASS_12 was inaccurate."
+      },
+      {
+        "from": "combined-geo-scientist-and-combined-medical-services-cms",
+        "into": [
+          "upsc-cms",
+          "upsc-geo-scientist"
+        ],
+        "reason": "Two separate UPSC examinations with completely different qualifications (MBBS vs M.Sc.)."
+      }
+    ],
+    "removedDuplicateRoles": [
+      {
+        "removed": "engineering-services-examination-ese-ies",
+        "kept": "indian-engineering-services-officer",
+        "reason": "Duplicate role representing the same ESE/IES officer career path (previously titled with exam name)."
+      }
+    ],
+    "updatedExams": [
+      {
+        "slug": "upsc-cse",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": "₹56,100",
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree in any discipline from a recognised university. Final-year students may apply provisionally (subject to cutoff rules in the notification)."
+          }
+        ]
+      },
+      {
+        "slug": "upsc-ifos",
+        "changedFields": [
+          {
+            "field": "indicativeBasicPayInr",
+            "from": null,
+            "to": 56100
+          },
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree with at least one of Animal Husbandry & Veterinary Science, Botany, Chemistry, Geology, Mathematics, Physics, Statistics, Zoology, or a degree in Agriculture, Forestry, or Engineering."
+          }
+        ]
+      },
+      {
+        "slug": "upsc-ese",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": "₹56,100",
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [],
+            "to": [
+              "Civil",
+              "Mechanical",
+              "Electrical",
+              "Electronics & Telecommunication"
+            ]
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Degree in Engineering (Civil, Mechanical, Electrical, or Electronics & Telecommunication) from a recognised university/institution, or equivalent (e.g., Sections A & B of Institution of Engineers (India))."
+          }
+        ]
+      },
+      {
+        "slug": "ssc-je",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "UNDERGRADUATE",
+            "to": "DIPLOMA"
+          },
+          {
+            "field": "payDisplayText",
+            "from": "₹35,400",
+            "to": "₹35,400 (Level 6)"
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [],
+            "to": [
+              "Civil",
+              "Electrical",
+              "Mechanical"
+            ]
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Diploma or Degree in Civil, Electrical, or Mechanical Engineering from a recognised university/institution (specific post rules and experience vary by department)."
+          }
+        ]
+      },
+      {
+        "slug": "rrb-je",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "UNDERGRADUATE",
+            "to": "DIPLOMA"
+          },
+          {
+            "field": "payDisplayText",
+            "from": "₹35,400",
+            "to": "₹35,400 (Level 6)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "3-year Diploma or Degree in Engineering in relevant disciplines as specified per post in the official RRB CEN notification."
+          }
+        ]
+      },
+      {
+        "slug": "gate-based-psu-recruitment",
+        "changedFields": [
+          {
+            "field": "shortName",
+            "from": "GATE-based PSU recruitment",
+            "to": "GATE (PSU)"
+          },
+          {
+            "field": "conductingBody",
+            "from": "GATE-based",
+            "to": "IITs / IISc (GATE) & Recruiting PSUs"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Full-time B.E./B.Tech (or equivalent) in relevant branch with a valid GATE score. Minimum percentage, age limit, and accepted GATE paper codes vary by PSU notification."
+          }
+        ]
+      },
+      {
+        "slug": "state-psc-ae",
+        "changedFields": [
+          {
+            "field": "conductingBody",
+            "from": "State",
+            "to": "State Public Service Commissions"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Degree in Engineering in the notified branch. Exact eligibility, state domicile, age limit, and pay scale vary by State PSC notification."
+          }
+        ]
+      },
+      {
+        "slug": "barc-oces-dgfs",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": "₹56,100",
+            "to": "₹56,100 (Level 10 after training)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "B.E./B.Tech/B.Sc. (Engg.)/Integrated M.Tech in core branches or M.Sc. in relevant sciences with at least 60% aggregate marks. Screening via CBT or valid GATE score, followed by interview."
+          }
+        ]
+      },
+      {
+        "slug": "drdo-rac",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": "₹56,100",
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "First Class Bachelor’s degree in Engineering/Technology or First Class Master’s degree in Science (branch-specific). Valid GATE score is generally required for engineering streams."
+          }
+        ]
+      },
+      {
+        "slug": "isro-icrb",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": "₹56,100",
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "B.E./B.Tech (or equivalent) in notified engineering disciplines with at least 60% aggregate marks (or CGPA 6.32/10). Selection via written test and interview."
+          }
+        ]
+      },
+      {
+        "slug": "upsc-cms",
+        "changedFields": [
+          {
+            "field": "indicativeBasicPayInr",
+            "from": null,
+            "to": 56100
+          },
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹56,100 (Level 10 + 20% NPA)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Passed written and practical parts of the final MBBS examination (candidates awaiting compulsory rotating internship completion may apply provisionally)."
+          }
+        ]
+      },
+      {
+        "slug": "indian-economic-service-ies-and-indian-statistical-service-iss",
+        "changedFields": [
+          {
+            "field": "shortName",
+            "from": null,
+            "to": "UPSC IES / ISS"
+          },
+          {
+            "field": "indicativeBasicPayInr",
+            "from": null,
+            "to": 56100
+          },
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "IES: Postgraduate degree in Economics, Applied Economics, Business Economics, or Econometrics. ISS: Bachelor’s degree with Statistics/Mathematical Statistics/Applied Statistics as a subject, or Master’s in the same."
+          }
+        ]
+      },
+      {
+        "slug": "central-armed-police-forces-capf-ac",
+        "changedFields": [
+          {
+            "field": "shortName",
+            "from": null,
+            "to": "UPSC CAPF (AC)"
+          },
+          {
+            "field": "indicativeBasicPayInr",
+            "from": null,
+            "to": 56100
+          },
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹56,100 (Level 10)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree from a recognised university (physical and medical standards apply per UPSC notification)."
+          }
+        ]
+      },
+      {
+        "slug": "nda",
+        "changedFields": [
+          {
+            "field": "name",
+            "from": "National Defence Academy (NDA)",
+            "to": "National Defence Academy & Naval Academy (NDA/NA)"
+          },
+          {
+            "field": "shortName",
+            "from": "NDA",
+            "to": "NDA/NA"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Army Wing: Class 12 pass from a recognised board. Air Force, Naval Wings & 10+2 Cadet Entry (INA): Class 12 pass with Physics, Chemistry, and Mathematics. Appearing candidates may apply."
+          }
+        ]
+      },
+      {
+        "slug": "agniveer",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science",
+              "Commerce",
+              "Arts"
+            ],
+            "to": []
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Varies by trade: Class 8 pass (Tradesman 8th pass); Class 10 pass (GD / Tradesman 10th pass); Class 12 Science with PCM & English (Technical); Class 12 any stream with 60% & English + Maths/Accounts (Clerk/SKT). Age 17½–21 years."
+          }
+        ]
+      },
+      {
+        "slug": "agniveer-vayu",
+        "changedFields": [
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science"
+            ],
+            "to": [
+              "Science (PCM)",
+              "Diploma in Engineering",
+              "Other Streams (10+2)"
+            ]
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Science: Class 12 with Maths, Physics & English (50% aggregate & 50% in English), or 3-year Engineering Diploma, or 2-year vocational course. Other than Science: Class 12 in any stream (50% aggregate & 50% in English)."
+          }
+        ]
+      },
+      {
+        "slug": "agniveer-ssr",
+        "changedFields": [
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science"
+            ],
+            "to": [
+              "Science (Physics & Mathematics)"
+            ]
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 pass with Mathematics and Physics, plus at least one of Chemistry, Biology, or Computer Science from a recognised board. Age 17½–21 years."
+          }
+        ]
+      },
+      {
+        "slug": "coast-guard-navik",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science"
+            ],
+            "to": [
+              "Class 10 (Domestic Branch)",
+              "Class 12 with Maths & Physics (GD)"
+            ]
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Navik (Domestic Branch): Class 10 pass. Navik (General Duty): Class 12 pass with Mathematics and Physics from a COBSE-recognised board. Age 18–22 years (relaxations per rules)."
+          }
+        ]
+      },
+      {
+        "slug": "ssc-chsl",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "Level 2–5 (₹19,900–₹29,200)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (10+2) or equivalent from a recognised board/university (some DEO posts require Science with Mathematics at 10+2 as notified)."
+          }
+        ]
+      },
+      {
+        "slug": "ssc-stenographer",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "Level 4 (₹25,500) / Level 6 (₹35,400)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (10+2) or equivalent from a recognised board/university, plus qualifying shorthand/stenography skill test (Grade D: 80 wpm; Grade C: 100 wpm)."
+          }
+        ]
+      },
+      {
+        "slug": "rrb-ntpc-ug",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "Level 2–3 (₹19,900–₹21,700)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (+2 stage) or equivalent from a recognised board/university. Typing proficiency applies for clerical typist posts."
+          }
+        ]
+      },
+      {
+        "slug": "rrb-group-d",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "indicativeBasicPayInr",
+            "from": null,
+            "to": 18000
+          },
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹18,000 (Level 1)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 10 (SSLC/Matriculation) pass from a recognised board, or ITI (NCVT/SCVT) / National Apprenticeship Certificate as specified per post."
+          }
+        ]
+      },
+      {
+        "slug": "india-post-gds",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science",
+              "Commerce",
+              "Arts"
+            ],
+            "to": []
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 10 pass from a recognised board with Mathematics and English, plus local language studied up to Class 10. Basic computer knowledge and cycling proficiency required. Age 18–40 years."
+          }
+        ]
+      },
+      {
+        "slug": "state-police-constable",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": null
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science",
+              "Commerce",
+              "Arts"
+            ],
+            "to": []
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Varies by state notification: typically Class 12 pass (some states accept Class 10 pass), plus state-specific domicile, physical standards (PST), and physical efficiency (PET) tests."
+          }
+        ]
+      },
+      {
+        "slug": "forest-guard",
+        "changedFields": [
+          {
+            "field": "minEntryStageCode",
+            "from": "CLASS_12",
+            "to": null
+          },
+          {
+            "field": "eligibleBranches",
+            "from": [
+              "Science",
+              "Arts"
+            ],
+            "to": []
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Varies by state notification: typically Class 10 or Class 12 pass, plus physical endurance and walking tests mandated by the respective State Forest Department."
+          }
+        ]
+      },
+      {
+        "slug": "opsc-civil-services",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "₹44,900 (Grp B) / ₹56,100 (Grp A)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree in any discipline from a recognised university, plus ability to read, write, and speak Odia (passed ME/Matriculation with Odia as specified by OPSC). Pay per ORSP Rules, 2017."
+          }
+        ]
+      },
+      {
+        "slug": "ssc-cgl",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "Level 4–8 (₹25,500–₹47,600)"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree in any discipline from a recognised university (specific subject requirements apply for posts such as Junior Statistical Officer)."
+          }
+        ]
+      },
+      {
+        "slug": "state-psc-civil-services",
+        "changedFields": [
+          {
+            "field": "payDisplayText",
+            "from": null,
+            "to": "State-specific"
+          },
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Bachelor’s degree in any discipline from a recognised university. Age limit, regional language requirement, attempts, and pay scale vary by State PSC."
+          }
+        ]
+      },
+      {
+        "slug": "ugc-net",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Master’s degree (55% General/EWS; 50% reserved categories) for Assistant Professor & JRF/PhD. Candidates with a 4-year Bachelor’s degree (75% aggregate, 5% relaxation for reserved categories) may apply for JRF/PhD admission only (not Assistant Professor)."
+          }
+        ]
+      },
+      {
+        "slug": "cuet-ug",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Passed or appearing in Class 12 / equivalent examination (no overall age limit by NTA). Individual participating universities set subject-mapping and minimum percentage criteria."
+          }
+        ]
+      },
+      {
+        "slug": "ipmat",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 10 and Class 12 pass/appearing from a recognised board. Specific minimum percentage and age cutoff rules differ between IIM Indore and IIM Rohtak; verify the current year brochure."
+          }
+        ]
+      },
+      {
+        "slug": "npat",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Passed or appearing in Class 12 (10+2) or equivalent from a recognised board. Minimum marks, subject rules, and maximum age (typically 25 years) vary by NMIMS programme."
+          }
+        ]
+      },
+      {
+        "slug": "set-symbiosis",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (10+2) pass/appearing from a recognised board with minimum 50% aggregate (45% for SC/ST/PwD). Specific courses may require Mathematics; no upper age limit."
+          }
+        ]
+      },
+      {
+        "slug": "clat",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (10+2) pass/appearing with at least 45% marks (40% for SC/ST; verify PwD rules in current brochure). No upper age limit."
+          }
+        ]
+      },
+      {
+        "slug": "ailet",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Class 12 (10+2) pass/appearing with at least 45% marks (42% OBC-NCL; 40% SC/ST/PwD). No upper age limit."
+          }
+        ]
+      },
+      {
+        "slug": "ca-foundation",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Provisional registration allowed after Class 10; appearing in the exam requires Class 12 completion/appearance from a recognised board (open to all streams). No age limit."
+          }
+        ]
+      },
+      {
+        "slug": "cseet",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Passed or appearing in Class 12 (10+2) or equivalent in any stream. Graduates and postgraduates are also eligible."
+          }
+        ]
+      },
+      {
+        "slug": "cma-foundation",
+        "changedFields": [
+          {
+            "field": "eligibilitySummary",
+            "from": null,
+            "to": "Registration allowed after Class 10; appearing in the exam requires passing Class 12 (10+2) or equivalent (or AICTE-recognised diploma)."
+          }
+        ]
+      }
+    ],
+    "updatedRoles": [
+      {
+        "slug": "banking-office-assistant",
+        "changedFields": [
+          {
+            "field": "minQualificationStageCode",
+            "from": "CLASS_12",
+            "to": "UNDERGRADUATE"
+          },
+          {
+            "field": "summary",
+            "from": "Entry-level clerical banking roles (where eligible by notification).",
+            "to": "Entry-level clerical / customer support roles in Public Sector Banks, SBI, and Regional Rural Banks (IBPS Clerk, SBI Clerk, IBPS RRB Office Assistant)."
+          },
+          {
+            "field": "typicalQualification",
+            "from": "10+2 / Graduation (varies)",
+            "to": "Bachelor’s degree in any discipline from a recognised university (plus local language proficiency; computer knowledge required/desirable depending on bank)."
+          },
+          {
+            "field": "recruitingOrg",
+            "from": "Public & Regional Rural Banks",
+            "to": "IBPS / SBI / Regional Rural Banks"
+          }
+        ]
+      },
+      {
+        "slug": "india-post-gds",
+        "changedFields": [
+          {
+            "field": "minQualificationStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "typicalQualification",
+            "from": "10th / 10+2",
+            "to": "Class 10 pass with Mathematics, English, and local language studied up to Class 10."
+          }
+        ]
+      },
+      {
+        "slug": "railway-group-d-staff",
+        "changedFields": [
+          {
+            "field": "minQualificationStageCode",
+            "from": "CLASS_12",
+            "to": "CLASS_10"
+          },
+          {
+            "field": "typicalQualification",
+            "from": "10th / 10+2",
+            "to": "Class 10 pass (or ITI NCVT/SCVT / National Apprenticeship Certificate depending on post)."
+          }
+        ]
+      },
+      {
+        "slug": "state-police-constable",
+        "changedFields": [
+          {
+            "field": "minQualificationStageCode",
+            "from": "CLASS_12",
+            "to": null
+          },
+          {
+            "field": "summary",
+            "from": "State Police constable recruitment after Class 12.",
+            "to": "State Police constable recruitment (minimum qualification varies by state: typically Class 10 or Class 12 pass)."
+          },
+          {
+            "field": "typicalQualification",
+            "from": "10+2 (subject to state notification)",
+            "to": "Varies by state notification (typically Class 10 or Class 12 pass, plus PST/PET)."
+          }
+        ]
+      },
+      {
+        "slug": "forest-guard",
+        "changedFields": [
+          {
+            "field": "minQualificationStageCode",
+            "from": "CLASS_12",
+            "to": null
+          },
+          {
+            "field": "summary",
+            "from": "Forest protection and wildlife conservation field roles.",
+            "to": "Forest protection and wildlife conservation field roles in State Forest Departments (minimum qualification varies by state)."
+          },
+          {
+            "field": "typicalQualification",
+            "from": "10+2",
+            "to": "Varies by state notification (typically Class 10 or Class 12 pass, plus physical endurance test)."
+          }
+        ]
+      },
+      {
+        "slug": "railway-linked-group-a-cadres-varies-by-notification-cadre-restructuring",
+        "changedFields": [
+          {
+            "field": "title",
+            "from": "Railway-linked Group A cadres (varies by notification/cadre restructuring)",
+            "to": "Indian Railway Management Service (IRMS – Non-Technical)"
+          },
+          {
+            "field": "shortCode",
+            "from": null,
+            "to": "IRMS"
+          },
+          {
+            "field": "summary",
+            "from": "Traffic, accounts, personnel, and protection force services",
+            "to": "Non-technical Group A railway management cadres (Traffic, Personnel, Accounts) recruited via UPSC CSE. Technical IRMS branches are recruited via UPSC ESE."
+          },
+          {
+            "field": "typicalQualification",
+            "from": null,
+            "to": "Bachelor’s degree in any discipline (for CSE non-technical sub-cadres)."
+          },
+          {
+            "field": "recruitingOrg",
+            "from": "UPSC",
+            "to": "UPSC / Ministry of Railways"
+          }
+        ]
+      },
+      {
+        "slug": "chartered-financial-analyst",
+        "changedFields": [
+          {
+            "field": "typicalQualification",
+            "from": "Bachelor's degree + CFA Levels I–III",
+            "to": "CFA Program Level I may be taken within 23 months of expected bachelor’s graduation; Level II within 11 months; Level III requires a bachelor’s degree (or 4,000 hours of work experience)."
+          }
+        ]
+      }
+    ],
+    "addedRoleExamLinks": [
+      {
+        "careerRoleSlug": "upsc-cds-officer",
+        "examSlug": "upsc-cds"
+      },
+      {
+        "careerRoleSlug": "upsc-geo-scientist-officer",
+        "examSlug": "upsc-geo-scientist"
+      },
+      {
+        "careerRoleSlug": "junior-engineer-je",
+        "examSlug": "ssc-je",
+        "notes": "Central Govt departments (Civil, Electrical, Mechanical)"
+      },
+      {
+        "careerRoleSlug": "junior-engineer-je",
+        "examSlug": "rrb-je",
+        "notes": "Indian Railways technical departments"
+      },
+      {
+        "careerRoleSlug": "assistant-engineer-ae",
+        "examSlug": "state-psc-ae",
+        "notes": "State engineering departments via respective State PSC"
+      },
+      {
+        "careerRoleSlug": "executive-trainee",
+        "examSlug": "gate-based-psu-recruitment",
+        "notes": "NTPC recruits Engineering Executive Trainees via GATE"
+      },
+      {
+        "careerRoleSlug": "engineer-trainee",
+        "examSlug": "gate-based-psu-recruitment",
+        "notes": "BHEL recruits Engineer Trainees via GATE or own CBT (varies by notification)"
+      },
+      {
+        "careerRoleSlug": "graduate-engineer-trainee",
+        "examSlug": "gate-based-psu-recruitment",
+        "notes": "POWERGRID recruits Engineer Trainees via GATE"
+      },
+      {
+        "careerRoleSlug": "engineering-executive-trainee",
+        "examSlug": "gate-based-psu-recruitment",
+        "notes": "NPCIL recruits Executive Trainees via GATE"
+      }
+    ],
+    "removedStaleExamSlugs": [
+      "combined-defence-services-cds-and-nda-na",
+      "combined-geo-scientist-and-combined-medical-services-cms"
+    ],
+    "removedStaleRoleSlugs": [
+      "combined-defence-services-cds-and-nda-na",
+      "combined-geo-scientist-and-combined-medical-services-cms",
+      "engineering-services-examination-ese-ies"
+    ],
+    "removedStaleNodeRoles": [
+      {
+        "careerNodeSlug": "government-jobs-fire-service",
+        "careerRoleSlug": "forest-guard",
+        "reason": "Misclassified: Forest Guard is a State Forest Department role, not Fire Service."
+      },
+      {
+        "careerNodeSlug": "administrative-service-central-government-through-upsc",
+        "careerRoleSlug": "combined-defence-services-cds-and-nda-na",
+        "reason": "Split into upsc-cds-officer (Graduation) and existing nda-defence-officer (Class 12)."
+      },
+      {
+        "careerNodeSlug": "administrative-service-central-government-through-upsc",
+        "careerRoleSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+        "reason": "Split into upsc-geo-scientist-officer (M.Sc.) and existing medical-officer-upsc-combined-medical-services-cms (MBBS)."
+      },
+      {
+        "careerNodeSlug": "administrative-service-central-government-through-upsc",
+        "careerRoleSlug": "engineering-services-examination-ese-ies",
+        "reason": "Merged into indian-engineering-services-officer."
+      }
+    ],
+    "removedStaleRoleExams": [
+      {
+        "careerRoleSlug": "combined-defence-services-cds-and-nda-na",
+        "examSlug": "combined-defence-services-cds-and-nda-na",
+        "notes": null
+      },
+      {
+        "careerRoleSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+        "examSlug": "combined-geo-scientist-and-combined-medical-services-cms",
+        "notes": null
+      },
+      {
+        "careerRoleSlug": "engineering-services-examination-ese-ies",
+        "examSlug": "upsc-ese",
+        "notes": null
+      }
+    ]
+  },
+  "officialSourcesUsed": [
+    "UPSC (upsc.gov.in): CSE, IFoS, ESE, CDS, NDA/NA, CAPF (AC), CMS, Combined Geo-Scientist, IES/ISS",
+    "SSC (ssc.gov.in): CGL, CHSL, JE, Stenographer",
+    "RRB (rrb.indianrailways.gov.in): NTPC UG, JE, Group D (Level 1)",
+    "7th CPC Pay Matrix (Central Govt Group A/B/C/Level 1 entry cells)",
+    "BARC (barc.gov.in), DRDO RAC, ISRO ICRB official recruitment norms",
+    "OPSC (opsc.gov.in) & Odisha Revised Scales of Pay (ORSP) Rules, 2017",
+    "IBPS (ibps.in) & SBI (sbi.co.in/web/careers): Clerk / Office Assistant / Junior Associate",
+    "Department of Posts (India Post GDS)",
+    "Indian Army / Indian Air Force (Agnipath Vayu) / Indian Navy (Agniveer SSR) / Indian Coast Guard",
+    "NTA (nta.ac.in / ugcnetonline.in): UGC NET (incl. 4-year UG PhD rule), CUET UG",
+    "ICAI (CA Foundation), ICSI (CSEET), ICMAI (CMA Foundation)",
+    "Consortium of NLUs (CLAT), NLU Delhi (AILET)",
+    "IIM Indore (iimidr.ac.in), IIM Rohtak (iimrohtak.ac.in), NMIMS (npat.nmims.edu), Symbiosis (set-test.org)",
+    "PSU Career Portals (NTPC, BHEL, POWERGRID, NPCIL) for GATE recruitment notes"
+  ],
+  "sourceHashAfter": "a4b20f252915169b2e71713f88eefce944304094af099dd73b1a214630ff874d",
+  "countsAfter": {
+    "nodes": 61,
+    "roles": 164,
+    "nodeRoles": 201,
+    "exams": 40,
+    "roleExams": 62
+  },
+  "remainingGapsLeftIntentionallyNull": {
+    "emptyLeafNodes": 31,
+    "nodesWithoutDescription": 61,
+    "rolesMissingSummary": 57,
+    "rolesMissingTypicalQualification": 92,
+    "rolesMissingMinQualificationStageCode": 62,
+    "rolesMissingRecruitingOrg": 72,
+    "examsMissingPayDisplayText": 19,
+    "examsMissingIndicativeBasicPayInr": 28,
+    "examsMissingEligibilitySummary": 0,
+    "unlinkedExams": [],
+    "emptyLeafSlugs": [
+      "administrative-service-state-government-through-state-psc-tehsildar-bdo",
+      "teaching-professor-engineering",
+      "teaching-professor-medical",
+      "teaching-professor-management",
+      "teaching-professor-law",
+      "teaching-lecturer-science",
+      "teaching-lecturer-commerce",
+      "teaching-lecturer-arts",
+      "teaching-teacher-upper-primary-up-school",
+      "management-marketing",
+      "management-human-resource",
+      "law-judge",
+      "technician",
+      "government-jobs-fire-service",
+      "government-jobs-excise",
+      "banking-po",
+      "public-sector",
+      "general-service",
+      "contracting",
+      "self-employment",
+      "start-up",
+      "business",
+      "fine-arts-dance",
+      "fine-arts-sculpture",
+      "fine-arts-painting",
+      "fine-arts-singing",
+      "fine-arts-script-writing",
+      "sports-and-games-sports-athletics",
+      "sports-and-games-games-cricket",
+      "sports-and-games-games-hockey",
+      "sports-and-games-games-football"
+    ]
+  },
+  "officialReverification": {
+    "date": "2026-12-30",
+    "fixesApplied": [
+      {
+        "slug": "isro-icrb",
+        "from": "B.E./B.Tech (or equivalent) in notified engineering disciplines with at least 60% aggregate marks (or CGPA 6.32/10). Selection via written test and interview.",
+        "to": "First Class B.E./B.Tech (or equivalent) in notified engineering disciplines with at least 65% aggregate marks or CGPA 6.84/10 (average of all semesters/years; CGPA-to-percentage conversion not permitted). Selection via written test and interview."
+      },
+      {
+        "slug": "ssc-je",
+        "from": "Diploma or Degree in Civil, Electrical, or Mechanical Engineering from a recognised university/institution (specific post rules and experience vary by department).",
+        "to": "Diploma or Degree in Civil, Electrical, or Mechanical Engineering (plus Telecom where notified) from a recognised university/institution. Certain departments (e.g., BRO/MES) require work experience with a Diploma."
+      },
+      {
+        "slug": "barc-oces-dgfs",
+        "from": "B.E./B.Tech/B.Sc. (Engg.)/Integrated M.Tech in core branches or M.Sc. in relevant sciences with at least 60% aggregate marks. Screening via CBT or valid GATE score, followed by interview.",
+        "to": "B.E./B.Tech/B.Sc. (Engg.)/Integrated M.Tech in eligible branches or M.Sc. in relevant sciences with at least 60% aggregate marks. Screening via CBT or valid GATE score, followed by interview. Monthly training stipend: ₹74,000."
+      },
+      {
+        "slug": "clat",
+        "from": "Class 12 (10+2) pass/appearing with at least 45% marks (40% for SC/ST; verify PwD rules in current brochure). No upper age limit.",
+        "to": "Class 12 (10+2) pass/appearing with at least 45% marks (General/OBC/PwD/NRI/PIO/OCI) or 40% marks (SC/ST). No upper age limit."
+      },
+      {
+        "slug": "set-symbiosis",
+        "from": "Class 12 (10+2) pass/appearing from a recognised board with minimum 50% aggregate (45% for SC/ST/PwD). Specific courses may require Mathematics; no upper age limit.",
+        "to": "Class 12 (10+2) pass/appearing from a recognised board with minimum 50% aggregate (45% for SC/ST). Specific courses may require Mathematics; no upper age limit."
+      },
+      {
+        "slug": "cseet",
+        "from": "Passed or appearing in Class 12 (10+2) or equivalent in any stream. Graduates and postgraduates are also eligible.",
+        "to": "Indian nationals passed or appearing in Class 12 (10+2) or equivalent in any stream (direct-entry exemptions apply for graduates/postgraduates/specified professionals). From June 2026, ICSI conducts CSEET as an offline, centre-based exam (3 subjective + 1 OMR paper, 3×/year)."
+      },
+      {
+        "slug": "ipmat",
+        "from": "Class 10 and Class 12 pass/appearing from a recognised board. Specific minimum percentage and age cutoff rules differ between IIM Indore and IIM Rohtak; verify the current year brochure.",
+        "to": "Class 10 and Class 12 pass/appearing (any stream). IIM Indore: no minimum % required; max age 20 yrs (25 yrs SC/ST/PwD). IIM Rohtak: min 60% in Class 10 & 12 (55% SC/ST/DAP), max age 20 yrs (25 yrs SC/ST/DAP)."
+      }
+    ],
+    "cpcNote": "8th CPC constituted Nov 3, 2025 (18-month mandate, report due ~May 2027); no revised pay matrix enacted yet as of Dec 30, 2026. 7th CPC / ORSP 2017 levels remain active."
+  }
+}

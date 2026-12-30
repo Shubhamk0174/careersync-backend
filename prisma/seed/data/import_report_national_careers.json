@@ -1,0 +1,43 @@
+{
+  "importDate": "2026-12-30",
+  "sourceHashes": {
+    "phase1_national_competitive_exams.csv": "bf804039d3cdd6298cc5c43def470d691f7d4fec87c07ce5c2006b45d0fff6d2",
+    "phase2_national_competitive_exams.csv": "c1da334d9c5eef8a69e6e4f746d3bb437b74bd769e3bcf1ef53b3771c892b92d",
+    "phase3_national_competitive_exams.csv": "9bcaf2f2860cda740e780d3b58c4d5b4e50072264aee05f4b8cc33feb4c57bae",
+    "phase1_national_career_roles.csv": "f70e44fcd1d3608bb4cb124fc35476c7a717aa4661f01a7adba5f74b97e79b5b",
+    "phase2_national_career_roles.csv": "e3296e37d35a605401c073c49e5d51901fc54e71f61b174ed11bcdcb726f499f",
+    "phase3_national_career_roles.csv": "4434f80a2a8bf8179f837a6a9f479aabd0badde78c59cdd000c4bf3e059bb91b"
+  },
+  "careersHashBefore": "d7ef89ed2880b83fe8b67b510603008126411055e6c1ed8d5d41fed80e277492",
+  "careersHashAfter": "d7ef89ed2880b83fe8b67b510603008126411055e6c1ed8d5d41fed80e277492",
+  "countsBefore": {
+    "nodes": 61,
+    "roles": 259,
+    "nodeRoles": 296,
+    "exams": 78,
+    "roleExams": 120
+  },
+  "countsAfter": {
+    "nodes": 61,
+    "roles": 259,
+    "nodeRoles": 296,
+    "exams": 78,
+    "roleExams": 120
+  },
+  "delta": {
+    "examsAdded": 0,
+    "examsUpdated": 38,
+    "rolesAdded": 0,
+    "rolesUpdated": 95,
+    "nodeRolesAdded": 0,
+    "roleExamsAdded": 0
+  },
+  "validation": {
+    "errorsCount": 0,
+    "unlinkedExams": [],
+    "emptyLeafNodesRemaining": 1,
+    "emptyLeafSlugsRemaining": [
+      "administrative-service-state-government-through-state-psc-tehsildar-bdo"
+    ]
+  }
+}

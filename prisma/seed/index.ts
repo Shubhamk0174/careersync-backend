@@ -82,6 +82,7 @@ interface SeedCareerNode {
   depth: number;
   nodeType: CareerNodeType;
   visibleStageCodes: string[];
+  description?: string | null;
   contentStatus: ContentStatus;
   sortOrder: number;
   isActive: boolean;
@@ -596,6 +597,7 @@ async function runSeed(): Promise<void> {
           depth: n.depth,
           nodeType: n.nodeType,
           visibleStageCodes: n.visibleStageCodes,
+          description: n.description ?? null,
           contentStatus: n.contentStatus,
           sortOrder: n.sortOrder,
           isActive: n.isActive,
@@ -608,6 +610,7 @@ async function runSeed(): Promise<void> {
           depth: n.depth,
           nodeType: n.nodeType,
           visibleStageCodes: n.visibleStageCodes,
+          description: n.description ?? null,
           contentStatus: n.contentStatus,
           sortOrder: n.sortOrder,
           isActive: n.isActive,

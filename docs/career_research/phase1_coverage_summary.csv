@@ -1,0 +1,32 @@
+﻿careerNodeSlug,nodeName,rolesBefore,rolesAddedPhase1,statusAfterPhase1,plannedPhase
+administrative-service-state-government-through-state-psc-tehsildar-bdo,Tehsildar / BDO,0,0,PENDING,State-Level Phase (after national)
+teaching-professor-engineering,Engineering,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-professor-medical,Medical,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-professor-management,Management,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-professor-law,LAW,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-lecturer-science,Science,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-lecturer-commerce,Commerce,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-lecturer-arts,Arts,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+teaching-teacher-upper-primary-up-school,Upper Primary (UP) School,0,2,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+management-marketing,Marketing,0,5,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+management-human-resource,Human Resource,0,5,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+law-judge,Judge,0,1,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+technician,Technician,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+government-jobs-fire-service,Fire service,0,3,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+government-jobs-excise,Excise,0,3,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+banking-po,PO,0,8,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+public-sector,Public Sector,0,4,FILLED_PHASE_1,Phase 1 (Complete in CSV)
+general-service,General Service,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+contracting,Contracting,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+self-employment,Self-Employment,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+start-up,Start Up,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+business,Business,0,0,PENDING,"Phase 2 (Vocational, Self-Employment & Business)"
+fine-arts-dance,Dance,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+fine-arts-sculpture,Sculpture,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+fine-arts-painting,Painting,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+fine-arts-singing,Singing,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+fine-arts-script-writing,Script writing,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+sports-and-games-sports-athletics,Athletics,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+sports-and-games-games-cricket,Cricket,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+sports-and-games-games-hockey,Hockey,0,0,PENDING,Phase 3 (Fine Arts & Sports)
+sports-and-games-games-football,Football,0,0,PENDING,Phase 3 (Fine Arts & Sports)

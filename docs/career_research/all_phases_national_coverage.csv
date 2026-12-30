@@ -1,0 +1,32 @@
+﻿careerNodeSlug,nodeName,rolesPhase1,rolesPhase2,rolesPhase3,totalNewRoles,status
+administrative-service-state-government-through-state-psc-tehsildar-bdo,Tehsildar / BDO,0,0,0,0,DEFERRED_STATE_LEVEL
+teaching-professor-engineering,Engineering,1,0,0,1,FILLED_IN_CSV
+teaching-professor-medical,Medical,1,0,0,1,FILLED_IN_CSV
+teaching-professor-management,Management,1,0,0,1,FILLED_IN_CSV
+teaching-professor-law,LAW,1,0,0,1,FILLED_IN_CSV
+teaching-lecturer-science,Science,1,0,0,1,FILLED_IN_CSV
+teaching-lecturer-commerce,Commerce,1,0,0,1,FILLED_IN_CSV
+teaching-lecturer-arts,Arts,1,0,0,1,FILLED_IN_CSV
+teaching-teacher-upper-primary-up-school,Upper Primary (UP) School,2,0,0,2,FILLED_IN_CSV
+management-marketing,Marketing,5,0,0,5,FILLED_IN_CSV
+management-human-resource,Human Resource,5,0,0,5,FILLED_IN_CSV
+law-judge,Judge,1,0,0,1,FILLED_IN_CSV
+technician,Technician,0,8,0,8,FILLED_IN_CSV
+government-jobs-fire-service,Fire service,3,0,0,3,FILLED_IN_CSV
+government-jobs-excise,Excise,3,0,0,3,FILLED_IN_CSV
+banking-po,PO,8,0,0,8,FILLED_IN_CSV
+public-sector,Public Sector,4,0,0,4,FILLED_IN_CSV
+general-service,General Service,0,4,0,4,FILLED_IN_CSV
+contracting,Contracting,0,3,0,3,FILLED_IN_CSV
+self-employment,Self-Employment,0,4,0,4,FILLED_IN_CSV
+start-up,Start Up,0,3,0,3,FILLED_IN_CSV
+business,Business,0,4,0,4,FILLED_IN_CSV
+fine-arts-dance,Dance,0,0,2,2,FILLED_IN_CSV
+fine-arts-sculpture,Sculpture,0,0,2,2,FILLED_IN_CSV
+fine-arts-painting,Painting,0,0,2,2,FILLED_IN_CSV
+fine-arts-singing,Singing,0,0,2,2,FILLED_IN_CSV
+fine-arts-script-writing,Script writing,0,0,2,2,FILLED_IN_CSV
+sports-and-games-sports-athletics,Athletics,0,0,2,2,FILLED_IN_CSV
+sports-and-games-games-cricket,Cricket,0,0,2,2,FILLED_IN_CSV
+sports-and-games-games-hockey,Hockey,0,0,2,2,FILLED_IN_CSV
+sports-and-games-games-football,Football,0,0,2,2,FILLED_IN_CSV
